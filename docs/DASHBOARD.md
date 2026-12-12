@@ -32,10 +32,7 @@ Worker /api/admin/*  ── verifikasi cookie sesi bertanda tangan + akun GitHub
 
 ## Setup (sekali saja)
 
-### 1. Database D1 `kanopikaca-db`
-
-Jalankan `npx wrangler d1 create kanopikaca-db`, salin `database_id` ke `wrangler.jsonc` (ganti
-`GANTI-SETELAH-wrangler-d1-create`), lalu `npm run db:migrate`.
+### 1. Database D1 — ✅ sudah dibuat (`kanopikaca-db`, APAC), tabel sudah dibuat, dan terhubung di `wrangler.jsonc`.
 
 ### 2. Token GitHub untuk menyimpan perubahan
 

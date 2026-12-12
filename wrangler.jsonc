@@ -28,7 +28,7 @@
     {
       "binding": "DB",
       "database_name": "kanopikaca-db",
-      "database_id": "GANTI-SETELAH-wrangler-d1-create",
+      "database_id": "27d0c27a-0ead-4b6d-89d9-5c4cfbc7a2c2",
       "migrations_dir": "migrations",
     },
   ],
