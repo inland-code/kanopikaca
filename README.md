@@ -4,6 +4,9 @@ Situs resmi **Kanopikaca — Fabrikasi & Pemasangan Kanopi Kaca Rangka Hollow** 
 Cloudflare Workers, dengan dashboard pemilik di `/admin`. Rencana & status: [`docs/PLAN.md`](docs/PLAN.md) ·
 Dashboard: [`docs/DASHBOARD.md`](docs/DASHBOARD.md) · Logo: [`docs/brand/`](docs/brand/).
 
+> **Developer/engineer baru?** Mulai dari [`docs/DEVELOPER.md`](docs/DEVELOPER.md): aturan wajib, arsitektur,
+> model konten, alur kerja, dan masalah umum untuk ketiga situs grup Inland.
+
 ## Perintah
 
 ```bash

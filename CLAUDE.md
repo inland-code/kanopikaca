@@ -37,6 +37,9 @@ Skill proyek di `.claude/skills/`: `tambah-artikel`, `cek-sebelum-merge`.
 
 ## Arsitektur singkat
 
+Panduan lengkap untuk developer, engineer, dan Claude: **`docs/DEVELOPER.md`** (peta grup, arsitektur, model konten,
+build & audit, resep umum, masalah umum).
+
 - **Astro 7 statis** (`trailingSlash: 'always'`, `build.format: 'directory'`), Tailwind v4 (mode gelap = class `.dark`
   di `<html>`, tombol tema di header), font Inter, admin Preact di `/admin`.
 - **Cloudflare Worker** (`worker/`) hanya untuk `/api/*`: formulir kontak → D1 `kanopikaca-db` → WhatsApp, login
