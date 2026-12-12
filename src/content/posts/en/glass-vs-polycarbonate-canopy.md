@@ -65,6 +65,6 @@ Glass lets in the most light, so the area below can feel warmer at midday. The f
 
 ## Work out the total cost
 
-Glass costs more per square metre, but compare lifespan and long-term upkeep too. Market ranges for hollow-frame glass canopies are on our [glass canopy price](/en/glass-canopy-price/) page, and if you choose glass, read [tempered vs laminated glass](/en/tempered-vs-laminated-glass-canopy/).
+Glass costs more per square metre, but compare lifespan and long-term upkeep too. If you choose glass, read [tempered vs laminated glass](/en/tempered-vs-laminated-glass-canopy/).
 
 For shophouse and building fronts, see suspended canopies with tie rods on our [shophouses & buildings](/en/glass-canopy-shophouses-buildings/) page.

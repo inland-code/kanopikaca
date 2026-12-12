@@ -69,4 +69,4 @@ A good quote states:
 4. Paint system (primer and top coat) or powder coating.
 5. Whether gutter and installation are included.
 
-Only with the same specification can prices per square metre be compared fairly. Market ranges are on our [glass canopy price](/en/glass-canopy-price/) page.
+Only with the same specification can prices per square metre be compared fairly. For a quote based on your canopy size, reach us via the [contact](/en/contact/) page.

@@ -20,8 +20,8 @@
         "variant": "whatsapp"
       },
       {
-        "label": "Price ranges",
-        "href": "price",
+        "label": "Request a quote",
+        "href": "contact",
         "variant": "outline"
       }
     ]
@@ -83,20 +83,6 @@
         }
       ],
       "eyebrow": "Contractors"
-    },
-    {
-      "type": "table",
-      "title": "Cost range for shophouse & building glass canopies",
-      "columns": ["Specification", "Range per m² (installed)"],
-      "rows": [
-        ["8 mm clear tempered + 4×8 hollow", "IDR 1.2 – 1.7 million"],
-        ["10 mm tempered + 5×10 hollow", "IDR 1.5 – 2.0 million"],
-        ["5+5 mm laminated + 4×8 hollow", "IDR 1.7 – 2.2 million"],
-        ["6+6 mm laminated + 5×10 hollow", "IDR 2.0 – 2.8 million"]
-      ],
-      "note": "Greater Jakarta market range for 2026 based on prices published by several suppliers, not a Kanopikaca quote. A firm price is given after the site survey.",
-      "eyebrow": "Cost",
-      "intro": "Suspended canopies and multi-storey work may need scaffolding and extra anchors beyond this range."
     },
     {
       "type": "steps",

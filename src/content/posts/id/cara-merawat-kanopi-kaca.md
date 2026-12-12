@@ -76,4 +76,4 @@ Air yang tergenang adalah penyebab karat yang paling sering. Kemiringan kanopi d
 
 ## Kapan perlu bantuan profesional?
 
-Bila ada kaca retak, rangka melendut, baut longgar, atau bocor yang tidak hilang setelah sealant diganti, sebaiknya kanopi diperiksa langsung. Untuk kanopi ruko dan gedung yang tinggi, perawatan perlu dilakukan dengan metode kerja di ketinggian yang aman. Lihat juga [ukuran besi hollow untuk kanopi kaca](/ukuran-besi-hollow-kanopi-kaca/) dan [harga kanopi kaca](/harga-kanopi-kaca/) bila Anda berencana mengganti kanopi lama.
+Bila ada kaca retak, rangka melendut, baut longgar, atau bocor yang tidak hilang setelah sealant diganti, sebaiknya kanopi diperiksa langsung. Untuk kanopi ruko dan gedung yang tinggi, perawatan perlu dilakukan dengan metode kerja di ketinggian yang aman. Lihat juga [ukuran besi hollow untuk kanopi kaca](/ukuran-besi-hollow-kanopi-kaca/) dan [kaca tempered atau laminated](/kaca-tempered-atau-laminated-untuk-kanopi/) bila Anda berencana mengganti kanopi lama.

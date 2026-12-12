@@ -1,6 +1,6 @@
 ---
 name: tambah-artikel
-description: Gunakan saat pemilik meminta artikel blog baru atau riset kata kunci untuk Kanopikaca (kanopi kaca rangka hollow, material, perawatan, harga). Mencakup riset, penulisan ID & EN, gambar, SEO, tautan internal, dan verifikasi build.
+description: Gunakan saat pemilik meminta artikel blog baru atau riset kata kunci untuk Kanopikaca (kanopi kaca rangka hollow, material, perawatan). Mencakup riset, penulisan ID & EN, gambar, SEO, tautan internal, dan verifikasi build.
 ---
 
 # Tambah artikel Kanopikaca
@@ -8,10 +8,10 @@ description: Gunakan saat pemilik meminta artikel blog baru atau riset kata kunc
 ## 1. Riset kata kunci
 
 - Daftar artikel yang ada: `ls src/content/posts/id`; jangan tumpang tindih dengan artikel atau halaman layanan.
-- Prioritaskan kata kunci seputar kanopi kaca (jenis kaca, rangka hollow, carport, ruko, biaya, perawatan) yang mengarah
-  ke halaman layanan atau `/harga-kanopi-kaca/`.
-- Pakai WebSearch untuk data & sumber kredibel. Jangan mengarang harga Kanopikaca, garansi, atau statistik —
-  kisaran harga hanya "harga pasar" dengan keterangan sumber/tahun. Ukuran teknis = "pilihan umum di pasar", ukuran
+- Prioritaskan kata kunci seputar kanopi kaca (jenis kaca, rangka hollow, carport, ruko, perawatan) yang mengarah
+  ke halaman layanan atau `/kontak/`.
+- Pakai WebSearch untuk data & sumber kredibel. **Jangan menulis angka harga sama sekali** (termasuk
+  kisaran pasar) — keputusan pemilik; arahkan ke penawaran lewat `/kontak/`. Jangan mengarang garansi atau statistik. Ukuran teknis = "pilihan umum di pasar", ukuran
   final dari perhitungan bentang.
 
 ## 2. Tulis dua file
@@ -21,7 +21,7 @@ description: Gunakan saat pemilik meminta artikel blog baru atau riset kata kunc
   `seo.description` (120–160), `excerpt`, `category` (`panduan|material|perawatan|harga`), `image`, `imageAlt` per bahasa,
   `publishedAt`, `sources`, `faq` (2–3).
 - Isi 600–1000 kata, subjudul `##`, tabel bila relevan. Tautan internal 4+ ke halaman layanan (`/kanopi-kaca-rumah/`,
-  `/kanopi-kaca-carport/`, `/kanopi-kaca-ruko-gedung/`, `/harga-kanopi-kaca/`) dan artikel lain; EN memakai `/en/...`
+  `/kanopi-kaca-carport/`, `/kanopi-kaca-ruko-gedung/`, `/kontak/`) dan artikel lain; EN memakai `/en/...`
   (cek slug di `src/content/pages/en/*.json`).
 - Tambahkan URL baru ke `migration/url-inventory.csv` (`type` = `post`).
 

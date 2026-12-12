@@ -76,4 +76,4 @@ Standing water is the most common cause of rust. A correct slope and gutter from
 
 ## When to call a professional
 
-If glass is cracked, the frame sags, bolts are loose, or a leak persists after resealing, have the canopy inspected. Tall shophouse and building canopies need safe work-at-height methods. See also [hollow steel sizes for glass canopies](/en/hollow-steel-size-glass-canopy/) and [glass canopy prices](/en/glass-canopy-price/) if you plan to replace an old canopy.
+If glass is cracked, the frame sags, bolts are loose, or a leak persists after resealing, have the canopy inspected. Tall shophouse and building canopies need safe work-at-height methods. See also [hollow steel sizes for glass canopies](/en/hollow-steel-size-glass-canopy/) and [tempered vs laminated glass](/en/tempered-vs-laminated-glass-canopy/) if you plan to replace an old canopy.

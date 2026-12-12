@@ -68,6 +68,6 @@ Kaca meneruskan cahaya paling banyak, sehingga area di bawahnya bisa terasa lebi
 
 ## Hitung total biayanya
 
-Harga per meter persegi kanopi kaca memang lebih tinggi. Namun bandingkan juga umur pakai dan biaya perawatan dalam jangka panjang. Kisaran pasar kanopi kaca rangka hollow bisa Anda lihat di halaman [harga kanopi kaca](/harga-kanopi-kaca/), dan bila memilih kaca, baca juga perbandingan [kaca tempered atau laminated](/kaca-tempered-atau-laminated-untuk-kanopi/).
+Harga per meter persegi kanopi kaca memang lebih tinggi. Namun bandingkan juga umur pakai dan biaya perawatan dalam jangka panjang. Bila memilih kaca, baca juga perbandingan [kaca tempered atau laminated](/kaca-tempered-atau-laminated-untuk-kanopi/).
 
 Untuk muka ruko dan gedung, lihat contoh kanopi gantung dengan besi tarik di halaman [kanopi kaca ruko & gedung](/kanopi-kaca-ruko-gedung/).

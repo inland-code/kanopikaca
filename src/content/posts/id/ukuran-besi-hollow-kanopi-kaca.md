@@ -72,4 +72,4 @@ Penawaran yang baik menyebut:
 4. Sistem cat (cat dasar dan cat akhir) atau powder coating.
 5. Apakah harga sudah termasuk talang dan pemasangan.
 
-Dengan spesifikasi yang sama, barulah harga per meter persegi bisa dibandingkan dengan adil. Kisaran pasarnya ada di halaman [harga kanopi kaca](/harga-kanopi-kaca/).
+Dengan spesifikasi yang sama, barulah harga per meter persegi bisa dibandingkan dengan adil. Untuk penawaran sesuai ukuran kanopi Anda, hubungi kami lewat halaman [kontak](/kontak/).

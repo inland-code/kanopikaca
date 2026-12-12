@@ -6,7 +6,7 @@
   "contentStatus": "draft",
   "seo": {
     "title": "Kanopi Kaca Carport Rangka Hollow | Kanopikaca",
-    "description": "Kanopi kaca carport dengan rangka besi hollow dan tiang depan untuk satu atau dua mobil. Pelajari konstruksi bentang lebar, pilihan kaca, dan kisaran biayanya."
+    "description": "Kanopi kaca carport dengan rangka besi hollow dan tiang depan untuk satu atau dua mobil. Pelajari konstruksi bentang lebar, pilihan kaca, dan cara kerjanya."
   },
   "hero": {
     "title": "Kanopi kaca carport",
@@ -20,8 +20,8 @@
         "variant": "whatsapp"
       },
       {
-        "label": "Kisaran harga",
-        "href": "price",
+        "label": "Minta penawaran",
+        "href": "contact",
         "variant": "outline"
       }
     ]
@@ -83,20 +83,6 @@
         }
       ],
       "eyebrow": "Pertimbangan"
-    },
-    {
-      "type": "table",
-      "title": "Kisaran biaya kanopi kaca carport",
-      "columns": ["Spesifikasi", "Kisaran per m² (terpasang)"],
-      "rows": [
-        ["Tempered 8 mm bening + hollow 4×8", "Rp1,2 – 1,7 juta"],
-        ["Tempered 10 mm + hollow 5×10", "Rp1,5 – 2,0 juta"],
-        ["Laminated 5+5 mm + hollow 4×8", "Rp1,7 – 2,2 juta"],
-        ["Laminated 6+6 mm + hollow 5×10", "Rp2,0 – 2,8 juta"]
-      ],
-      "note": "Kisaran pasar Jabodetabek 2026 dari penawaran yang dipublikasikan beberapa penyedia, bukan penawaran Kanopikaca. Harga pasti diberikan setelah survei.",
-      "eyebrow": "Biaya",
-      "intro": "Carport biasanya memakai hollow yang lebih besar, sehingga cenderung berada di bagian atas kisaran."
     },
     {
       "type": "steps",

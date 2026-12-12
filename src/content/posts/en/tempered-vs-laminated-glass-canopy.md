@@ -16,7 +16,7 @@ faq:
   - q: "What glass thickness is common for canopies?"
     a: "On the market, home and carport canopies commonly use 8–10 mm tempered or 5+5 mm and 6+6 mm laminated glass. The final thickness should follow the rafter spacing and design load."
   - q: "Is laminated glass more expensive?"
-    a: "Usually, yes. With a comparable frame, laminated canopies sit at the upper end of the price range compared with tempered."
+    a: "Usually, yes. With a comparable frame, laminated canopies cost more than tempered."
 sources:
   - title: "Tempered glass"
     publisher: "Wikipedia"
@@ -70,6 +70,6 @@ Glass is only half the story. Good glass still causes trouble if the **rafters a
 
 ## How much more does it cost?
 
-Market ranges per square metre for each glass and hollow combination are on our [glass canopy price](/en/glass-canopy-price/) page. For carports, see the specific considerations on the [glass carport canopy](/en/glass-carport-canopy/) page.
+For a quote based on your size and glass choice, reach us via the [contact](/en/contact/) page. For carports, see the specific considerations on the [glass carport canopy](/en/glass-carport-canopy/) page.
 
 Still unsure? Send site photos and rough measurements on WhatsApp and we will help you weigh up the right glass for your span and use.
