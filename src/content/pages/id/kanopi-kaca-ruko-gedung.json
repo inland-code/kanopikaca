@@ -11,9 +11,8 @@
   "hero": {
     "title": "Kanopi kaca ruko & gedung",
     "body": "Muka ruko dan pintu masuk gedung terlihat modern tanpa menutup tampilan fasad. Kami juga melayani kontraktor yang membutuhkan fabrikasi dan pemasangan kanopi kaca dalam proyeknya.",
-    "image": "ilustrasi/ruko-terang.png",
-    "imageDark": "ilustrasi/ruko-gelap.png",
-    "imageAlt": "Ilustrasi 3D kanopi kaca gantung dengan besi tarik di muka ruko",
+    "image": "visual/visual-ruko.jpg",
+    "imageAlt": "Ilustrasi kanopi kaca dengan braket kantilever besi hollow di muka deretan ruko",
     "ctas": [
       {
         "label": "Konsultasi via WhatsApp",
@@ -33,9 +32,8 @@
       "title": "Konstruksi untuk ruko dan gedung",
       "tone": "light",
       "imageSide": "right",
-      "image": "ilustrasi/ruko-terang.png",
-      "imageDark": "ilustrasi/ruko-gelap.png",
-      "imageAlt": "Ilustrasi 3D kanopi kaca muka ruko",
+      "image": "visual/visual-ruko.jpg",
+      "imageAlt": "Ilustrasi kanopi kaca dengan braket kantilever besi hollow di muka deretan ruko",
       "numbered": true,
       "items": [
         {
@@ -62,9 +60,9 @@
       "title": "Untuk kontraktor dan pemilik proyek",
       "tone": "light",
       "imageSide": "left",
-      "image": "ilustrasi/detail-terang.png",
-      "imageDark": "ilustrasi/detail-gelap.png",
-      "imageAlt": "Ilustrasi 3D detail sambungan kanopi kaca",
+      "image": "visual/visual-detail.jpg",
+      "imageDark": "visual/visual-detail-malam.jpg",
+      "imageAlt": "Ilustrasi detail rangka hollow, besi tarik, dan pelat dinding kanopi kaca",
       "numbered": false,
       "items": [
         {

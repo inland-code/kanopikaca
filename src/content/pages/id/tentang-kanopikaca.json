@@ -11,9 +11,8 @@
   "hero": {
     "title": "Tentang Kanopikaca",
     "body": "Kanopikaca berfokus pada satu hal: kanopi kaca rangka besi hollow. Rangka dibuat di workshop sendiri, lalu dipasang bersama kacanya di rumah, ruko, dan gedung pelanggan.",
-    "image": "ilustrasi/rumah-terang.png",
-    "imageDark": "ilustrasi/rumah-gelap.png",
-    "imageAlt": "Ilustrasi 3D kanopi kaca rangka hollow",
+    "image": "visual/visual-rumah.jpg",
+    "imageAlt": "Ilustrasi kanopi kaca rangka besi hollow dengan besi tarik di teras rumah",
     "ctas": [
       {
         "label": "Hubungi kami",
@@ -33,9 +32,9 @@
       "title": "Kenapa fokus pada kanopi kaca",
       "tone": "light",
       "imageSide": "right",
-      "image": "ilustrasi/detail-terang.png",
-      "imageDark": "ilustrasi/detail-gelap.png",
-      "imageAlt": "Ilustrasi 3D detail rangka kanopi",
+      "image": "visual/visual-detail.jpg",
+      "imageDark": "visual/visual-detail-malam.jpg",
+      "imageAlt": "Ilustrasi detail rangka hollow, besi tarik, dan pelat dinding kanopi kaca",
       "numbered": true,
       "items": [
         {

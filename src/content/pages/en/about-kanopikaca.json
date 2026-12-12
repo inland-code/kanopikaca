@@ -11,9 +11,8 @@
   "hero": {
     "title": "About Kanopikaca",
     "body": "Kanopikaca focuses on one thing: hollow steel frame glass canopies. Frames are built in our own workshop and installed with the glass at homes, shophouses and buildings.",
-    "image": "ilustrasi/rumah-terang.png",
-    "imageDark": "ilustrasi/rumah-gelap.png",
-    "imageAlt": "3D illustration of a hollow-frame glass canopy",
+    "image": "visual/visual-rumah.jpg",
+    "imageAlt": "Illustration of a hollow steel glass canopy with tie rods over a house terrace",
     "ctas": [
       {
         "label": "Contact us",
@@ -33,9 +32,9 @@
       "title": "Why we focus on glass canopies",
       "tone": "light",
       "imageSide": "right",
-      "image": "ilustrasi/detail-terang.png",
-      "imageDark": "ilustrasi/detail-gelap.png",
-      "imageAlt": "3D close-up of a canopy frame",
+      "image": "visual/visual-detail.jpg",
+      "imageDark": "visual/visual-detail-malam.jpg",
+      "imageAlt": "Illustration of a canopy detail: hollow steel frame, tie rod, and wall plate",
       "numbered": true,
       "items": [
         {

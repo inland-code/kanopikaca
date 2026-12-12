@@ -11,9 +11,8 @@
   "hero": {
     "title": "Glass canopy for shophouses & buildings",
     "body": "Shophouse fronts and building entrances look modern without hiding the facade. We also work with contractors who need glass canopy fabrication and installation in their projects.",
-    "image": "ilustrasi/ruko-terang.png",
-    "imageDark": "ilustrasi/ruko-gelap.png",
-    "imageAlt": "3D illustration of a suspended glass canopy with tie rods on a shophouse front",
+    "image": "visual/visual-ruko.jpg",
+    "imageAlt": "Illustration of a glass canopy on hollow steel cantilever brackets along a row of shophouses",
     "ctas": [
       {
         "label": "Ask on WhatsApp",
@@ -33,9 +32,8 @@
       "title": "Construction for shophouses and buildings",
       "tone": "light",
       "imageSide": "right",
-      "image": "ilustrasi/ruko-terang.png",
-      "imageDark": "ilustrasi/ruko-gelap.png",
-      "imageAlt": "3D illustration of a shophouse glass canopy",
+      "image": "visual/visual-ruko.jpg",
+      "imageAlt": "Illustration of a glass canopy on hollow steel cantilever brackets along a row of shophouses",
       "numbered": true,
       "items": [
         {
@@ -62,9 +60,9 @@
       "title": "For contractors and project owners",
       "tone": "light",
       "imageSide": "left",
-      "image": "ilustrasi/detail-terang.png",
-      "imageDark": "ilustrasi/detail-gelap.png",
-      "imageAlt": "3D close-up of glass canopy joints",
+      "image": "visual/visual-detail.jpg",
+      "imageDark": "visual/visual-detail-malam.jpg",
+      "imageAlt": "Illustration of a canopy detail: hollow steel frame, tie rod, and wall plate",
       "numbered": false,
       "items": [
         {

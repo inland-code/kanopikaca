@@ -11,9 +11,8 @@
   "hero": {
     "title": "Contact Kanopikaca",
     "body": "Send site photos and rough measurements, or fill in the form below. We will reply on WhatsApp.",
-    "image": "ilustrasi/carport-terang.png",
-    "imageDark": "ilustrasi/carport-gelap.png",
-    "imageAlt": "3D illustration of a glass carport canopy",
+    "image": "visual/visual-carport.jpg",
+    "imageAlt": "Illustration of a hollow steel glass carport canopy on two columns with a car underneath",
     "ctas": [
       {
         "label": "Chat on WhatsApp",

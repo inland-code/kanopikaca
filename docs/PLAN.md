@@ -15,7 +15,9 @@ rencana kerja: [`docs/superpowers/plans/2026-12-12-situs-kanopikaca.md`](superpo
 6. Warna: Grafit Kanopi `#1E2A35`, Biru Kaca Tua `#18598A`, Biru Kaca `#4FA2D2`, Biru Kaca Muda `#BDE6F8`,
    Putih Kabut `#F4F8FB`. Font Inter.
 7. Tampilan mengikuti mockup Beranda v2; mode terang & gelap; dua bahasa (ID/EN).
-8. Ilustrasi 3D kanopi kaca rangka hollow sebagai gambar sampai foto asli tersedia.
+8. Ilustrasi 3D kanopi kaca rangka hollow sebagai gambar sampai foto asli tersedia. **Diperbarui 12 Des 2026:** diganti visual
+   realistis buatan pemilik (ChatGPT) dengan bentuk kanopi yang benar, selalu berlabel "Ilustrasi" di halaman, kartu artikel,
+   dan gambar OG; `brand-audit` menolak build bila ada visual tanpa label.
 9. Fokus tahap pertama: rangka besi hollow.
 10. Workshop fabrikasi milik sendiri.
 

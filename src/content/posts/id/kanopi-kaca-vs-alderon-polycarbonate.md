@@ -7,8 +7,8 @@ seo:
   description: "Perbandingan kanopi kaca, alderon, dan polycarbonate: tampilan, cahaya, suara hujan, perawatan, umur pakai, dan biaya, untuk membantu memilih atap kanopi rumah."
 excerpt: "Kaca, alderon, dan polycarbonate sama-sama populer untuk atap kanopi. Ini kelebihan dan kekurangan masing-masing agar Anda bisa memilih sesuai kebutuhan."
 category: panduan
-image: ilustrasi/ruko-terang.png
-imageAlt: "Ilustrasi 3D kanopi kaca gantung di muka ruko"
+image: visual/visual-ruko.jpg
+imageAlt: "Ilustrasi kanopi kaca dengan braket kantilever besi hollow di muka deretan ruko"
 publishedAt: 2026-12-12
 faq:
   - q: "Apakah kanopi kaca lebih panas dari alderon?"

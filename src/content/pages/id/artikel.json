@@ -11,9 +11,8 @@
   "hero": {
     "title": "Artikel Kanopikaca",
     "body": "Panduan praktis seputar kanopi kaca rangka hollow untuk pemilik rumah dan kontraktor.",
-    "image": "ilustrasi/ruko-terang.png",
-    "imageDark": "ilustrasi/ruko-gelap.png",
-    "imageAlt": "Ilustrasi 3D kanopi kaca muka ruko",
+    "image": "visual/visual-ruko.jpg",
+    "imageAlt": "Ilustrasi kanopi kaca dengan braket kantilever besi hollow di muka deretan ruko",
     "ctas": [
       {
         "label": "Tanya via WhatsApp",

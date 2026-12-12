@@ -21,3 +21,20 @@ describe('audit klaim (konten)', () => {
     expect(auditContent('kaca tempered 10 mm', 'x.md')).toEqual([]);
   });
 });
+
+describe('audit label ilustrasi (gambar visual realistis)', () => {
+  const img = '<img src="/_astro/visual-rumah.Ab12.webp" alt="x">';
+  const label = '<span data-label="ilustrasi">Ilustrasi</span>';
+  it('menolak gambar visual tanpa label "Ilustrasi"', () => {
+    expect(auditHtml(`<div>${img}</div>`, '/')).toHaveLength(1);
+  });
+  it('gambar visual dengan label lolos', () => {
+    expect(auditHtml(`<div>${img}${label}</div>`, '/')).toEqual([]);
+  });
+  it('setiap gambar visual butuh labelnya sendiri', () => {
+    expect(auditHtml(`<div>${img}${label}</div><div>${img}</div>`, '/')).toHaveLength(1);
+  });
+  it('gambar biasa tidak butuh label', () => {
+    expect(auditHtml('<img src="/_astro/foto-proyek.Ab12.webp">', '/')).toEqual([]);
+  });
+});

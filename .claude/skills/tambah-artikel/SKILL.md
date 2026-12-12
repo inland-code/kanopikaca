@@ -27,7 +27,8 @@ description: Gunakan saat pemilik meminta artikel blog baru atau riset kata kunc
 
 ## 3. Gambar
 
-Sampai foto proyek asli tersedia, pakai ilustrasi yang ada di `src/assets/images/ilustrasi/` (versi `-terang`).
+Sampai foto proyek asli tersedia, pakai visual yang ada di `src/assets/images/visual/` (`visual-rumah.jpg`, `visual-carport.jpg`,
+`visual-ruko.jpg`, `visual-detail.jpg`); label "Ilustrasi" muncul otomatis. Alt teks diawali "Ilustrasi …" / "Illustration of …".
 Foto baru dari pemilik: simpan di `src/assets/images/<folder>/`, nama file deskriptif. Jangan memakai foto stok yang
 tampak seperti proyek Kanopikaca.
 

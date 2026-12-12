@@ -11,9 +11,8 @@
   "hero": {
     "title": "Kontak Kanopikaca",
     "body": "Kirim foto lokasi dan ukuran kasar, atau isi formulir di bawah. Kami akan membalas lewat WhatsApp.",
-    "image": "ilustrasi/carport-terang.png",
-    "imageDark": "ilustrasi/carport-gelap.png",
-    "imageAlt": "Ilustrasi 3D kanopi kaca carport",
+    "image": "visual/visual-carport.jpg",
+    "imageAlt": "Ilustrasi kanopi kaca carport rangka besi hollow dengan dua tiang dan mobil di bawahnya",
     "ctas": [
       {
         "label": "Chat WhatsApp",

@@ -7,8 +7,8 @@ seo:
   description: "Panduan merawat kanopi kaca rangka hollow: membersihkan kaca, mengecek sealant dan talang, serta mencegah dan menangani karat pada rangka besi."
 excerpt: "Kanopi kaca tidak butuh perawatan rumit, tapi beberapa kebiasaan kecil menjaga kaca tetap bening, sealant rapat, dan rangka hollow bebas karat."
 category: perawatan
-image: ilustrasi/rumah-terang.png
-imageAlt: "Ilustrasi 3D kanopi kaca rangka hollow di teras rumah"
+image: visual/visual-rumah.jpg
+imageAlt: "Ilustrasi kanopi kaca rangka besi hollow dengan besi tarik di teras rumah"
 publishedAt: 2026-12-12
 faq:
   - q: "Seberapa sering kanopi kaca perlu dibersihkan?"

@@ -7,8 +7,8 @@ seo:
   description: "Comparing glass, uPVC (Alderon) and polycarbonate canopy roofing: looks, light, rain noise, upkeep, lifespan and cost, to help you choose a canopy roof."
 excerpt: "Glass, uPVC and polycarbonate are all popular canopy roofs. Here are the pros and cons of each so you can choose what fits your needs."
 category: panduan
-image: ilustrasi/ruko-terang.png
-imageAlt: "3D illustration of a suspended glass canopy on a shophouse front"
+image: visual/visual-ruko.jpg
+imageAlt: "Illustration of a glass canopy on hollow steel cantilever brackets along a row of shophouses"
 publishedAt: 2026-12-12
 faq:
   - q: "Is a glass canopy hotter than uPVC?"

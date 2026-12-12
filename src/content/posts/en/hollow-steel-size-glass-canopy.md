@@ -7,8 +7,8 @@ seo:
   description: "Common hollow steel sizes for glass canopies: wall beams, rafters, purlins and posts, plus the span and wall-thickness factors that decide the final choice."
 excerpt: "Hollow sizes decide a glass canopy's strength and price. Here are the sizes commonly used on the market and why the final sizes differ from site to site."
 category: panduan
-image: ilustrasi/carport-terang.png
-imageAlt: "3D illustration of a hollow steel carport canopy frame with front posts"
+image: visual/visual-carport.jpg
+imageAlt: "Illustration of a hollow steel glass carport canopy on two columns with a car underneath"
 publishedAt: 2026-12-12
 faq:
   - q: "Is 4×4 hollow enough for a glass canopy?"

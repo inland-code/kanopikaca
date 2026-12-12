@@ -7,8 +7,8 @@ seo:
   description: "Tempered vs laminated glass for canopies: strength, how each breaks, common thicknesses, cost and when to choose each type for homes, carports and shophouses."
 excerpt: "Both are safety glass, but they behave very differently when they break. Here is how tempered and laminated compare for home, carport and shophouse canopies."
 category: material
-image: ilustrasi/detail-terang.png
-imageAlt: "3D illustration of glass panels on a hollow steel canopy frame"
+image: visual/visual-detail.jpg
+imageAlt: "Illustration of a canopy detail: hollow steel frame, tie rod, and wall plate"
 publishedAt: 2026-12-12
 faq:
   - q: "Which is stronger, tempered or laminated?"

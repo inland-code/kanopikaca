@@ -15,7 +15,9 @@ screenshot bila perlu.
 - **Jangan mengarang** harga Kanopikaca, garansi, sertifikasi, jumlah proyek, testimoni, atau statistik. Tabel biaya
   hanya **kisaran pasar** dengan keterangan ("kisaran pasar Jabodetabek <tahun>, bukan penawaran Kanopikaca").
 - Klaim yang boleh: "dibuat/difabrikasi di **workshop sendiri**", "bagian dari grup Inland".
-- Jangan memakai foto stok yang tampak seperti proyek Kanopikaca. Sampai foto asli ada, gambar = ilustrasi 3D.
+- Jangan memakai foto stok yang tampak seperti proyek Kanopikaca. Sampai foto asli ada, gambar = **visual realistis
+  buatan AI** di `src/assets/images/visual/visual-*.jpg` yang **wajib berlabel "Ilustrasi"** (komponen
+  `IllustrationLabel`; `brand-audit` menggagalkan build bila label hilang). Jangan sebut visual ini sebagai proyek/hasil kerja.
 - Kontak & alamat = data Inland (`src/data/site.json`). Jangan ganti tanpa diminta.
 - Kanopikaca, Inland (https://inland.co.id), dan Rope Access Center (https://ropeaccesscenter.id) **satu grup** dan
   saling menautkan. JSON-LD: `parentOrganization` = Inland. Jangan mengubah situs Inland/RAC dari repo ini.
@@ -43,5 +45,6 @@ Skill proyek di `.claude/skills/`: `tambah-artikel`, `cek-sebelum-merge`.
   ID di root, EN di `/en/`. Menu di `src/data/navigation.ts`. Data bisnis di `src/data/site.json`.
 - Section khusus Kanopikaca: `steps` (langkah kerja) dan `imageDark` (gambar versi gelap) di hero & `accordion-media`.
 - Batas SEO di `src/content/schema.ts`: judul SEO ≤ 70 (ideal ≤ 60), meta description 50–170 (ideal 120–160).
-- Ilustrasi 3D: `scripts/illustrations/` (three.js) → `npm run illustrations` → `src/assets/images/ilustrasi/<scene>-{terang,gelap}.png`.
+- Gambar: `src/assets/images/visual/visual-{rumah,carport,ruko,detail,detail-malam}.jpg` (dibuat pemilik di ChatGPT,
+  versi malam dipakai sebagai `imageDark`). Skrip ilustrasi 3D lama (`scripts/illustrations/`, `npm run illustrations`) masih ada.
 - Dokumentasi: `docs/PLAN.md` (riwayat keputusan), `docs/DASHBOARD.md`, `docs/brand/`.

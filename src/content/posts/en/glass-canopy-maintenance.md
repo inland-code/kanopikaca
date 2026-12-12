@@ -7,8 +7,8 @@ seo:
   description: "A guide to maintaining a hollow-frame glass canopy: cleaning the glass, checking sealant and gutters, and preventing and treating rust on the steel frame."
 excerpt: "Glass canopies need little upkeep, but a few small habits keep the glass clear, the sealant tight and the hollow frame free of rust."
 category: perawatan
-image: ilustrasi/rumah-terang.png
-imageAlt: "3D illustration of a hollow-frame glass canopy over a house terrace"
+image: visual/visual-rumah.jpg
+imageAlt: "Illustration of a hollow steel glass canopy with tie rods over a house terrace"
 publishedAt: 2026-12-12
 faq:
   - q: "How often should a glass canopy be cleaned?"

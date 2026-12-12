@@ -15,7 +15,7 @@ npm run preview           # sajikan dist/ + Worker lewat Wrangler
 npm run check             # type check situs + Worker
 npm test                  # unit test (Worker, skema, JSON-LD)
 npm run format            # Prettier
-npm run illustrations     # render ulang ilustrasi 3D (butuh Chromium Playwright)
+npm run illustrations     # render ilustrasi 3D cadangan (butuh Chromium Playwright)
 ```
 
 Deploy: setiap push ke `main` otomatis di-build & di-deploy oleh **Cloudflare Workers Builds**.
