@@ -1,7 +1,6 @@
 ---
 import { Picture } from 'astro:assets';
 import Breadcrumbs from './Breadcrumbs.astro';
-import IllustrationLabel from '@/components/IllustrationLabel.astro';
 import WhatsAppIcon from './icons/WhatsAppIcon.astro';
 import type { Locale } from '@/i18n/config';
 import { imageFor } from '@/lib/media';
@@ -52,7 +51,6 @@ const cls = { light: 'btn-light', dark: 'btn-dark', whatsapp: 'btn-dark', outlin
         class:list={['absolute inset-0 hidden size-full dark:block', fit]}
       />
     )}
-    <IllustrationLabel image={image} locale={locale} />
     {!illustration && (
       <div
         class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-black/10"

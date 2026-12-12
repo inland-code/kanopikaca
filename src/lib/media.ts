@@ -18,11 +18,3 @@ export function imageFor(path: string): ImageMetadata {
 export function listImages(): string[] {
   return Object.keys(images).map((k) => k.replace('/src/assets/images/', ''));
 }
-
-/**
- * Gambar visual realistis buatan AI (folder visual/, file visual-*): bukan foto proyek Kanopikaca,
- * jadi wajib tampil dengan label "Ilustrasi" (dicek brand-audit saat build).
- */
-export function needsIllustrationLabel(path: string): boolean {
-  return path.startsWith('visual/');
-}

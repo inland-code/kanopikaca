@@ -17,8 +17,8 @@ screenshot bila perlu.
   arahkan ke penawaran via WhatsApp/Kontak. `/harga-kanopi-kaca/` dialihkan 301 ke `/kontak/` (`public/_redirects`).
 - Klaim yang boleh: "dibuat/difabrikasi di **workshop sendiri**", "bagian dari grup Inland".
 - Jangan memakai foto stok yang tampak seperti proyek Kanopikaca. Sampai foto asli ada, gambar = **visual realistis
-  buatan AI** di `src/assets/images/visual/visual-*.jpg` yang **wajib berlabel "Ilustrasi"** (komponen
-  `IllustrationLabel`; `brand-audit` menggagalkan build bila label hilang). Jangan sebut visual ini sebagai proyek/hasil kerja.
+  buatan AI** di `src/assets/images/visual/visual-*.jpg`. Label "Ilustrasi" di atas gambar **dihapus atas permintaan
+  pemilik (Des 2026)**; alt teks tetap diawali "Ilustrasi …". Jangan sebut visual ini sebagai proyek/hasil kerja.
 - Kontak & alamat = data Inland (`src/data/site.json`). Jangan ganti tanpa diminta.
 - Kanopikaca, Inland (https://inland.co.id), dan Rope Access Center (https://ropeaccesscenter.id) **satu grup** dan
   saling menautkan. JSON-LD: `parentOrganization` = Inland. Jangan mengubah situs Inland/RAC dari repo ini.

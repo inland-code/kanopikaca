@@ -106,27 +106,6 @@ export async function renderOg(opts: { title: string; eyebrow?: string; photoPat
     ),
     h('div', { display: 'flex', position: 'relative', width: 560, height: H, flexShrink: 0 }, [
       h('img', { width: 560, height: H, objectFit: 'cover' }, undefined, { src: photo, width: 560, height: H }),
-      // Gambar visual buatan AI bukan foto proyek: beri label, sama seperti di halaman.
-      ...(opts.photoPath.includes('/visual/')
-        ? [
-            h(
-              'div',
-              {
-                display: 'flex',
-                position: 'absolute',
-                left: 24,
-                bottom: 24,
-                background: 'rgba(30,42,53,0.8)',
-                color: '#fff',
-                borderRadius: 999,
-                padding: '8px 18px',
-                fontSize: 22,
-                fontWeight: 700,
-              },
-              opts.locale === 'en' ? 'Illustration' : 'Ilustrasi',
-            ),
-          ]
-        : []),
     ]),
   ]);
 

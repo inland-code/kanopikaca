@@ -1,6 +1,5 @@
 ---
 /** Tampilan artikel (konten dari src/content/posts). */
-import IllustrationLabel from '@/components/IllustrationLabel.astro';
 import { Image } from 'astro:assets';
 import { render } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -109,7 +108,6 @@ const jsonLd: object[] = [
             sizes="(min-width: 1024px) 40vw, 100vw"
             class="aspect-[4/3] w-full rounded-card object-cover shadow-card"
           />
-          <IllustrationLabel image={data.image} locale={locale} />
         </div>
       </div>
     </header>
