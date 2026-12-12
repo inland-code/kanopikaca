@@ -44,7 +44,7 @@ export class GitHub {
         Accept: accept,
         Authorization: `Bearer ${this.env.GITHUB_TOKEN}`,
         'X-GitHub-Api-Version': '2022-11-28',
-        'User-Agent': 'inland-dashboard',
+        'User-Agent': 'kanopikaca-dashboard',
         ...(init.body ? { 'Content-Type': 'application/json' } : {}),
       },
     });
@@ -91,8 +91,8 @@ export class GitHub {
         content: opts.base64 ?? utf8ToBase64(opts.text ?? ''),
         branch: this.env.GITHUB_BRANCH,
         ...(opts.sha ? { sha: opts.sha } : {}),
-        committer: { name: 'Inland Dashboard', email: 'dashboard@inland.co.id' },
-        author: { name: 'Inland Dashboard', email: opts.author.includes('@') ? opts.author : 'dashboard@inland.co.id' },
+        committer: { name: 'Kanopikaca Dashboard', email: 'dashboard@kanopikaca.id' },
+        author: { name: 'Kanopikaca Dashboard', email: opts.author.includes('@') ? opts.author : 'dashboard@kanopikaca.id' },
       }),
     });
     const data = (await res.json()) as { content: { sha: string }; commit: { sha: string } };
@@ -107,7 +107,7 @@ export class GitHub {
         message,
         sha,
         branch: this.env.GITHUB_BRANCH,
-        committer: { name: 'Inland Dashboard', email: 'dashboard@inland.co.id' },
+        committer: { name: 'Kanopikaca Dashboard', email: 'dashboard@kanopikaca.id' },
       }),
     });
   }

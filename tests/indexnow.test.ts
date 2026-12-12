@@ -24,9 +24,9 @@ function fakeDb(initial: Record<string, string> = {}) {
 
 const manifest = (over: Partial<IndexNowManifest> = {}): IndexNowManifest => ({
   production: true,
-  host: 'inland.co.id',
+  host: 'kanopikaca.id',
   key: 'a'.repeat(32),
-  urls: { 'https://inland.co.id/': 'h1', 'https://inland.co.id/artikel/': 'h2' },
+  urls: { 'https://kanopikaca.id/': 'h1', 'https://kanopikaca.id/artikel/': 'h2' },
   ...over,
 });
 
@@ -42,7 +42,7 @@ describe('IndexNow', () => {
   });
 
   it('mengirim URL berubah lalu menyimpan hash; kiriman berikutnya kosong', async () => {
-    const { db, rows } = fakeDb({ 'https://inland.co.id/': 'h1' });
+    const { db, rows } = fakeDb({ 'https://kanopikaca.id/': 'h1' });
     const calls: { url: string; body: { urlList: string[]; keyLocation: string } }[] = [];
     const fetcher = (async (url: string, init: RequestInit) => {
       calls.push({ url, body: JSON.parse(init.body as string) });
@@ -52,9 +52,9 @@ describe('IndexNow', () => {
 
     expect(await runIndexNow(env, fetcher)).toEqual({ submitted: 1, status: 202 });
     expect(calls[0]!.url).toBe('https://api.indexnow.org/indexnow');
-    expect(calls[0]!.body.urlList).toEqual(['https://inland.co.id/artikel/']);
-    expect(calls[0]!.body.keyLocation).toBe(`https://inland.co.id/${'a'.repeat(32)}.txt`);
-    expect(rows.get('https://inland.co.id/artikel/')).toBe('h2');
+    expect(calls[0]!.body.urlList).toEqual(['https://kanopikaca.id/artikel/']);
+    expect(calls[0]!.body.keyLocation).toBe(`https://kanopikaca.id/${'a'.repeat(32)}.txt`);
+    expect(rows.get('https://kanopikaca.id/artikel/')).toBe('h2');
 
     expect(await runIndexNow(env, fetcher)).toEqual({ submitted: 0 });
     expect(calls).toHaveLength(1);

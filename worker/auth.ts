@@ -8,8 +8,8 @@ import type { Env } from './env';
  * Sesi: cookie HttpOnly + Secure + SameSite=Lax berisi {login, exp} yang ditandatangani HMAC-SHA256.
  */
 
-const COOKIE = 'inland_admin';
-const STATE_COOKIE = 'inland_oauth_state';
+const COOKIE = 'kanopikaca_admin';
+const STATE_COOKIE = 'kanopikaca_oauth_state';
 const SESSION_DAYS = 7;
 
 export class AuthError extends Error {}
@@ -123,7 +123,7 @@ export async function handleAuth(request: Request, env: Env, url: URL): Promise<
 
     const tokenRes = await fetch(`${web}/login/oauth/access_token`, {
       method: 'POST',
-      headers: { Accept: 'application/json', 'Content-Type': 'application/json', 'User-Agent': 'inland-dashboard' },
+      headers: { Accept: 'application/json', 'Content-Type': 'application/json', 'User-Agent': 'kanopikaca-dashboard' },
       body: JSON.stringify({
         client_id: env.GITHUB_OAUTH_CLIENT_ID,
         client_secret: env.GITHUB_OAUTH_CLIENT_SECRET,
@@ -135,7 +135,7 @@ export async function handleAuth(request: Request, env: Env, url: URL): Promise<
     if (!token) return back('?login=token');
     const gh = (path: string) =>
       fetch(`${apiBase}${path}`, {
-        headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'User-Agent': 'inland-dashboard' },
+        headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'User-Agent': 'kanopikaca-dashboard' },
       });
 
     const user = (await (await gh('/user')).json()) as { login?: string };

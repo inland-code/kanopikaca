@@ -4,10 +4,10 @@ import { createSession, requireAdmin } from '../worker/auth';
 import { assertAllowed } from '../worker/github';
 import type { Env } from '../worker/env';
 
-const ORIGIN = 'https://inland.example';
+const ORIGIN = 'https://kanopikaca.example';
 const baseEnv = {
   WHATSAPP_NUMBER: '628567700883',
-  GITHUB_REPO: 'inland-code/inland.co.id',
+  GITHUB_REPO: 'inland-code/kanopikaca',
   GITHUB_BRANCH: 'main',
   ASSETS: { fetch: async () => new Response('asset') },
 } as unknown as Env;
@@ -25,23 +25,29 @@ const post = (body: Record<string, string>, headers: Record<string, string> = {}
 describe('POST /api/contact', () => {
   it('mengarahkan ke WhatsApp dengan pesan terisi', async () => {
     const res = await call(
-      post({ name: 'Budi', phone: '0812', service: 'Renovasi', message: 'Halo', locale: 'id', page: '/kontak-inland/' }),
+      post({ name: 'Budi', phone: '0812', service: 'Kanopi carport', message: 'Halo', locale: 'id', page: '/kontak/' }),
     );
     expect(res.status).toBe(303);
     const loc = decodeURIComponent(res.headers.get('location') ?? '');
     expect(loc).toContain('https://wa.me/628567700883?text=');
-    expect(loc).toContain('Halo Inland, saya Budi.');
-    expect(loc).toContain('Kebutuhan: Renovasi');
+    expect(loc).toContain('Halo Kanopikaca, saya Budi.');
+    expect(loc).toContain('Kebutuhan: Kanopi carport');
   });
 
   it('menolak kiriman tanpa nama/pesan', async () => {
-    const res = await call(post({ name: '', message: '', page: '/kontak-inland/' }));
-    expect(res.headers.get('location')).toBe('/kontak-inland/?error=required#form');
+    const res = await call(post({ name: '', message: '', page: '/kontak/' }));
+    expect(res.headers.get('location')).toBe('/kontak/?error=required#form');
+  });
+
+  it('gagal validasi kembali ke /kontak/ bila page kosong', async () => {
+    const res = await call(post({ name: '', message: '', locale: 'id' }));
+    expect(res.status).toBe(303);
+    expect(res.headers.get('location')).toBe('/kontak/?error=required#form');
   });
 
   it('mengabaikan bot (honeypot) tanpa membuka WhatsApp', async () => {
-    const res = await call(post({ name: 'Bot', message: 'spam', website: 'x', page: '/kontak-inland/' }));
-    expect(res.headers.get('location')).toBe('/kontak-inland/');
+    const res = await call(post({ name: 'Bot', message: 'spam', website: 'x', page: '/kontak/' }));
+    expect(res.headers.get('location')).toBe('/kontak/');
   });
 
   it('menolak origin lain (CSRF)', async () => {
@@ -63,7 +69,7 @@ describe('login dashboard (sesi)', () => {
     SESSION_SECRET: 'x'.repeat(40),
     ADMIN_GITHUB_USERS: 'inland-code',
   } as Env;
-  const withCookie = (v: string) => new Request(`${ORIGIN}/api/admin/me`, { headers: { cookie: `inland_admin=${v}` } });
+  const withCookie = (v: string) => new Request(`${ORIGIN}/api/admin/me`, { headers: { cookie: `kanopikaca_admin=${v}` } });
 
   it('menerima cookie sesi yang valid', async () => {
     expect(await requireAdmin(withCookie(await createSession(env.SESSION_SECRET!, 'inland-code')), env)).toBe('inland-code');

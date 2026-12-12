@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "inland-co-id",
+  "name": "kanopikaca-id",
   "compatibility_date": "2026-11-01",
   "main": "./worker/index.ts",
   // Situs statis dilayani dari edge Cloudflare; Worker hanya berjalan untuk /api/*.
@@ -16,7 +16,7 @@
   "vars": {
     "WHATSAPP_NUMBER": "628567700883",
     // Dashboard menyimpan perubahan dengan commit ke repo & branch ini (CI lalu build + deploy).
-    "GITHUB_REPO": "inland-code/inland.co.id",
+    "GITHUB_REPO": "inland-code/kanopikaca",
     "GITHUB_BRANCH": "main",
     // Akun GitHub yang boleh masuk dashboard (dipisah koma).
     "ADMIN_GITHUB_USERS": "inland-code",
@@ -27,12 +27,12 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "inland-db",
-      "database_id": "d30f651e-4725-4bae-9a12-3bb54a703856",
+      "database_name": "kanopikaca-db",
+      "database_id": "GANTI-SETELAH-wrangler-d1-create",
       "migrations_dir": "migrations",
     },
   ],
   "observability": { "enabled": true },
   // IndexNow otomatis tiap jam: kirim URL baru/berubah (worker/indexnow.ts).
-  "triggers": { "crons": ["41 * * * *"] },
+  "triggers": { "crons": ["7 * * * *"] },
 }

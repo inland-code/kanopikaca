@@ -1,5 +1,5 @@
 /**
- * Worker Inland.
+ * Worker Kanopikaca.
  * - Halaman & aset statis dilayani langsung oleh Cloudflare (Workers Static Assets);
  *   Worker ini hanya dijalankan untuk /api/* (lihat run_worker_first di wrangler.jsonc).
  * - POST /api/contact : simpan formulir ke D1 lalu redirect 303 ke WhatsApp dengan pesan terisi.
@@ -48,7 +48,7 @@ async function handleContact(request: Request, env: Env, ctx: ExecutionContext):
   const form = await request.formData();
   const locale = clean(form.get('locale'), 2) === 'en' ? 'en' : 'id';
   const page = clean(form.get('page'), LIMITS.page);
-  const back = page.startsWith('/') ? page : locale === 'en' ? '/en/contact/' : '/kontak-inland/';
+  const back = page.startsWith('/') ? page : locale === 'en' ? '/en/contact/' : '/kontak/';
 
   // Honeypot: bot mengisi field tersembunyi -> abaikan diam-diam.
   if (clean(form.get('website'), 100)) return redirect(back);
@@ -99,7 +99,7 @@ async function handleContact(request: Request, env: Env, ctx: ExecutionContext):
 
   const en = locale === 'en';
   const header = [
-    en ? `Hello Inland, my name is ${name}.` : `Halo Inland, saya ${name}.`,
+    en ? `Hello Kanopikaca, my name is ${name}.` : `Halo Kanopikaca, saya ${name}.`,
     ...(service ? [en ? `Service: ${service}` : `Kebutuhan: ${service}`] : []),
     ...(phone ? [en ? `WhatsApp: ${phone}` : `No. WA: ${phone}`] : []),
   ];
