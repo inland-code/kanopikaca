@@ -6,16 +6,16 @@
   "contentStatus": "draft",
   "seo": {
     "title": "About Kanopikaca – Hollow-Frame Glass Canopy Specialist",
-    "description": "Kanopikaca is a specialist brand of the Inland group for hollow steel frame glass canopy fabrication and installation, with its own workshop for the frames."
+    "description": "Kanopikaca is the glass canopy specialist of the Inland group. We build steel frames in our own workshop and install them at homes, shophouses and buildings."
   },
   "hero": {
     "title": "About Kanopikaca",
-    "body": "Kanopikaca focuses on one thing: hollow steel frame glass canopies. Frames are built in our own workshop and installed with the glass at homes, shophouses and buildings.",
+    "body": "We do one thing: glass canopies. We build the frames in our own workshop and install them ourselves at homes, shophouses and buildings.",
     "image": "visual/visual-rumah.jpg",
     "imageAlt": "Illustration of a hollow steel glass canopy with tie rods over a house terrace",
     "ctas": [
       {
-        "label": "Contact us",
+        "label": "Chat on WhatsApp",
         "href": "#whatsapp",
         "variant": "whatsapp"
       },
@@ -38,16 +38,16 @@
       "numbered": true,
       "items": [
         {
-          "title": "Our own workshop",
-          "text": "Frames are cut, welded and painted in our workshop, so size and finish are checked before delivery."
+          "title": "Built in our own workshop",
+          "text": "Frames are cut, welded and painted in our workshop. We check the sizes and finish before they go to site."
         },
         {
-          "title": "One trade, done well",
-          "text": "With a single focus, details like slope, rubber, sealant and gutters become routine rather than extras."
+          "title": "One job, done every day",
+          "text": "Because glass canopies are all we do, small details like slope, rubber seals, sealant and gutters are second nature."
         },
         {
-          "title": "Drawings before production",
-          "text": "Clients and contractors see hollow sizes, glass layout and post positions before any steel is cut."
+          "title": "Drawing first, then production",
+          "text": "You see the design, frame sizes, glass layout and post positions before we start building."
         }
       ],
       "eyebrow": "How we work"
@@ -55,27 +55,27 @@
     {
       "type": "steps",
       "eyebrow": "How we work",
-      "title": "From site survey to handover",
+      "title": "Five steps, from site visit to finished canopy",
       "items": [
         {
-          "title": "Survey & measure",
-          "text": "We check the wall, the span and how rainwater will drain."
+          "title": "Site visit",
+          "text": "We come to measure and check your walls and where the rainwater will run."
         },
         {
-          "title": "Drawing & quote",
-          "text": "A shop drawing, hollow sizes, glass type and an itemised price."
+          "title": "Design & quote",
+          "text": "You receive a drawing of the canopy, the frame sizes, the glass type and a cost breakdown."
         },
         {
-          "title": "Fabrication",
-          "text": "Hollow sections are cut, welded and painted in our workshop."
+          "title": "Workshop production",
+          "text": "The frame is cut, welded and painted in our workshop."
         },
         {
           "title": "Installation",
-          "text": "The frame and glass are installed on site."
+          "text": "Our team installs the frame and glass at your property."
         },
         {
           "title": "Handover",
-          "text": "We check sealant and slope together and explain basic care."
+          "text": "We check the result with you and share simple care tips."
         }
       ]
     },
@@ -83,7 +83,7 @@
       "type": "service-cards",
       "eyebrow": "Inland group",
       "title": "Part of the Inland group",
-      "intro": "Kanopikaca is a specialist brand within the Inland group.",
+      "intro": "Kanopikaca is part of the Inland group, alongside these two brands.",
       "items": [
         {
           "icon": "contractor",
@@ -95,7 +95,7 @@
         {
           "icon": "rope",
           "title": "Rope Access Center",
-          "text": "Rope access training and services for work at height.",
+          "text": "Training and services for working at height on ropes (rope access).",
           "href": "https://ropeaccesscenter.id/en/",
           "links": []
         }
@@ -103,10 +103,10 @@
     },
     {
       "type": "cta",
-      "title": "Let’s talk about your canopy",
-      "text": "Tell us what you need on WhatsApp.",
+      "title": "Tell us about your canopy plans",
+      "text": "Send photos of the spot on WhatsApp. We help from design to installation.",
       "button": {
-        "label": "Chat on WhatsApp",
+        "label": "Chat on WhatsApp now",
         "href": "#whatsapp"
       },
       "tone": "brand"

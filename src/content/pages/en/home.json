@@ -6,16 +6,16 @@
   "contentStatus": "draft",
   "seo": {
     "title": "Kanopikaca – Hollow-Frame Glass Canopies, Jakarta",
-    "description": "Fabrication and installation of hollow steel frame glass canopies for homes, carports, shophouses and buildings in Greater Jakarta, built in our own workshop."
+    "description": "Neat, sturdy glass canopies for terraces, carports, shophouses and buildings in Greater Jakarta. Frames built in our own workshop and installed by our team."
   },
   "hero": {
-    "title": "Hollow-frame glass canopies, built in our own workshop",
-    "body": "For carports, terraces and entrances through to shophouse and office fronts. The hollow steel frame is fabricated and painted in our workshop, then installed with the glass at your site.",
+    "title": "Neat, sturdy glass canopies, made to fit your home",
+    "body": "Your terrace stays bright, your car stays dry, and your home looks more modern. We build the frame in our own workshop, and our own team installs it at your property.",
     "image": "visual/visual-rumah.jpg",
     "imageAlt": "Illustration of a hollow steel glass canopy with tie rods over a house terrace",
     "ctas": [
       {
-        "label": "Request a survey on WhatsApp",
+        "label": "Ask on WhatsApp",
         "href": "#whatsapp",
         "variant": "whatsapp"
       },
@@ -25,7 +25,7 @@
         "variant": "outline"
       }
     ],
-    "tagline": "Hollow-frame glass canopies · Greater Jakarta"
+    "tagline": "Glass canopy specialist · Greater Jakarta"
   },
   "sections": [
     {
@@ -33,45 +33,45 @@
       "items": [
         {
           "icon": "shield",
-          "title": "Tempered / laminated glass",
-          "text": "The glass type is chosen for the span and what happens underneath."
+          "title": "Built in our own workshop",
+          "text": "Made to fit your site, with a clean finish."
         },
         {
           "icon": "ruler",
-          "title": "Shop drawing before production",
-          "text": "Hollow sizes, rafter spacing and glass type are agreed on paper first."
+          "title": "Drawing first, then production",
+          "text": "You see and approve the design, frame sizes and glass type before we start building."
         },
         {
           "icon": "contractor",
           "title": "Part of the Inland group",
-          "text": "Sister company of Inland, a building and renovation contractor in Greater Jakarta."
+          "text": "Sister company of Inland, a home building and renovation contractor in Greater Jakarta."
         }
       ]
     },
     {
       "type": "service-cards",
-      "eyebrow": "Who it is for",
-      "title": "Homes, shophouses and projects",
-      "intro": "Choose your use case to see typical construction and key considerations.",
+      "eyebrow": "Services",
+      "title": "For homes, carports, shophouses and buildings",
+      "intro": "Pick the one closest to what you need.",
       "items": [
         {
           "icon": "home",
           "title": "Glass canopy for homes",
-          "text": "Terraces, entrances, drying areas and back yards with a neat hollow frame.",
+          "text": "For terraces, entrances, drying areas and back gardens. Stay bright and dry.",
           "href": "service-home",
           "links": []
         },
         {
           "icon": "car",
           "title": "Glass carport canopy",
-          "text": "Wide spans for one or two cars, with front posts and a gutter.",
+          "text": "Protects one or two cars from rain and sun without darkening the front of your home.",
           "href": "service-carport",
           "links": []
         },
         {
           "icon": "store",
-          "title": "Shophouses & buildings",
-          "text": "Shophouse fronts, offices, schools and clinics, with drawings and specifications for contractors.",
+          "title": "Glass canopy for shophouses & buildings",
+          "text": "A more modern look for shop fronts, offices, schools and clinics. We also work with contractors.",
           "href": "service-commercial",
           "links": []
         }
@@ -79,7 +79,7 @@
     },
     {
       "type": "accordion-media",
-      "title": "Parts of a hollow-frame glass canopy",
+      "title": "The parts of a glass canopy, so you choose well",
       "tone": "light",
       "imageSide": "right",
       "image": "visual/visual-detail.jpg",
@@ -89,70 +89,70 @@
       "items": [
         {
           "title": "Wall beam",
-          "text": "A hollow section bolted to the wall or column that carries the back of the canopy."
+          "text": "The steel bar bolted to your wall or column. It holds the back of the canopy."
         },
         {
           "title": "Rafters",
-          "text": "Sloping hollow members from the wall to the front; their spacing sets the width of each glass panel."
+          "text": "Steel bars running from the wall to the front. The gap between them sets the size of each glass panel."
         },
         {
           "title": "Purlins",
-          "text": "Cross members that lock the rafters together and help support the glass."
+          "text": "Cross bars that tie the rafters together, keep the frame rigid and help carry the glass."
         },
         {
           "title": "Front beam & posts",
-          "text": "Carry the front edge. Without posts, the front beam can hang from tie rods anchored to the wall."
+          "text": "Holds the front edge. If you don't want posts, the front beam can hang from tie rods fixed to the wall."
         },
         {
-          "title": "Glass panels",
-          "text": "Tempered or laminated glass laid on the frame with rubber strips and sealant."
+          "title": "Glass",
+          "text": "Tempered or laminated, laid on rubber strips with the joints sealed with sealant so it doesn't leak."
         },
         {
-          "title": "Finish & gutter",
-          "text": "Anti-rust primer and a top coat; the slope and a gutter carry rainwater away."
+          "title": "Paint & gutter",
+          "text": "The frame gets anti-rust paint. The canopy has a slight slope and a gutter so rainwater goes where it should."
         }
       ],
-      "eyebrow": "How it is built",
-      "intro": "So you can compare quotes fairly: these are the parts that decide strength and price."
+      "eyebrow": "Know the parts",
+      "intro": "Knowing the parts makes it easier to compare quotes from different suppliers."
     },
     {
       "type": "table",
-      "title": "Common options on the market",
-      "columns": ["Component", "Common market options"],
+      "title": "Common material choices",
+      "columns": ["Part", "Common options"],
       "rows": [
-        ["Hollow size", "4×4, 4×6, 4×8, 5×10 cm"],
-        ["Glass", "Tempered 8–10 mm · Laminated 5+5 / 6+6 mm"],
-        ["Glass colour", "Clear, tinted (smoke), frosted (sandblast)"],
+        ["Hollow (box) steel size", "4×4, 4×6, 4×8, 5×10 cm"],
+        ["Glass type", "Tempered 8–10 mm · Laminated 5+5 / 6+6 mm"],
+        ["Glass tint", "Clear, dark (smoke), or frosted (sandblast)"],
         ["Frame finish", "Primer + steel paint, or powder coating"],
-        ["Front support", "Hollow posts, or tie rods to the wall"]
+        ["Front support", "Steel posts, or tie rods to the wall"]
       ],
-      "note": "Common market options, not a fixed Kanopikaca specification. Final sizes are set after the survey and span calculation.",
-      "eyebrow": "Materials"
+      "note": "These are common market options, not our fixed specification. We choose the right sizes after the site visit and after measuring your canopy.",
+      "eyebrow": "Material options"
     },
     {
       "type": "steps",
       "eyebrow": "How we work",
-      "title": "From site survey to handover",
+      "title": "Five steps, from site visit to finished canopy",
       "items": [
         {
-          "title": "Survey & measure",
-          "text": "We check the wall, the span and how rainwater will drain."
+          "title": "Site visit",
+          "text": "We come to measure and check your walls and where the rainwater will run."
         },
         {
-          "title": "Drawing & quote",
-          "text": "A shop drawing, hollow sizes, glass type and an itemised price."
+          "title": "Design & quote",
+          "text": "You receive a drawing of the canopy, the frame sizes, the glass type and a cost breakdown."
         },
         {
-          "title": "Fabrication",
-          "text": "Hollow sections are cut, welded and painted in our workshop."
+          "title": "Workshop production",
+          "text": "The frame is cut, welded and painted in our workshop."
         },
         {
           "title": "Installation",
-          "text": "The frame and glass are installed on site."
+          "text": "Our team installs the frame and glass at your property."
         },
         {
           "title": "Handover",
-          "text": "We check sealant and slope together and explain basic care."
+          "text": "We check the result with you and share simple care tips."
         }
       ]
     },
@@ -161,40 +161,40 @@
       "title": "Frequently asked questions",
       "items": [
         {
-          "q": "Is tempered or laminated glass better?",
-          "a": "Tempered glass is stronger against impact and breaks into small granules. Laminated glass has two layers bonded with a film, so the pieces stay in place if it cracks. Many designers prefer laminated over walkways; we match the choice to the span and your budget."
+          "q": "Tempered or laminated glass?",
+          "a": "Tempered glass is toughened; if it breaks, it crumbles into small, blunt pieces. Laminated glass is two sheets bonded with a film; if it cracks, the pieces stay stuck together and don't fall. Over walkways and parked cars, laminated is a common choice. We help you match it to the canopy size and your budget."
         },
         {
-          "q": "Can a hollow steel frame rust?",
-          "a": "Hollow steel can rust if the paint is damaged or water sits on it. That is why the frame gets an anti-rust primer before the top coat, welds are cleaned up and the canopy is sloped so water does not pool. Paint scratches should be touched up quickly."
+          "q": "Can the steel frame rust?",
+          "a": "Yes, if the paint gets damaged or water sits on it. That's why we apply an anti-rust primer before the top coat, smooth the welds, and give the canopy a slight slope so water runs off. If the paint gets scratched, touch it up soon."
         },
         {
           "q": "How long does it take?",
-          "a": "It depends on the size and the production queue. We state the fabrication and installation schedule in the quote after the survey."
+          "a": "It depends on the canopy size and our workshop queue. We include an estimated production and installation schedule in the quote, after the site visit."
         },
         {
           "q": "Does a glass canopy need posts?",
-          "a": "Not always. A shallow canopy can hang from tie rods anchored to the wall, as long as the wall or column is strong enough. Deep spans such as carports usually need front posts."
+          "a": "Not always. A canopy that doesn't stick out too far can hang from tie rods fixed to the wall, as long as the wall or column is strong. Deeper canopies, like carports, usually still need posts at the front."
         }
       ],
-      "eyebrow": "FAQ"
+      "eyebrow": "Questions"
     },
     {
       "type": "latest-posts",
       "eyebrow": "Articles",
-      "title": "Glass canopy guides",
+      "title": "Worth reading before you build",
       "limit": 3,
       "cta": {
-        "label": "All articles",
+        "label": "See all articles",
         "href": "articles"
       }
     },
     {
       "type": "cta",
-      "title": "Planning a glass canopy?",
-      "text": "Send photos of the site and rough measurements on WhatsApp. We will help you work out the frame and glass you need.",
+      "title": "Ready for a glass canopy?",
+      "text": "Send photos of the spot and rough measurements on WhatsApp. We will recommend a frame and glass that suit it.",
       "button": {
-        "label": "Chat on WhatsApp",
+        "label": "Chat on WhatsApp now",
         "href": "#whatsapp"
       },
       "tone": "brand"

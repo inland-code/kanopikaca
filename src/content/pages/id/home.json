@@ -6,16 +6,16 @@
   "contentStatus": "draft",
   "seo": {
     "title": "Kanopikaca – Kanopi Kaca Rangka Hollow Jabodetabek",
-    "description": "Fabrikasi dan pemasangan kanopi kaca rangka besi hollow untuk rumah, carport, ruko, dan gedung di Jabodetabek. Rangka dibuat di workshop sendiri."
+    "description": "Kanopi kaca rapi dan kokoh untuk teras, carport, ruko, dan gedung di Jabodetabek. Rangka besi dibuat di workshop sendiri, dipasang langsung oleh tim kami."
   },
   "hero": {
-    "title": "Kanopi kaca rangka hollow, dibuat di workshop sendiri",
-    "body": "Untuk carport, teras, dan pintu masuk rumah sampai muka ruko dan kantor. Rangka besi hollow difabrikasi dan dicat di workshop, lalu dipasang bersama kacanya di lokasi Anda.",
+    "title": "Kanopi kaca rapi dan kokoh, dibuat khusus untuk rumah Anda",
+    "body": "Teras tetap terang, mobil terlindung dari hujan, dan rumah tampak lebih modern. Rangkanya kami buat sendiri di workshop, lalu dipasang langsung oleh tim kami di lokasi Anda.",
     "image": "visual/visual-rumah.jpg",
     "imageAlt": "Ilustrasi kanopi kaca rangka besi hollow dengan besi tarik di teras rumah",
     "ctas": [
       {
-        "label": "Minta survei via WhatsApp",
+        "label": "Tanya lewat WhatsApp",
         "href": "#whatsapp",
         "variant": "whatsapp"
       },
@@ -25,7 +25,7 @@
         "variant": "outline"
       }
     ],
-    "tagline": "Kanopi kaca rangka hollow · Jabodetabek"
+    "tagline": "Spesialis kanopi kaca · Jabodetabek"
   },
   "sections": [
     {
@@ -33,45 +33,45 @@
       "items": [
         {
           "icon": "shield",
-          "title": "Kaca tempered / laminated",
-          "text": "Jenis kaca dipilih sesuai bentang dan fungsi area di bawahnya."
+          "title": "Dibuat di workshop sendiri",
+          "text": "Ukurannya pas dengan lokasi Anda dan finishing-nya rapi."
         },
         {
           "icon": "ruler",
-          "title": "Gambar kerja sebelum produksi",
-          "text": "Ukuran hollow, jarak kasau, dan jenis kaca disepakati di atas gambar."
+          "title": "Gambar dulu, baru produksi",
+          "text": "Anda melihat dan menyetujui desain, ukuran rangka, dan jenis kaca sebelum kami mulai membuat."
         },
         {
           "icon": "contractor",
           "title": "Bagian dari grup Inland",
-          "text": "Satu grup dengan Inland, kontraktor bangun dan renovasi di Jabodetabek."
+          "text": "Satu keluarga dengan Inland, kontraktor bangun dan renovasi rumah di Jabodetabek."
         }
       ]
     },
     {
       "type": "service-cards",
-      "eyebrow": "Untuk siapa",
-      "title": "Rumah tinggal, ruko, dan proyek",
-      "intro": "Pilih kebutuhan Anda untuk melihat contoh konstruksi dan pertimbangannya.",
+      "eyebrow": "Layanan",
+      "title": "Untuk rumah, carport, sampai ruko dan gedung",
+      "intro": "Pilih yang paling dekat dengan kebutuhan Anda.",
       "items": [
         {
           "icon": "home",
           "title": "Kanopi kaca rumah",
-          "text": "Teras, pintu masuk, area jemur, dan belakang rumah dengan rangka hollow yang rapi.",
+          "text": "Untuk teras, pintu masuk, tempat jemur, atau halaman belakang. Tetap terang, tidak kehujanan.",
           "href": "service-home",
           "links": []
         },
         {
           "icon": "car",
           "title": "Kanopi kaca carport",
-          "text": "Bentang lebar untuk satu atau dua mobil, dengan tiang depan dan talang.",
+          "text": "Melindungi satu atau dua mobil dari hujan dan panas, tanpa membuat depan rumah gelap.",
           "href": "service-carport",
           "links": []
         },
         {
           "icon": "store",
           "title": "Kanopi kaca ruko & gedung",
-          "text": "Muka ruko, kantor, sekolah, dan klinik. Gambar kerja dan spesifikasi untuk kontraktor.",
+          "text": "Muka ruko, kantor, sekolah, dan klinik jadi lebih modern. Kami juga melayani kontraktor.",
           "href": "service-commercial",
           "links": []
         }
@@ -79,7 +79,7 @@
     },
     {
       "type": "accordion-media",
-      "title": "Bagian-bagian kanopi kaca rangka hollow",
+      "title": "Kenali bagian-bagian kanopi kaca, biar tidak salah pilih",
       "tone": "light",
       "imageSide": "right",
       "image": "visual/visual-detail.jpg",
@@ -89,112 +89,112 @@
       "items": [
         {
           "title": "Balok dinding",
-          "text": "Hollow yang dibaut ke dinding atau kolom; menahan sisi belakang kanopi."
+          "text": "Besi yang dibaut ke dinding atau kolom rumah. Inilah yang menahan kanopi di sisi belakang."
         },
         {
-          "title": "Kasau (rangka miring)",
-          "text": "Hollow dari dinding ke depan; jaraknya menentukan lebar tiap panel kaca."
+          "title": "Kasau",
+          "text": "Besi yang membentang dari dinding ke depan. Jarak antar-kasau menentukan ukuran setiap lembar kaca."
         },
         {
           "title": "Gording",
-          "text": "Hollow melintang yang mengunci kasau dan ikut menopang kaca."
+          "text": "Besi melintang yang mengikat kasau supaya rangka kokoh dan ikut menopang kaca."
         },
         {
           "title": "Balok depan & tiang",
-          "text": "Menahan sisi depan. Tanpa tiang, balok depan bisa ditahan besi tarik ke dinding."
+          "text": "Menahan ujung depan kanopi. Kalau tidak mau pakai tiang, balok depan bisa digantung dengan besi tarik ke dinding."
         },
         {
-          "title": "Panel kaca",
-          "text": "Tempered atau laminated, dipasang di atas rangka dengan karet dan sealant."
+          "title": "Kaca",
+          "text": "Tempered atau laminated, diletakkan di atas karet lalu sambungannya ditutup sealant (lem karet) supaya tidak bocor."
         },
         {
-          "title": "Finishing & talang",
-          "text": "Cat dasar anti-karat lalu cat akhir; kemiringan dan talang mengalirkan air hujan."
+          "title": "Cat & talang",
+          "text": "Rangka dicat anti-karat. Kanopi dibuat sedikit miring dan diberi talang supaya air hujan mengalir ke tempatnya."
         }
       ],
-      "eyebrow": "Mengenal konstruksinya",
-      "intro": "Supaya Anda bisa membandingkan penawaran dengan adil: inilah komponen yang menentukan kekuatan dan harga."
+      "eyebrow": "Kenali konstruksinya",
+      "intro": "Dengan tahu bagian-bagiannya, Anda lebih mudah membandingkan penawaran dari beberapa tempat."
     },
     {
       "type": "table",
-      "title": "Pilihan umum di pasar",
-      "columns": ["Komponen", "Pilihan umum di pasar"],
+      "title": "Pilihan material yang umum dipakai",
+      "columns": ["Bagian", "Pilihan yang umum"],
       "rows": [
-        ["Ukuran hollow", "4×4, 4×6, 4×8, 5×10 cm"],
-        ["Kaca", "Tempered 8–10 mm · Laminated 5+5 / 6+6 mm"],
-        ["Warna kaca", "Bening, gelap (smoke), buram (sandblast/es)"],
+        ["Ukuran besi hollow (kotak)", "4×4, 4×6, 4×8, 5×10 cm"],
+        ["Jenis kaca", "Tempered 8–10 mm · Laminated 5+5 / 6+6 mm"],
+        ["Warna kaca", "Bening, gelap (smoke), atau buram (sandblast/es)"],
         ["Finishing rangka", "Cat dasar + cat besi, atau powder coating"],
-        ["Penyangga depan", "Tiang hollow, atau besi tarik ke dinding"]
+        ["Penopang depan", "Tiang besi, atau besi tarik ke dinding"]
       ],
-      "note": "Pilihan umum di pasar, bukan spesifikasi baku Kanopikaca. Ukuran final ditentukan setelah survei dan perhitungan bentang.",
-      "eyebrow": "Material"
+      "note": "Ini pilihan yang umum di pasaran, bukan ukuran baku kami. Ukuran yang tepat kami tentukan setelah survei dan menghitung lebar kanopi Anda.",
+      "eyebrow": "Pilihan material"
     },
     {
       "type": "steps",
       "eyebrow": "Cara kerja",
-      "title": "Dari survei sampai serah terima",
+      "title": "Lima langkah, dari survei sampai kanopi terpasang",
       "items": [
         {
-          "title": "Survei & ukur",
-          "text": "Cek dinding, bentang, dan aliran air di lokasi."
+          "title": "Survei lokasi",
+          "text": "Kami datang untuk mengukur dan mengecek kondisi dinding serta arah aliran air."
         },
         {
-          "title": "Gambar & penawaran",
-          "text": "Gambar kerja, ukuran hollow, jenis kaca, dan harga rinci."
+          "title": "Desain & penawaran",
+          "text": "Anda menerima gambar kanopi, ukuran rangka, jenis kaca, dan rincian biayanya."
         },
         {
-          "title": "Fabrikasi",
-          "text": "Hollow dipotong, dilas, dan dicat di workshop."
+          "title": "Produksi di workshop",
+          "text": "Rangka dipotong, dilas, dan dicat di workshop kami."
         },
         {
           "title": "Pemasangan",
-          "text": "Rangka dan kaca dipasang di lokasi."
+          "text": "Tim kami memasang rangka dan kaca di lokasi Anda."
         },
         {
           "title": "Serah terima",
-          "text": "Cek sealant, kemiringan, dan panduan perawatan."
+          "text": "Kami cek ulang hasilnya bersama Anda dan memberi tips perawatan."
         }
       ]
     },
     {
       "type": "faq",
-      "title": "Pertanyaan umum",
+      "title": "Yang sering ditanyakan",
       "items": [
         {
-          "q": "Lebih baik kaca tempered atau laminated?",
-          "a": "Tempered lebih kuat terhadap benturan dan bila pecah menjadi butiran kecil. Laminated terdiri dari dua lapis kaca dengan lapisan film, sehingga bila retak pecahannya tetap menempel. Untuk kanopi di atas area yang sering dilalui orang, banyak perencana memilih laminated; keputusan akhirnya kami sesuaikan dengan bentang dan anggaran."
+          "q": "Pilih kaca tempered atau laminated?",
+          "a": "Tempered adalah kaca yang diperkeras; kalau pecah, ia hancur menjadi butiran kecil yang tidak tajam. Laminated terdiri dari dua lembar kaca yang direkatkan lapisan film; kalau retak, pecahannya tetap menempel dan tidak jatuh. Untuk kanopi di atas tempat orang lalu-lalang atau mobil parkir, laminated sering jadi pilihan. Kami bantu menyesuaikannya dengan ukuran kanopi dan anggaran Anda."
         },
         {
-          "q": "Apakah rangka hollow bisa berkarat?",
-          "a": "Besi hollow bisa berkarat bila catnya rusak atau air menggenang. Karena itu rangka diberi cat dasar anti-karat sebelum cat akhir, sambungan las dirapikan, dan kemiringan dibuat agar air tidak tergenang. Goresan cat sebaiknya segera ditutup."
+          "q": "Apakah rangka besinya bisa berkarat?",
+          "a": "Bisa, kalau catnya terkelupas atau air sering menggenang. Karena itu rangka kami beri cat dasar anti-karat sebelum cat akhir, bekas lasnya dirapikan, dan kanopi dibuat sedikit miring supaya air tidak diam di atasnya. Kalau suatu saat catnya tergores, sebaiknya segera ditutup cat lagi."
         },
         {
           "q": "Berapa lama pengerjaannya?",
-          "a": "Tergantung ukuran dan antrean produksi. Jadwal fabrikasi dan pemasangan kami sampaikan di penawaran setelah survei."
+          "a": "Tergantung ukuran kanopi dan antrean di workshop. Perkiraan jadwal produksi dan pemasangan kami tuliskan di penawaran, setelah survei."
         },
         {
-          "q": "Apakah kanopi kaca harus memakai tiang?",
-          "a": "Tidak selalu. Kanopi yang tidak terlalu dalam bisa digantung dengan besi tarik ke dinding, asalkan dinding atau kolomnya cukup kuat. Untuk bentang dalam seperti carport, tiang depan biasanya diperlukan."
+          "q": "Apakah kanopi kaca harus pakai tiang?",
+          "a": "Tidak selalu. Kanopi yang tidak terlalu menjorok bisa digantung dengan besi tarik ke dinding, asalkan dinding atau kolomnya kuat. Untuk kanopi yang dalam, seperti carport, biasanya tetap perlu tiang di depan."
         }
       ],
-      "eyebrow": "FAQ"
+      "eyebrow": "Tanya jawab"
     },
     {
       "type": "latest-posts",
       "eyebrow": "Artikel",
-      "title": "Panduan kanopi kaca",
+      "title": "Baca dulu sebelum memasang",
       "limit": 3,
       "cta": {
-        "label": "Semua artikel",
+        "label": "Lihat semua artikel",
         "href": "articles"
       }
     },
     {
       "type": "cta",
-      "title": "Punya rencana kanopi kaca?",
-      "text": "Kirim foto lokasi dan ukuran kasar lewat WhatsApp. Kami bantu hitung kebutuhan rangka dan kacanya.",
+      "title": "Siap pasang kanopi kaca?",
+      "text": "Kirim foto lokasi dan perkiraan ukurannya lewat WhatsApp. Kami bantu rekomendasikan rangka dan kaca yang cocok.",
       "button": {
-        "label": "Chat WhatsApp",
+        "label": "Chat WhatsApp sekarang",
         "href": "#whatsapp"
       },
       "tone": "brand"

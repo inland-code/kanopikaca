@@ -6,16 +6,16 @@
   "contentStatus": "draft",
   "seo": {
     "title": "Kanopi Kaca Ruko & Gedung Rangka Hollow | Kanopikaca",
-    "description": "Kanopi kaca untuk muka ruko, kantor, sekolah, dan klinik. Rangka hollow buatan workshop sendiri, gambar kerja, dan spesifikasi material untuk kontraktor."
+    "description": "Kanopi kaca untuk muka ruko, kantor, sekolah, dan klinik. Tampilan lebih modern, fasad tetap terlihat. Siap bekerja sama dengan kontraktor dan konsultan."
   },
   "hero": {
     "title": "Kanopi kaca ruko & gedung",
-    "body": "Muka ruko dan pintu masuk gedung terlihat modern tanpa menutup tampilan fasad. Kami juga melayani kontraktor yang membutuhkan fabrikasi dan pemasangan kanopi kaca dalam proyeknya.",
+    "body": "Muka ruko dan pintu masuk gedung tampak lebih modern, tanpa menutupi wajah bangunan. Kami juga siap bekerja sama dengan kontraktor yang membutuhkan kanopi kaca di proyeknya.",
     "image": "visual/visual-ruko.jpg",
     "imageAlt": "Ilustrasi kanopi kaca dengan braket kantilever besi hollow di muka deretan ruko",
     "ctas": [
       {
-        "label": "Konsultasi via WhatsApp",
+        "label": "Tanya lewat WhatsApp",
         "href": "#whatsapp",
         "variant": "whatsapp"
       },
@@ -29,7 +29,7 @@
   "sections": [
     {
       "type": "accordion-media",
-      "title": "Konstruksi untuk ruko dan gedung",
+      "title": "Kanopi yang pas untuk muka ruko dan gedung",
       "tone": "light",
       "imageSide": "right",
       "image": "visual/visual-ruko.jpg",
@@ -37,27 +37,27 @@
       "numbered": true,
       "items": [
         {
-          "title": "Kanopi gantung dengan besi tarik",
-          "text": "Muka ruko sering tidak memungkinkan tiang di trotoar, sehingga balok depan ditahan besi tarik ke dinding di atasnya."
+          "title": "Tanpa tiang di trotoar",
+          "text": "Di depan ruko sering tidak ada tempat untuk tiang. Solusinya, kanopi digantung dengan besi tarik ke dinding di atasnya."
         },
         {
-          "title": "Angkur ke struktur",
-          "text": "Besi tarik dan balok dinding diangkur ke kolom atau balok beton, bukan ke dinding pengisi."
+          "title": "Dipasang ke struktur beton",
+          "text": "Rangka dan besi tarik dipasang ke kolom atau balok beton, bukan ke dinding bata biasa."
         },
         {
-          "title": "Panjang menerus",
-          "text": "Kanopi selebar beberapa unit ruko dibagi per modul agar mudah diangkut dan dipasang."
+          "title": "Bisa memanjang beberapa unit",
+          "text": "Kanopi untuk deretan ruko kami buat per bagian, supaya mudah dibawa dan dipasang."
         },
         {
-          "title": "Finishing seragam",
-          "text": "Warna rangka bisa disamakan dengan kusen atau fasad gedung."
+          "title": "Warna menyatu dengan bangunan",
+          "text": "Warna rangka bisa disamakan dengan kusen atau warna gedung."
         }
       ],
       "eyebrow": "Konstruksi"
     },
     {
       "type": "accordion-media",
-      "title": "Untuk kontraktor dan pemilik proyek",
+      "title": "Bekerja sama dengan kontraktor dan pemilik proyek",
       "tone": "light",
       "imageSide": "left",
       "image": "visual/visual-detail.jpg",
@@ -66,48 +66,48 @@
       "numbered": false,
       "items": [
         {
-          "title": "Gambar kerja (shop drawing)",
-          "text": "Gambar rangka, ukuran hollow, detail angkur, dan pembagian kaca disiapkan untuk diperiksa sebelum produksi."
+          "title": "Gambar kerja sebelum produksi",
+          "text": "Kami siapkan gambar rangka, ukuran besi, cara pemasangan ke dinding, dan pembagian kaca untuk Anda periksa dulu."
         },
         {
-          "title": "Spesifikasi material untuk persetujuan",
-          "text": "Jenis dan tebal kaca, ukuran hollow, serta sistem cat dicantumkan agar bisa disetujui konsultan atau pemilik."
+          "title": "Spesifikasi material yang jelas",
+          "text": "Jenis dan tebal kaca, ukuran besi, serta jenis catnya kami tuliskan, supaya mudah disetujui konsultan atau pemilik."
         },
         {
-          "title": "Siap sebagai subkontraktor",
-          "text": "Fabrikasi di workshop dan pemasangan di lokasi bisa mengikuti jadwal proyek Anda."
+          "title": "Siap jadi subkontraktor",
+          "text": "Produksi di workshop dan pemasangan di lokasi bisa mengikuti jadwal proyek Anda."
         },
         {
           "title": "Koordinasi di lapangan",
-          "text": "Posisi angkur dan titik talang dikoordinasikan dengan pekerjaan fasad dan plumbing."
+          "text": "Titik pemasangan dan jalur talang kami koordinasikan dengan pekerjaan fasad dan saluran air."
         }
       ],
-      "eyebrow": "Kontraktor"
+      "eyebrow": "Untuk kontraktor"
     },
     {
       "type": "steps",
       "eyebrow": "Cara kerja",
-      "title": "Dari survei sampai serah terima",
+      "title": "Lima langkah, dari survei sampai kanopi terpasang",
       "items": [
         {
-          "title": "Survei & ukur",
-          "text": "Cek dinding, bentang, dan aliran air di lokasi."
+          "title": "Survei lokasi",
+          "text": "Kami datang untuk mengukur dan mengecek kondisi dinding serta arah aliran air."
         },
         {
-          "title": "Gambar & penawaran",
-          "text": "Gambar kerja, ukuran hollow, jenis kaca, dan harga rinci."
+          "title": "Desain & penawaran",
+          "text": "Anda menerima gambar kanopi, ukuran rangka, jenis kaca, dan rincian biayanya."
         },
         {
-          "title": "Fabrikasi",
-          "text": "Hollow dipotong, dilas, dan dicat di workshop."
+          "title": "Produksi di workshop",
+          "text": "Rangka dipotong, dilas, dan dicat di workshop kami."
         },
         {
           "title": "Pemasangan",
-          "text": "Rangka dan kaca dipasang di lokasi."
+          "text": "Tim kami memasang rangka dan kaca di lokasi Anda."
         },
         {
           "title": "Serah terima",
-          "text": "Cek sealant, kemiringan, dan panduan perawatan."
+          "text": "Kami cek ulang hasilnya bersama Anda dan memberi tips perawatan."
         }
       ]
     },
@@ -116,37 +116,37 @@
       "title": "Pertanyaan seputar kanopi kaca ruko & gedung",
       "items": [
         {
-          "q": "Lebih baik kaca tempered atau laminated?",
-          "a": "Tempered lebih kuat terhadap benturan dan bila pecah menjadi butiran kecil. Laminated terdiri dari dua lapis kaca dengan lapisan film, sehingga bila retak pecahannya tetap menempel. Untuk kanopi di atas area yang sering dilalui orang, banyak perencana memilih laminated; keputusan akhirnya kami sesuaikan dengan bentang dan anggaran."
+          "q": "Pilih kaca tempered atau laminated?",
+          "a": "Tempered adalah kaca yang diperkeras; kalau pecah, ia hancur menjadi butiran kecil yang tidak tajam. Laminated terdiri dari dua lembar kaca yang direkatkan lapisan film; kalau retak, pecahannya tetap menempel dan tidak jatuh. Untuk kanopi di atas tempat orang lalu-lalang atau mobil parkir, laminated sering jadi pilihan. Kami bantu menyesuaikannya dengan ukuran kanopi dan anggaran Anda."
         },
         {
-          "q": "Apakah rangka hollow bisa berkarat?",
-          "a": "Besi hollow bisa berkarat bila catnya rusak atau air menggenang. Karena itu rangka diberi cat dasar anti-karat sebelum cat akhir, sambungan las dirapikan, dan kemiringan dibuat agar air tidak tergenang. Goresan cat sebaiknya segera ditutup."
+          "q": "Apakah rangka besinya bisa berkarat?",
+          "a": "Bisa, kalau catnya terkelupas atau air sering menggenang. Karena itu rangka kami beri cat dasar anti-karat sebelum cat akhir, bekas lasnya dirapikan, dan kanopi dibuat sedikit miring supaya air tidak diam di atasnya. Kalau suatu saat catnya tergores, sebaiknya segera ditutup cat lagi."
         },
         {
-          "q": "Bisakah kanopi dipasang tanpa tiang di depan ruko?",
-          "a": "Bisa, dengan besi tarik ke dinding di atasnya, selama kedalaman kanopi tidak terlalu besar dan struktur pengangkurnya kuat."
+          "q": "Bisa dipasang tanpa tiang di depan ruko?",
+          "a": "Bisa. Kanopi digantung dengan besi tarik ke dinding di atasnya, selama kanopinya tidak terlalu menjorok dan struktur bangunannya kuat."
         },
         {
-          "q": "Apakah bisa mengikuti gambar dari konsultan?",
-          "a": "Bisa. Kami menyiapkan gambar kerja berdasarkan gambar rencana dan menyerahkannya untuk disetujui sebelum produksi."
+          "q": "Bisa mengikuti gambar dari konsultan?",
+          "a": "Bisa. Kami buat gambar kerja berdasarkan gambar rencana dari konsultan, lalu menyerahkannya untuk disetujui sebelum produksi."
         },
         {
-          "q": "Apakah melayani pekerjaan di gedung bertingkat?",
-          "a": "Ya, dengan metode kerja dan alat bantu yang disesuaikan dengan ketinggian dan akses lokasi."
+          "q": "Melayani gedung bertingkat?",
+          "a": "Ya. Cara kerja dan alat bantunya kami sesuaikan dengan ketinggian dan akses lokasi."
         },
         {
           "q": "Berapa lama pengerjaannya?",
-          "a": "Tergantung ukuran dan antrean produksi. Jadwal fabrikasi dan pemasangan kami sampaikan di penawaran setelah survei."
+          "a": "Tergantung ukuran kanopi dan antrean di workshop. Perkiraan jadwal produksi dan pemasangan kami tuliskan di penawaran, setelah survei."
         }
       ]
     },
     {
       "type": "cta",
       "title": "Punya proyek ruko atau gedung?",
-      "text": "Kirim gambar rencana atau foto fasad lewat WhatsApp untuk kami pelajari.",
+      "text": "Kirim gambar rencana atau foto bangunannya lewat WhatsApp. Kami pelajari dan segera menghubungi Anda.",
       "button": {
-        "label": "Chat WhatsApp",
+        "label": "Chat WhatsApp sekarang",
         "href": "#whatsapp"
       },
       "tone": "brand"

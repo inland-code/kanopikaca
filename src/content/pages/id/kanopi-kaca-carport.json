@@ -6,16 +6,16 @@
   "contentStatus": "draft",
   "seo": {
     "title": "Kanopi Kaca Carport Rangka Hollow | Kanopikaca",
-    "description": "Kanopi kaca carport dengan rangka besi hollow dan tiang depan untuk satu atau dua mobil. Pelajari konstruksi bentang lebar, pilihan kaca, dan cara kerjanya."
+    "description": "Kanopi kaca carport untuk satu atau dua mobil. Mobil terlindung dari hujan dan panas, depan rumah tetap terang. Rangka besi dibuat di workshop sendiri."
   },
   "hero": {
     "title": "Kanopi kaca carport",
-    "body": "Mobil terlindung dari hujan dan panas, sementara carport tetap terang. Bentang carport lebih dalam dari teras biasa, jadi ukuran rangka dan tiang perlu dihitung dengan cermat.",
+    "body": "Mobil aman dari hujan dan panas, tanpa membuat depan rumah gelap. Karena carport lebih dalam daripada teras, ukuran rangka dan tiangnya kami hitung dulu dengan cermat.",
     "image": "visual/visual-carport.jpg",
     "imageAlt": "Ilustrasi kanopi kaca carport rangka besi hollow dengan dua tiang dan mobil di bawahnya",
     "ctas": [
       {
-        "label": "Konsultasi via WhatsApp",
+        "label": "Tanya lewat WhatsApp",
         "href": "#whatsapp",
         "variant": "whatsapp"
       },
@@ -29,7 +29,7 @@
   "sections": [
     {
       "type": "accordion-media",
-      "title": "Konstruksi carport bentang lebar",
+      "title": "Rangka yang lebih kuat untuk carport yang lebar",
       "tone": "light",
       "imageSide": "right",
       "image": "visual/visual-carport.jpg",
@@ -37,27 +37,27 @@
       "numbered": true,
       "items": [
         {
-          "title": "Tiang depan",
-          "text": "Carport sedalam 5 m atau lebih biasanya memakai dua atau tiga tiang hollow di sisi depan."
+          "title": "Tiang di depan",
+          "text": "Carport yang dalamnya sekitar 5 meter atau lebih biasanya memakai dua atau tiga tiang besi di sisi depan."
         },
         {
-          "title": "Kasau dan gording lebih rapat",
-          "text": "Kaca yang lebih banyak berarti beban lebih besar, sehingga jarak kasau dan jumlah gording disesuaikan."
+          "title": "Rangka lebih rapat",
+          "text": "Kacanya lebih banyak, jadi bebannya lebih berat. Karena itu jarak antar-besi kami buat lebih rapat."
         },
         {
-          "title": "Hollow ukuran besar",
-          "text": "Balok depan dan kasau umumnya memakai 5×10 cm atau ukuran yang dihitung dari bentangnya."
+          "title": "Besi ukuran lebih besar",
+          "text": "Besi utama umumnya berukuran 5×10 cm, atau sesuai hitungan lebar carport Anda."
         },
         {
-          "title": "Talang dan pipa turun",
-          "text": "Air dari atap selebar carport cukup banyak; talang dan pipa turun mencegah air jatuh di depan pintu."
+          "title": "Talang dan pipa air",
+          "text": "Air hujan dari kanopi selebar carport cukup banyak. Talang dan pipa membuangnya, jadi tidak jatuh di depan pintu."
         }
       ],
       "eyebrow": "Konstruksi"
     },
     {
       "type": "accordion-media",
-      "title": "Pertimbangan khusus carport",
+      "title": "Yang perlu diperhatikan khusus untuk carport",
       "tone": "light",
       "imageSide": "left",
       "image": "visual/visual-detail.jpg",
@@ -66,48 +66,48 @@
       "numbered": false,
       "items": [
         {
-          "title": "Ruang buka pintu mobil",
-          "text": "Posisi tiang diatur supaya tidak mengganggu pintu mobil dan jalur masuk."
+          "title": "Pintu mobil tetap leluasa dibuka",
+          "text": "Posisi tiang kami atur supaya tidak menghalangi pintu mobil dan jalan masuk."
         },
         {
-          "title": "Kaca laminated di atas mobil",
-          "text": "Bila retak, kaca laminated tetap menempel pada film sehingga lebih aman untuk area parkir."
+          "title": "Lebih aman dengan kaca laminated",
+          "text": "Kalau retak, kaca laminated tidak jatuh karena tertahan lapisan film. Cocok untuk area di atas mobil."
         },
         {
-          "title": "Panas di siang hari",
-          "text": "Kaca smoke atau lapisan film membantu mengurangi panas di dalam mobil."
+          "title": "Mobil tidak terlalu panas",
+          "text": "Kaca gelap (smoke) atau kaca film membantu meredam panas matahari siang."
         },
         {
-          "title": "Kekuatan dinding",
-          "text": "Dinding atau kolom tempat balok dibaut dicek saat survei."
+          "title": "Dinding dicek dulu",
+          "text": "Saat survei, kami cek apakah dinding atau kolom rumah cukup kuat untuk menahan rangka."
         }
       ],
-      "eyebrow": "Pertimbangan"
+      "eyebrow": "Sebelum memutuskan"
     },
     {
       "type": "steps",
       "eyebrow": "Cara kerja",
-      "title": "Dari survei sampai serah terima",
+      "title": "Lima langkah, dari survei sampai kanopi terpasang",
       "items": [
         {
-          "title": "Survei & ukur",
-          "text": "Cek dinding, bentang, dan aliran air di lokasi."
+          "title": "Survei lokasi",
+          "text": "Kami datang untuk mengukur dan mengecek kondisi dinding serta arah aliran air."
         },
         {
-          "title": "Gambar & penawaran",
-          "text": "Gambar kerja, ukuran hollow, jenis kaca, dan harga rinci."
+          "title": "Desain & penawaran",
+          "text": "Anda menerima gambar kanopi, ukuran rangka, jenis kaca, dan rincian biayanya."
         },
         {
-          "title": "Fabrikasi",
-          "text": "Hollow dipotong, dilas, dan dicat di workshop."
+          "title": "Produksi di workshop",
+          "text": "Rangka dipotong, dilas, dan dicat di workshop kami."
         },
         {
           "title": "Pemasangan",
-          "text": "Rangka dan kaca dipasang di lokasi."
+          "text": "Tim kami memasang rangka dan kaca di lokasi Anda."
         },
         {
           "title": "Serah terima",
-          "text": "Cek sealant, kemiringan, dan panduan perawatan."
+          "text": "Kami cek ulang hasilnya bersama Anda dan memberi tips perawatan."
         }
       ]
     },
@@ -116,33 +116,33 @@
       "title": "Pertanyaan seputar kanopi kaca carport",
       "items": [
         {
-          "q": "Lebih baik kaca tempered atau laminated?",
-          "a": "Tempered lebih kuat terhadap benturan dan bila pecah menjadi butiran kecil. Laminated terdiri dari dua lapis kaca dengan lapisan film, sehingga bila retak pecahannya tetap menempel. Untuk kanopi di atas area yang sering dilalui orang, banyak perencana memilih laminated; keputusan akhirnya kami sesuaikan dengan bentang dan anggaran."
+          "q": "Pilih kaca tempered atau laminated?",
+          "a": "Tempered adalah kaca yang diperkeras; kalau pecah, ia hancur menjadi butiran kecil yang tidak tajam. Laminated terdiri dari dua lembar kaca yang direkatkan lapisan film; kalau retak, pecahannya tetap menempel dan tidak jatuh. Untuk kanopi di atas tempat orang lalu-lalang atau mobil parkir, laminated sering jadi pilihan. Kami bantu menyesuaikannya dengan ukuran kanopi dan anggaran Anda."
         },
         {
-          "q": "Apakah rangka hollow bisa berkarat?",
-          "a": "Besi hollow bisa berkarat bila catnya rusak atau air menggenang. Karena itu rangka diberi cat dasar anti-karat sebelum cat akhir, sambungan las dirapikan, dan kemiringan dibuat agar air tidak tergenang. Goresan cat sebaiknya segera ditutup."
+          "q": "Apakah rangka besinya bisa berkarat?",
+          "a": "Bisa, kalau catnya terkelupas atau air sering menggenang. Karena itu rangka kami beri cat dasar anti-karat sebelum cat akhir, bekas lasnya dirapikan, dan kanopi dibuat sedikit miring supaya air tidak diam di atasnya. Kalau suatu saat catnya tergores, sebaiknya segera ditutup cat lagi."
         },
         {
           "q": "Berapa lama pengerjaannya?",
-          "a": "Tergantung ukuran dan antrean produksi. Jadwal fabrikasi dan pemasangan kami sampaikan di penawaran setelah survei."
+          "a": "Tergantung ukuran kanopi dan antrean di workshop. Perkiraan jadwal produksi dan pemasangan kami tuliskan di penawaran, setelah survei."
         },
         {
-          "q": "Apakah kanopi kaca harus memakai tiang?",
-          "a": "Tidak selalu. Kanopi yang tidak terlalu dalam bisa digantung dengan besi tarik ke dinding, asalkan dinding atau kolomnya cukup kuat. Untuk bentang dalam seperti carport, tiang depan biasanya diperlukan."
+          "q": "Apakah kanopi kaca harus pakai tiang?",
+          "a": "Tidak selalu. Kanopi yang tidak terlalu menjorok bisa digantung dengan besi tarik ke dinding, asalkan dinding atau kolomnya kuat. Untuk kanopi yang dalam, seperti carport, biasanya tetap perlu tiang di depan."
         },
         {
-          "q": "Berapa luas kanopi untuk dua mobil?",
-          "a": "Sebagai gambaran, carport dua mobil umumnya selebar 5–6 m dengan kedalaman 5–5,5 m. Ukuran pasti mengikuti lahan Anda."
+          "q": "Seberapa luas kanopi untuk dua mobil?",
+          "a": "Sebagai gambaran, carport dua mobil umumnya selebar 5–6 meter dan sedalam 5–5,5 meter. Ukuran pastinya mengikuti lahan Anda."
         }
       ]
     },
     {
       "type": "cta",
-      "title": "Siap merencanakan carport kaca?",
-      "text": "Kirim foto carport dan ukuran lahannya lewat WhatsApp.",
+      "title": "Siap bikin carport kaca?",
+      "text": "Kirim foto carport dan perkiraan ukuran lahannya lewat WhatsApp. Kami bantu hitung kebutuhannya.",
       "button": {
-        "label": "Chat WhatsApp",
+        "label": "Chat WhatsApp sekarang",
         "href": "#whatsapp"
       },
       "tone": "brand"
