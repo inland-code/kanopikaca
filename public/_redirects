@@ -3,3 +3,6 @@
 /sitemap.xml        /sitemap_index.xml 301
 /rss.xml            /feed.xml          301
 /en/rss.xml         /en/feed.xml       301
+# Halaman harga dihapus atas keputusan pemilik (Des 2026); pengunjung diarahkan ke Kontak.
+/harga-kanopi-kaca/        /kontak/       301
+/en/glass-canopy-price/    /en/contact/   301

@@ -42,6 +42,13 @@ rencana kerja: [`docs/superpowers/plans/2026-12-12-situs-kanopikaca.md`](superpo
 
 Halaman publik tanpa berkas JavaScript (hanya skrip tema & data terstruktur inline).
 
+## Keputusan setelah peluncuran
+
+- **12 Des 2026 — tanpa harga.** Pemilik memutuskan situs tidak menampilkan harga sama sekali. Halaman
+  `/harga-kanopi-kaca/` & `/en/glass-canopy-price/` dihapus dan dialihkan 301 ke Kontak; tabel kisaran biaya di halaman
+  layanan, menu "Harga", dan tautan ke halaman harga di artikel dihapus. `verify-urls` kini menerima URL lama yang
+  dialihkan 301 ke halaman yang ada.
+
 ## Langkah peluncuran (dipandu satu per satu)
 
 1. ✅ Database D1 `kanopikaca-db` dibuat (APAC), tabel terpasang, `database_id` di `wrangler.jsonc`.

@@ -16,7 +16,7 @@ faq:
   - q: "Berapa tebal kaca yang umum untuk kanopi?"
     a: "Di pasar, kanopi rumah dan carport umumnya memakai tempered 8–10 mm atau laminated 5+5 mm dan 6+6 mm. Tebal final sebaiknya ditentukan dari bentang antar-kasau dan beban yang direncanakan."
   - q: "Apakah kaca laminated lebih mahal?"
-    a: "Umumnya ya. Dengan rangka yang setara, kanopi laminated berada di bagian atas kisaran harga dibanding tempered."
+    a: "Umumnya ya. Dengan rangka yang setara, kanopi laminated lebih mahal dibanding tempered."
 sources:
   - title: "3 Jenis Kanopi yang Sering Dipakai di Rumah Beserta Kelebihan dan Kekurangannya"
     publisher: "detikProperti"
@@ -73,6 +73,6 @@ Jenis kaca hanya separuh cerita. Kaca yang baik tetap bermasalah bila **jarak ka
 
 ## Berapa selisih harganya?
 
-Kisaran pasar per meter persegi untuk masing-masing kombinasi kaca dan ukuran hollow bisa Anda lihat di halaman [harga kanopi kaca](/harga-kanopi-kaca/). Untuk carport, lihat juga pertimbangan khusus di halaman [kanopi kaca carport](/kanopi-kaca-carport/).
+Untuk penawaran sesuai ukuran dan pilihan kaca, hubungi kami lewat halaman [kontak](/kontak/). Untuk carport, lihat juga pertimbangan khusus di halaman [kanopi kaca carport](/kanopi-kaca-carport/).
 
 Bingung memilih? Kirim foto lokasi dan ukuran kasar lewat WhatsApp, kami bantu menimbang jenis kaca yang cocok untuk bentang dan fungsi area Anda.

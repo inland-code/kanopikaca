@@ -20,8 +20,8 @@
         "variant": "whatsapp"
       },
       {
-        "label": "See price ranges",
-        "href": "/en/glass-canopy-price/",
+        "label": "Request a quote",
+        "href": "contact",
         "variant": "outline"
       }
     ],
@@ -52,7 +52,7 @@
       "type": "service-cards",
       "eyebrow": "Who it is for",
       "title": "Homes, shophouses and projects",
-      "intro": "Choose your use case to see typical construction, key considerations and cost ranges.",
+      "intro": "Choose your use case to see typical construction and key considerations.",
       "items": [
         {
           "icon": "home",

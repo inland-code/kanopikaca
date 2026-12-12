@@ -20,8 +20,8 @@
         "variant": "whatsapp"
       },
       {
-        "label": "Lihat kisaran harga",
-        "href": "/harga-kanopi-kaca/",
+        "label": "Minta penawaran",
+        "href": "contact",
         "variant": "outline"
       }
     ],
@@ -52,7 +52,7 @@
       "type": "service-cards",
       "eyebrow": "Untuk siapa",
       "title": "Rumah tinggal, ruko, dan proyek",
-      "intro": "Pilih kebutuhan Anda untuk melihat contoh konstruksi, pertimbangan, dan kisaran biayanya.",
+      "intro": "Pilih kebutuhan Anda untuk melihat contoh konstruksi dan pertimbangannya.",
       "items": [
         {
           "icon": "home",

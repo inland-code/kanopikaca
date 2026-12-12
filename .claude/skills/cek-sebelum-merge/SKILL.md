@@ -21,8 +21,8 @@ npm run build           # "[verify-urls] ✓", "[brand-audit] ✓", dan "[seo-au
 - `git diff --stat origin/main` — hanya file yang dimaksud.
 - Tidak ada rahasia, email pribadi pemilik, kredit desainer pihak ketiga, atau ID model AI.
 - URL yang sudah tayang tidak berubah; halaman ID & EN berpasangan; tautan internal memakai URL yang ada.
-- Tidak ada harga Kanopikaca, garansi, sertifikasi, jumlah proyek, testimoni, atau statistik yang dikarang.
-  Tabel biaya = kisaran pasar + keterangan.
+- Tidak ada garansi, sertifikasi, jumlah proyek, testimoni, atau statistik yang dikarang.
+  **Tidak ada angka harga sama sekali** (termasuk kisaran pasar) — keputusan pemilik.
 - Perubahan tampilan: screenshot dicek **terang & gelap** (desktop; mobile bila menyentuh layout).
 
 ## PR & merge

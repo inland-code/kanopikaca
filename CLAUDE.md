@@ -12,8 +12,9 @@ screenshot bila perlu.
   Email bisnis yang boleh tampil hanya `info@inland.co.id`.
 - **Jangan cantumkan kredit desainer pihak ketiga** dan **jangan cantumkan ID model AI** di commit/PR/kode.
 - **Jangan pakai Cloudflare Zero Trust/Access**. Login dashboard = GitHub OAuth.
-- **Jangan mengarang** harga Kanopikaca, garansi, sertifikasi, jumlah proyek, testimoni, atau statistik. Tabel biaya
-  hanya **kisaran pasar** dengan keterangan ("kisaran pasar Jabodetabek <tahun>, bukan penawaran Kanopikaca").
+- **Jangan mengarang** harga Kanopikaca, garansi, sertifikasi, jumlah proyek, testimoni, atau statistik. **Situs tidak
+  menampilkan harga sama sekali** (keputusan pemilik, Des 2026): tanpa angka Rp, tabel biaya, atau halaman harga;
+  arahkan ke penawaran via WhatsApp/Kontak. `/harga-kanopi-kaca/` dialihkan 301 ke `/kontak/` (`public/_redirects`).
 - Klaim yang boleh: "dibuat/difabrikasi di **workshop sendiri**", "bagian dari grup Inland".
 - Jangan memakai foto stok yang tampak seperti proyek Kanopikaca. Sampai foto asli ada, gambar = **visual realistis
   buatan AI** di `src/assets/images/visual/visual-*.jpg` yang **wajib berlabel "Ilustrasi"** (komponen

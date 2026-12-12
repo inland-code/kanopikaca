@@ -20,8 +20,8 @@
         "variant": "whatsapp"
       },
       {
-        "label": "Kisaran harga",
-        "href": "price",
+        "label": "Minta penawaran",
+        "href": "contact",
         "variant": "outline"
       }
     ]
@@ -83,20 +83,6 @@
         }
       ],
       "eyebrow": "Kontraktor"
-    },
-    {
-      "type": "table",
-      "title": "Kisaran biaya kanopi kaca ruko & gedung",
-      "columns": ["Spesifikasi", "Kisaran per m² (terpasang)"],
-      "rows": [
-        ["Tempered 8 mm bening + hollow 4×8", "Rp1,2 – 1,7 juta"],
-        ["Tempered 10 mm + hollow 5×10", "Rp1,5 – 2,0 juta"],
-        ["Laminated 5+5 mm + hollow 4×8", "Rp1,7 – 2,2 juta"],
-        ["Laminated 6+6 mm + hollow 5×10", "Rp2,0 – 2,8 juta"]
-      ],
-      "note": "Kisaran pasar Jabodetabek 2026 dari penawaran yang dipublikasikan beberapa penyedia, bukan penawaran Kanopikaca. Harga pasti diberikan setelah survei.",
-      "eyebrow": "Biaya",
-      "intro": "Kanopi gantung dan proyek bertingkat bisa membutuhkan perancah dan angkur tambahan di luar kisaran ini."
     },
     {
       "type": "steps",
