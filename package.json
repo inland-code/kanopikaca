@@ -18,7 +18,8 @@
     "db:migrate": "wrangler d1 migrations apply kanopikaca-db --remote",
     "test": "vitest run",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "illustrations": "node scripts/illustrations/render-3d.mjs"
   },
   "dependencies": {
     "@astrojs/preact": "^6.1.6",
@@ -38,6 +39,7 @@
     "prettier": "^3.10.1",
     "prettier-plugin-astro": "^1.1.2",
     "satori": "^0.63.2",
+    "three": "^0.170.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.0",
     "wrangler": "^4.164.0"

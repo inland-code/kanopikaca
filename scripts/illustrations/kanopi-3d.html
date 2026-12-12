@@ -1,0 +1,234 @@
+<!doctype html>
+<html>
+  <!--
+    Ilustrasi 3D kanopi kaca rangka besi hollow (three.js), dirender oleh render-3d.mjs.
+    Parameter URL: scene = rumah | carport | ruko | detail, theme = terang | gelap, w & h = ukuran piksel.
+    Satuan meter. Latar transparan: lantai hanya menerima bayangan (ShadowMaterial).
+  -->
+  <body style="margin: 0; background: transparent">
+    <script type="importmap">
+      {
+        "imports": { "three": "../../node_modules/three/build/three.module.js", "three/addons/": "../../node_modules/three/examples/jsm/" }
+      }
+    </script>
+    <script type="module">
+      import * as THREE from 'three';
+      import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+      import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+
+      const P = new URLSearchParams(location.search);
+      const W = +P.get('w') || 2400;
+      const H = +P.get('h') || 1650;
+      const sceneName = P.get('scene') || 'rumah';
+      const dark = P.get('theme') === 'gelap';
+
+      const r = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+      r.setSize(W, H);
+      r.setPixelRatio(1);
+      r.shadowMap.enabled = true;
+      r.shadowMap.type = THREE.PCFSoftShadowMap;
+      r.toneMapping = THREE.ACESFilmicToneMapping;
+      r.toneMappingExposure = dark ? 0.95 : 1.05;
+      r.outputColorSpace = THREE.SRGBColorSpace;
+      document.body.appendChild(r.domElement);
+
+      const scene = new THREE.Scene();
+      const pm = new THREE.PMREMGenerator(r);
+      scene.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+      scene.environmentIntensity = dark ? 0.55 : 0.9;
+      const cam = new THREE.PerspectiveCamera(30, W / H, 0.1, 100);
+      scene.add(new THREE.HemisphereLight(dark ? 0x9fb7cc : 0xffffff, 0x8a8f94, dark ? 0.5 : 0.9));
+      const sun = new THREE.DirectionalLight(0xfff4e6, dark ? 1.6 : 2.4);
+      sun.position.set(6, 10, 9);
+      sun.castShadow = true;
+      sun.shadow.mapSize.set(4096, 4096);
+      Object.assign(sun.shadow.camera, { left: -10, right: 10, top: 10, bottom: -10, near: 1, far: 45 });
+      sun.shadow.bias = -0.0004;
+      sun.shadow.radius = 4;
+      scene.add(sun);
+
+      // ---------- bahan & helper ----------
+      const M = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.75, metalness: 0, ...o });
+      const add = (geo, mat, x, y, z, cast = true, recv = true) => {
+        const m = new THREE.Mesh(geo, mat);
+        m.position.set(x, y, z);
+        m.castShadow = cast;
+        m.receiveShadow = recv;
+        scene.add(m);
+        return m;
+      };
+      const box = (w, h, d) => new THREE.BoxGeometry(w, h, d);
+      const steel = M(0x262f37, { roughness: 0.45, metalness: 0.6 });
+      const glass = new THREE.MeshPhysicalMaterial({
+        color: 0x7fc3e6,
+        metalness: 0,
+        roughness: 0.04,
+        transparent: true,
+        opacity: 0.42,
+        envMapIntensity: 1.4,
+        clearcoat: 1,
+        clearcoatRoughness: 0.03,
+        side: THREE.DoubleSide,
+        depthWrite: false,
+      });
+      const glassEdge = new THREE.MeshStandardMaterial({ color: 0x6fb7a8, transparent: true, opacity: 0.7, roughness: 0.2 });
+      const rubber = M(0x111417, { roughness: 0.9 });
+      const sealant = M(0x3a4148, { roughness: 0.6 });
+      const wallC = dark ? 0x8d98a2 : 0xeef1f3;
+      const capC = dark ? 0x6e7a85 : 0xd5dbe0;
+      const slabC = dark ? 0x5c6670 : 0xd8dde1;
+
+      function ground(z = 3) {
+        const g = add(new THREE.PlaneGeometry(50, 50), new THREE.ShadowMaterial({ opacity: dark ? 0.45 : 0.18 }), 0, 0, z, false, true);
+        g.rotation.x = -Math.PI / 2;
+      }
+
+      /**
+       * Kanopi miring dari dinding (z = zW, tinggi yW) ke balok depan (z = zF, tinggi yF), selebar x0..x1.
+       * posts: posisi x tiang 10×10 cm (kosong = kanopi gantung dengan besi tarik).
+       */
+      function canopy({ x0, x1, yW, yF, zW = 0.06, zF, nR, posts = [], purlins = [0.35, 0.7], details = false }) {
+        add(box(x1 - x0 + 0.1, 0.16, 0.08), steel, (x0 + x1) / 2, yW - 0.08, zW + 0.04); // balok dinding hollow 8×16
+        add(box(x1 - x0 + 0.1, 0.16, 0.08), steel, (x0 + x1) / 2, yF - 0.08, zF); // balok depan
+        for (const x of posts) add(box(0.1, yF - 0.16, 0.1), steel, x, (yF - 0.16) / 2, zF); // tiang 10×10
+        const len = Math.hypot(zF - zW, yW - yF);
+        const ang = Math.atan2(yW - yF, zF - zW);
+        const cy0 = (yW + yF) / 2;
+        const cz0 = (zW + zF) / 2;
+        for (let i = 0; i < nR; i++) {
+          const x = x0 + (i * (x1 - x0)) / (nR - 1);
+          const m = add(box(0.05, 0.1, len), steel, x, cy0 - 0.05, cz0); // kasau 5×10
+          m.rotation.x = ang;
+          if (details) {
+            const k = add(box(0.03, 0.008, len), rubber, x, cy0 + 0.004, cz0, false); // karet
+            k.rotation.x = ang;
+          }
+        }
+        for (const t of purlins) {
+          const z = zW + t * (zF - zW);
+          const y = yW - t * (yW - yF) - 0.06;
+          add(box(x1 - x0, 0.05, 0.05), steel, (x0 + x1) / 2, y, z); // gording
+        }
+        for (let i = 0; i < nR - 1; i++) {
+          const xa = x0 + (i * (x1 - x0)) / (nR - 1);
+          const xb = x0 + ((i + 1) * (x1 - x0)) / (nR - 1);
+          const w = xb - xa - 0.012;
+          const cx = (xa + xb) / 2;
+          const p = add(box(w, 0.012, len + 0.12), glass, cx, cy0 + 0.012, cz0 + 0.05, false, false);
+          p.rotation.x = ang;
+          p.renderOrder = 2;
+          const e = add(box(w, 0.014, 0.012), glassEdge, cx, yF + 0.012 - 0.06 * Math.sin(ang), zF + 0.11, false, false);
+          e.rotation.x = ang;
+          if (details && i > 0) {
+            const s = add(box(0.014, 0.016, len + 0.12), sealant, xa, cy0 + 0.016, cz0 + 0.05, false); // garis sealant
+            s.rotation.x = ang;
+          }
+        }
+        return { len, ang };
+      }
+
+      // ---------- scene ----------
+      const scenes = {
+        rumah() {
+          ground();
+          add(box(7.4, 0.06, 5.0), M(slabC, { roughness: 0.9 }), 0, 0.03, 2.3, false, true);
+          add(box(8.2, 4.2, 0.3), M(wallC), 0, 2.1, -0.15);
+          add(box(1.1, 2.3, 0.06), M(0x6b5644, { roughness: 0.6 }), -1.9, 1.15, 0.02); // pintu
+          add(box(1.8, 1.3, 0.05), M(0x2c3e4f, { roughness: 0.1, metalness: 0.3 }), 1.6, 1.75, 0.02); // jendela
+          add(box(8.4, 0.18, 0.5), M(capC), 0, 4.2, 0); // lis atas
+          canopy({ x0: -3.2, x1: 3.2, yW: 3.25, yF: 2.95, zF: 4.0, nR: 7, posts: [-3.15, 3.15] });
+          add(new THREE.CylinderGeometry(0.28, 0.22, 0.55, 32), M(dark ? 0x9a8a7a : 0xc9b8a6), 2.6, 0.3, 0.6);
+          add(new THREE.SphereGeometry(0.45, 24, 16), M(0x4f7d5b, { roughness: 0.9 }), 2.6, 0.95, 0.6);
+          cam.position.set(-10.2, 4.9, 12.2);
+          cam.lookAt(0.5, 1.5, 1.9);
+        },
+        carport() {
+          ground(3.5);
+          add(box(7.6, 0.06, 6.6), M(slabC, { roughness: 0.9 }), 0, 0.03, 3.0, false, true);
+          add(box(8.2, 4.4, 0.3), M(wallC), 0, 2.2, -0.15);
+          add(box(1.0, 2.3, 0.06), M(0x6b5644, { roughness: 0.6 }), 3.0, 1.15, 0.02); // pintu samping
+          add(box(8.4, 0.18, 0.5), M(capC), 0, 4.4, 0);
+          canopy({ x0: -3.2, x1: 3.2, yW: 3.35, yF: 2.9, zF: 5.5, nR: 8, posts: [-3.15, 0, 3.15], purlins: [0.25, 0.5, 0.75] });
+          // mobil sederhana: badan & kabin membulat, roda silinder
+          const body = M(dark ? 0x9aa3ab : 0xa7afb6, { roughness: 0.35, metalness: 0.5 });
+          const win = M(0x34495a, { roughness: 0.12, metalness: 0.3 });
+          const cx = -1.3;
+          const cz = 2.7;
+          add(new RoundedBoxGeometry(1.8, 0.75, 4.3, 4, 0.18), body, cx, 0.72, cz);
+          add(new RoundedBoxGeometry(1.6, 0.6, 2.3, 4, 0.2), win, cx, 1.32, cz - 0.15);
+          const wheel = M(0x15191d, { roughness: 0.8 });
+          for (const [dx, dz] of [
+            [-0.9, -1.35],
+            [0.9, -1.35],
+            [-0.9, 1.35],
+            [0.9, 1.35],
+          ]) {
+            const w = add(new THREE.CylinderGeometry(0.34, 0.34, 0.24, 28), wheel, cx + dx, 0.34, cz + dz);
+            w.rotation.z = Math.PI / 2;
+          }
+          cam.position.set(-12.6, 5.6, 15.4);
+          cam.lookAt(0.2, 1.4, 2.7);
+        },
+        ruko() {
+          ground(2);
+          const wallR = dark ? 0x8a96a0 : 0xe9edf0;
+          add(box(9.2, 8.2, 0.3), M(wallR), 0, 4.1, -0.15);
+          add(box(0.25, 8.2, 0.4), M(capC), 0, 4.1, 0); // pemisah antar-unit
+          add(box(9.4, 0.25, 0.6), M(capC), 0, 8.2, 0.05); // lis atap
+          add(box(9.2, 0.2, 0.35), M(capC), 0, 4.15, 0.02); // lis lantai 2
+          const door = M(dark ? 0x7c8790 : 0xb9c1c8, { roughness: 0.5, metalness: 0.4 });
+          const groove = M(dark ? 0x5d6770 : 0x97a1aa, { roughness: 0.6, metalness: 0.3 });
+          for (const ux of [-2.3, 2.3]) {
+            add(box(3.4, 2.9, 0.05), door, ux, 1.45, 0.02); // rolling door
+            for (let k = 1; k < 18; k++) add(box(3.4, 0.015, 0.06), groove, ux, k * 0.16, 0.03, false);
+            add(box(3.0, 1.6, 0.05), M(0x2c3e4f, { roughness: 0.1, metalness: 0.3 }), ux, 5.9, 0.02); // jendela atas
+            add(box(3.1, 0.06, 0.08), M(capC), ux, 6.73, 0.04);
+          }
+          const yF = 3.3;
+          const zF = 1.6;
+          canopy({ x0: -4.2, x1: 4.2, yW: 3.55, yF, zF, nR: 9, purlins: [0.5] });
+          // 3 besi tarik dari balok depan ke dinding di atasnya
+          for (const x of [-3.6, 0, 3.6]) {
+            const a = new THREE.Vector3(x, yF - 0.04, zF);
+            const b = new THREE.Vector3(x, 4.85, 0.05);
+            const len = a.distanceTo(b);
+            const rod = add(new THREE.CylinderGeometry(0.014, 0.014, len, 12), steel, (a.x + b.x) / 2, (a.y + b.y) / 2, (a.z + b.z) / 2);
+            rod.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), b.clone().sub(a).normalize());
+            add(box(0.14, 0.14, 0.02), steel, x, 4.85, 0.01); // plat angkur
+          }
+          cam.position.set(-13.4, 4.6, 15.0);
+          cam.lookAt(0.2, 3.7, 0.6);
+        },
+        detail() {
+          ground(2);
+          add(box(9.0, 4.4, 0.3), M(wallC), -1.0, 2.2, -0.15);
+          const yW = 3.25;
+          const yF = 2.95;
+          const zF = 4.0;
+          const x0 = -3.2;
+          const x1 = 0.5;
+          canopy({ x0, x1, yW, yF, zF, nR: 4, posts: [x0 + 0.05], details: true });
+          // talang di depan balok
+          const gut = M(dark ? 0x4b555e : 0x5b6670, { roughness: 0.4, metalness: 0.5 });
+          const gy = yF - 0.2;
+          const gz = zF + 0.13;
+          const gw = x1 - x0 + 0.1;
+          const gx = (x0 + x1) / 2;
+          add(box(gw, 0.015, 0.16), gut, gx, gy, gz);
+          add(box(gw, 0.12, 0.015), gut, gx, gy + 0.06, gz + 0.08);
+          add(box(gw, 0.12, 0.015), gut, gx, gy + 0.06, gz - 0.08);
+          add(box(0.015, 0.12, 0.16), gut, x0 - 0.04, gy + 0.06, gz);
+          cam.fov = 32;
+          cam.updateProjectionMatrix();
+          cam.position.set(-6.2, 5.0, 7.4);
+          cam.lookAt(-2.0, 2.8, 3.0);
+        },
+      };
+
+      if (!scenes[sceneName]) throw new Error(`scene tidak dikenal: ${sceneName}`);
+      scenes[sceneName]();
+      r.render(scene, cam);
+      window.__done = r.domElement.toDataURL('image/png');
+    </script>
+  </body>
+</html>
