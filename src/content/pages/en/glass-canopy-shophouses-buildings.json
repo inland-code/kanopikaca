@@ -6,11 +6,11 @@
   "contentStatus": "draft",
   "seo": {
     "title": "Glass Canopy for Shophouses & Buildings | Kanopikaca",
-    "description": "Glass canopies for shophouse fronts, offices, schools and clinics. A modern look that keeps the facade visible. We work with contractors and consultants."
+    "description": "Glass canopies for shophouses, offices, schools and buildings. Frame design, support points and installation are matched to the facade and project needs."
   },
   "hero": {
-    "title": "Glass canopy for shophouses & buildings",
-    "body": "Shop fronts and building entrances look more modern without hiding the facade. We also work with contractors who need glass canopies in their projects.",
+    "title": "Glass Canopies for Shophouses, Offices and Buildings",
+    "body": "Give entrances and facades better shelter with a glass canopy planned around the character of the building. Kanopikaca handles glass canopies for shophouses, offices, schools, clinics and projects with contractors or consultants.",
     "image": "visual/visual-ruko.jpg",
     "imageAlt": "Illustration of a glass canopy on hollow steel cantilever brackets along a row of shophouses",
     "ctas": [
@@ -28,8 +28,40 @@
   },
   "sections": [
     {
+      "type": "service-cards",
+      "eyebrow": "Solutions",
+      "title": "Solutions for facades and entrances",
+      "items": [
+        {
+          "icon": "store",
+          "title": "Shop-front canopy",
+          "text": "Shelters the front area without hiding too much of the facade.",
+          "links": []
+        },
+        {
+          "icon": "office",
+          "title": "Building entrance canopy",
+          "text": "Protects the area where visitors come and go.",
+          "links": []
+        },
+        {
+          "icon": "ruler",
+          "title": "Shophouse row canopy",
+          "text": "Modules are planned to suit the condition of each unit.",
+          "links": []
+        },
+        {
+          "icon": "contractor",
+          "title": "Project canopy",
+          "text": "Specifications are discussed based on plans and site needs.",
+          "links": []
+        }
+      ]
+    },
+    {
       "type": "accordion-media",
-      "title": "Canopies that suit shop fronts and buildings",
+      "eyebrow": "Construction",
+      "title": "Structural planning and installation",
       "tone": "light",
       "imageSide": "right",
       "image": "visual/visual-ruko.jpg",
@@ -37,27 +69,28 @@
       "numbered": true,
       "items": [
         {
-          "title": "No posts on the pavement",
-          "text": "Shop fronts often have no room for posts. Instead, the canopy hangs from tie rods fixed to the wall above."
+          "title": "Support points",
+          "text": "The frame and support system must connect to suitable building structure."
         },
         {
-          "title": "Fixed to the concrete structure",
-          "text": "The frame and tie rods are anchored to concrete columns or beams, not to ordinary brick walls."
+          "title": "Post-free system",
+          "text": "Can be considered if span, anchors and structure allow it; not every facade suits this system."
         },
         {
-          "title": "Can run across several units",
-          "text": "For a row of shophouses we build the canopy in sections, so it is easy to transport and install."
+          "title": "Facade coordination",
+          "text": "Frame colour, gutter position and fixing details are aligned with other building elements."
         },
         {
-          "title": "Colours that match the building",
-          "text": "The frame colour can match the window frames or the building."
+          "title": "Installation access",
+          "text": "Height, working space and site access are reviewed before work starts."
         }
-      ],
-      "eyebrow": "Construction"
+      ]
     },
     {
       "type": "accordion-media",
-      "title": "Working with contractors and project owners",
+      "eyebrow": "Contractors",
+      "title": "Support for contractors and consultants",
+      "intro": "To speed things up, send facade photos, plans if available, rough dimensions, project location and target timeline. The final specification is still confirmed through a technical review.",
       "tone": "light",
       "imageSide": "left",
       "image": "visual/visual-detail.jpg",
@@ -66,48 +99,47 @@
       "numbered": false,
       "items": [
         {
-          "title": "Shop drawings before production",
-          "text": "We prepare drawings of the frame, steel sizes, wall fixings and glass layout for you to check first."
+          "title": "Plan review",
+          "text": "We study the plans and project requirements first."
         },
         {
-          "title": "Clear material specifications",
-          "text": "Glass type and thickness, steel sizes and paint system are written down, ready for the consultant or owner to approve."
+          "title": "Specification",
+          "text": "Frame sizes, glass type and fixing details are discussed."
         },
         {
-          "title": "Ready to subcontract",
-          "text": "Workshop production and on-site installation can follow your project schedule."
+          "title": "Coordination",
+          "text": "Glass panel layout and drainage routes are coordinated early."
         },
         {
-          "title": "On-site coordination",
-          "text": "Fixing points and gutter routes are coordinated with the facade and drainage work."
+          "title": "Scheduling",
+          "text": "Production and installation are scheduled around site readiness."
         }
-      ],
-      "eyebrow": "For contractors"
+      ]
     },
     {
       "type": "steps",
       "eyebrow": "How we work",
-      "title": "Five steps, from site visit to finished canopy",
+      "title": "Our process",
       "items": [
         {
-          "title": "Site visit",
-          "text": "We come to measure and check your walls and where the rainwater will run."
+          "title": "Site survey",
+          "text": "We measure and check the condition of the walls or columns, and where rainwater will run."
         },
         {
           "title": "Design & quote",
-          "text": "You receive a drawing of the canopy, the frame sizes, the glass type and a cost breakdown."
+          "text": "You receive drawings, frame sizes, glass type and a breakdown of the work to review."
         },
         {
-          "title": "Workshop production",
-          "text": "The frame is cut, welded and painted in our workshop."
+          "title": "Production",
+          "text": "The frame is cut, welded and finished in our workshop."
         },
         {
           "title": "Installation",
-          "text": "Our team installs the frame and glass at your property."
+          "text": "Our team installs the frame and glass on site."
         },
         {
-          "title": "Handover",
-          "text": "We check the result with you and share simple care tips."
+          "title": "Final check",
+          "text": "We inspect the finished work together before handover."
         }
       ]
     },
@@ -116,35 +148,31 @@
       "title": "Questions about glass canopies for shophouses & buildings",
       "items": [
         {
-          "q": "Tempered or laminated glass?",
-          "a": "Tempered glass is toughened; if it breaks, it crumbles into small, blunt pieces. Laminated glass is two sheets bonded with a film; if it cracks, the pieces stay stuck together and don't fall. Over walkways and parked cars, laminated is a common choice. We help you match it to the canopy size and your budget."
-        },
-        {
-          "q": "Can the steel frame rust?",
-          "a": "Yes, if the paint gets damaged or water sits on it. That's why we apply an anti-rust primer before the top coat, smooth the welds, and give the canopy a slight slope so water runs off. If the paint gets scratched, touch it up soon."
-        },
-        {
-          "q": "Can a shop-front canopy go without posts?",
-          "a": "Yes. It hangs from tie rods fixed to the wall above, as long as the canopy doesn't stick out too far and the structure is strong."
+          "q": "Can a canopy go without posts on the pavement?",
+          "a": "A suspended system can be assessed if the building structure and support design are adequate. It can't be decided from photos alone."
         },
         {
           "q": "Can you follow the consultant's drawings?",
-          "a": "Yes. We prepare shop drawings based on the consultant's design and submit them for approval before production."
+          "a": "Plans can be the basis for discussion. Production and installation details are reviewed and agreed before work begins."
         },
         {
           "q": "Do you work on multi-storey buildings?",
-          "a": "Yes. We adapt our methods and equipment to the height and access of the site."
+          "a": "Project needs can be discussed based on height, access, site conditions and the work method required."
+        },
+        {
+          "q": "Tempered or laminated glass?",
+          "a": "Tempered glass breaks into small pieces, while laminated glass holds the fragments on its film layer so they don't fall straight away. The choice depends on where the canopy sits, its span and what is underneath."
         },
         {
           "q": "How long does it take?",
-          "a": "It depends on the canopy size and our workshop queue. We include an estimated production and installation schedule in the quote, after the site visit."
+          "a": "It depends on size, specification, site conditions and the production queue. We include the schedule in the quote after the survey."
         }
       ]
     },
     {
       "type": "cta",
-      "title": "Have a shophouse or building project?",
-      "text": "Send the plans or photos of the building on WhatsApp. We will review them and get back to you.",
+      "title": "Preparing a shophouse or building project?",
+      "text": "Send plans, facade photos, location and rough dimensions on WhatsApp so we can study your canopy requirements.",
       "button": {
         "label": "Chat on WhatsApp now",
         "href": "#whatsapp"
@@ -153,5 +181,6 @@
     }
   ],
   "updatedAt": "2026-12-12",
-  "relatedPosts": []
+  "relatedPosts": ["hollow-steel-size-glass-canopy", "tempered-vs-laminated-glass-canopy"],
+  "breadcrumb": "Glass canopy for shophouses & buildings"
 }

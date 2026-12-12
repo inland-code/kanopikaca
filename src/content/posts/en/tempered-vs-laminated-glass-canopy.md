@@ -1,22 +1,23 @@
 ---
 translationKey: post-glass-type
 slug: tempered-vs-laminated-glass-canopy
-title: "Tempered or Laminated Glass for a Canopy? Differences and How to Choose"
+title: "Tempered or Laminated Glass for a Canopy? The Differences Explained"
 seo:
-  title: "Tempered vs Laminated Glass for a Canopy"
-  description: "Tempered vs laminated glass for canopies: strength, how each breaks, common thicknesses, cost and when to choose each type for homes, carports and shophouses."
-excerpt: "Both are safety glass, but they behave very differently when they break. Here is how tempered and laminated compare for home, carport and shophouse canopies."
+  title: "Tempered vs Laminated Glass for Canopies: Key Differences"
+  description: "Compare tempered and laminated glass for canopies: how each breaks, their characteristics, common thicknesses and how to choose between them."
+excerpt: "Two glass types often considered for canopies are tempered and laminated. They behave differently, especially when the glass gets damaged."
 category: material
 image: visual/visual-detail.jpg
 imageAlt: "Illustration of a canopy detail: hollow steel frame, tie rod, and wall plate"
 publishedAt: 2026-12-12
+updatedAt: 2026-12-12
 faq:
   - q: "Which is stronger, tempered or laminated?"
-    a: "Tempered glass resists impact and temperature changes better than ordinary glass of the same thickness. Laminated glass is not always stronger, but it is safer when it breaks because the pieces stay bonded to the film."
-  - q: "What glass thickness is common for canopies?"
-    a: "On the market, home and carport canopies commonly use 8–10 mm tempered or 5+5 mm and 6+6 mm laminated glass. The final thickness should follow the rafter spacing and design load."
-  - q: "Is laminated glass more expensive?"
-    a: "Usually, yes. With a comparable frame, laminated canopies cost more than tempered."
+    a: "You can't tell from the name alone. Performance depends on the make-up, thickness, panel size and support design."
+  - q: "What glass thickness is used for canopies?"
+    a: "Thickness is set from the panel size, span, load and system specification; common market figures are only a starting point."
+  - q: "Is laminated always more expensive?"
+    a: "Cost depends on the glass make-up, size, processing and project specification. Ask for quotes with equivalent specifications to compare."
 sources:
   - title: "Tempered glass"
     publisher: "Wikipedia"
@@ -26,50 +27,32 @@ sources:
     url: https://en.wikipedia.org/wiki/Laminated_glass
 ---
 
-A glass canopy should always use **safety glass**, never ordinary float glass. Two types are common: **tempered** and **laminated**. From below they look the same, but they behave very differently under impact and when they break.
+Choosing glass for a canopy is about more than clarity. Two types often considered are **tempered** and **laminated** glass. They have different characteristics, especially when the glass gets damaged.
 
 ## What is tempered glass?
 
-Tempered glass is heated and then cooled rapidly. This puts the surface under compression, making the glass more resistant to impact and temperature changes. If it does break, it shatters into small, blunt granules rather than large sharp shards.
-
-One important point: tempered glass **cannot be cut or drilled after processing**. Every size and hole must be final before the glass is ordered, which is why accurate shop drawings matter.
+Tempered glass goes through controlled heating and cooling, which gives it different strength characteristics from ordinary glass. When it breaks, it tends to crumble into small pieces. Sizes and holes must be planned before tempering because the glass **cannot be cut or drilled** afterwards.
 
 ## What is laminated glass?
 
-Laminated glass is two sheets of glass bonded with a film in between. If it cracks, the pieces stay attached to the film instead of falling. That is why many designers choose laminated glass over walkways and parking areas.
+Laminated glass is two or more sheets bonded with an *interlayer*. When it cracks or breaks, the interlayer helps hold the fragments so they don't fall away straight away. The make-up and interlayer type should be stated clearly in the specification.
 
-Thickness is written as **5+5 mm** or **6+6 mm**, meaning two sheets of 5 or 6 mm each.
+## Comparing the characteristics
 
-## Quick comparison
+- **Tempered:** tends to break into small pieces; cannot be cut after tempering.
+- **Laminated:** the interlayer helps hold fragments; its make-up and thickness are written as a combination of layers, for example 5+5 mm.
+- **System strength and behaviour:** depend on the glass type, thickness, panel size, supports and installation quality.
 
-| Aspect | Tempered | Laminated |
-| --- | --- | --- |
-| When it breaks | Shatters into small granules | Cracks, pieces stay on the film |
-| Impact resistance | High | Depends on the sheets used |
-| Common canopy thickness | 8–10 mm | 5+5 mm, 6+6 mm |
-| Can be cut on site | No | Limited, best avoided |
-| Cost | Lower | Higher |
+## When to consider tempered
 
-## When to choose tempered
+Tempered glass can be considered for designs that match the specification and technical calculations. The choice shouldn't be based only on budget or commonly sold thicknesses.
 
-- Terrace canopies with short spans and moderate depth.
-- Tighter budgets.
-- Areas below that are not heavily used.
+## When to consider laminated
 
-## When to choose laminated
+Laminated glass is worth considering over walkways, entrances or vehicles, because the interlayer helps hold fragments. The system specification should still be reviewed by a competent person. For parking areas, see also the [glass carport canopy](/en/glass-carport-canopy/) page.
 
-- Canopies over main entrances, walkways or carports.
-- Shophouse and building fronts, where the area below is public.
-- When you want the lowest risk of glass falling if it cracks.
+## Don't overlook the frame and installation
 
-For some projects, laminated glass made from tempered sheets is an option, at a higher cost.
+Glass type is only one part of a canopy system. Rafter spacing, panel span, supports, rubber, sealant and fixing details all affect overall performance. See also [hollow steel sizes for glass canopies](/en/hollow-steel-size-glass-canopy/), and the [glass canopy for homes](/en/glass-canopy-for-homes/) and [shophouses & buildings](/en/glass-canopy-shophouses-buildings/) pages.
 
-## Do not forget the frame and installation
-
-Glass is only half the story. Good glass still causes trouble if the **rafters are too far apart**, the glass sits without rubber, or the sealant between panels is sloppy. See the frame parts on our [glass canopy for homes](/en/glass-canopy-for-homes/) page and sizing in [hollow steel sizes for glass canopies](/en/hollow-steel-size-glass-canopy/).
-
-## How much more does it cost?
-
-For a quote based on your size and glass choice, reach us via the [contact](/en/contact/) page. For carports, see the specific considerations on the [glass carport canopy](/en/glass-carport-canopy/) page.
-
-Still unsure? Send site photos and rough measurements on WhatsApp and we will help you weigh up the right glass for your span and use.
+Want to know which design suits your site? Visit the related service page or contact Kanopikaca on WhatsApp. Include site photos and rough measurements so we can discuss your initial needs on the [contact](/en/contact/) page.

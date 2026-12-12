@@ -5,12 +5,12 @@
   "slugVerified": true,
   "contentStatus": "draft",
   "seo": {
-    "title": "Tentang Kanopikaca – Spesialis Kanopi Kaca Hollow",
-    "description": "Kanopikaca adalah spesialis kanopi kaca dari grup Inland. Kami membuat rangka besi di workshop sendiri lalu memasangnya langsung di rumah, ruko, dan gedung."
+    "title": "Tentang Kanopikaca | Spesialis Kanopi Kaca",
+    "description": "Kenali Kanopikaca, spesialis kanopi kaca untuk rumah, carport, ruko, dan gedung. Rangka dibuat di workshop sendiri dan dipasang langsung oleh tim."
   },
   "hero": {
-    "title": "Tentang Kanopikaca",
-    "body": "Kami hanya mengerjakan satu hal: kanopi kaca. Rangkanya kami buat sendiri di workshop, lalu kami pasang langsung di rumah, ruko, dan gedung pelanggan.",
+    "title": "Tentang Kanopikaca, Spesialis Kanopi Kaca",
+    "body": "Kanopikaca berfokus pada pembuatan dan pemasangan kanopi kaca untuk rumah maupun bangunan komersial. Kami membuat rangka di workshop sendiri, menyiapkan desain sebelum produksi, lalu memasang rangka dan kaca di lokasi pelanggan.",
     "image": "visual/visual-rumah.jpg",
     "imageAlt": "Ilustrasi kanopi kaca rangka besi hollow dengan besi tarik di teras rumah",
     "ctas": [
@@ -29,7 +29,9 @@
   "sections": [
     {
       "type": "accordion-media",
-      "title": "Kenapa kami fokus pada kanopi kaca",
+      "eyebrow": "Cara kami bekerja",
+      "title": "Fokus pada pekerjaan kanopi kaca",
+      "intro": "Setiap lokasi memiliki kebutuhan berbeda. Bentang, titik tumpu, arah matahari, pilihan kaca, dan jalur air perlu dipertimbangkan bersama agar rancangan sesuai dengan fungsi area.",
       "tone": "light",
       "imageSide": "right",
       "image": "visual/visual-detail.jpg",
@@ -38,44 +40,78 @@
       "numbered": true,
       "items": [
         {
-          "title": "Dibuat di workshop sendiri",
-          "text": "Rangka dipotong, dilas, dan dicat di workshop kami. Ukuran dan kerapiannya kami periksa sebelum dibawa ke lokasi."
+          "title": "Produksi rangka di workshop",
+          "text": "Pemotongan, pengelasan, dan finishing dilakukan sebelum rangka dibawa ke lokasi."
         },
         {
-          "title": "Fokus pada satu pekerjaan",
-          "text": "Karena setiap hari mengerjakan kanopi kaca, detail kecil seperti kemiringan, karet, sealant, dan talang sudah jadi kebiasaan kami."
+          "title": "Desain ditinjau sebelum produksi",
+          "text": "Gambar dan spesifikasi dibahas agar ukuran, pembagian kaca, serta posisi penopang dipahami bersama."
         },
         {
-          "title": "Gambar dulu, baru produksi",
-          "text": "Anda melihat desain, ukuran rangka, pembagian kaca, dan posisi tiang sebelum kami mulai membuat."
+          "title": "Pemasangan di lokasi",
+          "text": "Tim kami memasang rangka dan kaca sesuai rancangan yang telah disepakati."
         }
-      ],
-      "eyebrow": "Cara kami bekerja"
+      ]
+    },
+    {
+      "type": "service-cards",
+      "eyebrow": "Layanan",
+      "title": "Layanan Kanopikaca",
+      "items": [
+        {
+          "icon": "home",
+          "title": "Kanopi kaca rumah & teras",
+          "text": "Teras, pintu masuk, halaman belakang, dan area jemur.",
+          "href": "service-home",
+          "links": []
+        },
+        {
+          "icon": "car",
+          "title": "Kanopi kaca carport",
+          "text": "Area parkir untuk satu atau dua mobil.",
+          "href": "service-carport",
+          "links": []
+        },
+        {
+          "icon": "store",
+          "title": "Kanopi kaca ruko, kantor & gedung",
+          "text": "Fasad dan area masuk bangunan komersial.",
+          "href": "service-commercial",
+          "links": []
+        },
+        {
+          "icon": "contractor",
+          "title": "Proyek kontraktor & konsultan",
+          "text": "Pembahasan kebutuhan kanopi kaca berdasarkan gambar rencana.",
+          "href": "contact",
+          "links": []
+        }
+      ]
     },
     {
       "type": "steps",
       "eyebrow": "Cara kerja",
-      "title": "Lima langkah, dari survei sampai kanopi terpasang",
+      "title": "Proses pengerjaan",
       "items": [
         {
           "title": "Survei lokasi",
-          "text": "Kami datang untuk mengukur dan mengecek kondisi dinding serta arah aliran air."
+          "text": "Pengukuran dan pemeriksaan kondisi dinding atau kolom, serta arah aliran air."
         },
         {
           "title": "Desain & penawaran",
-          "text": "Anda menerima gambar kanopi, ukuran rangka, jenis kaca, dan rincian biayanya."
+          "text": "Gambar, ukuran rangka, jenis kaca, dan rincian pekerjaan disampaikan untuk Anda tinjau."
         },
         {
-          "title": "Produksi di workshop",
-          "text": "Rangka dipotong, dilas, dan dicat di workshop kami."
+          "title": "Produksi",
+          "text": "Rangka dipotong, dilas, dan diberi finishing di workshop."
         },
         {
           "title": "Pemasangan",
-          "text": "Tim kami memasang rangka dan kaca di lokasi Anda."
+          "text": "Rangka dan kaca dipasang di lokasi oleh tim kami."
         },
         {
-          "title": "Serah terima",
-          "text": "Kami cek ulang hasilnya bersama Anda dan memberi tips perawatan."
+          "title": "Pemeriksaan akhir",
+          "text": "Hasil pekerjaan diperiksa bersama sebelum serah terima."
         }
       ]
     },
@@ -83,7 +119,7 @@
       "type": "service-cards",
       "eyebrow": "Grup Inland",
       "title": "Bagian dari grup Inland",
-      "intro": "Kanopikaca adalah bagian dari grup Inland, bersama dua brand berikut.",
+      "intro": "Kanopikaca merupakan bagian dari grup Inland, bersama dua brand berikut.",
       "items": [
         {
           "icon": "contractor",
@@ -103,8 +139,8 @@
     },
     {
       "type": "cta",
-      "title": "Ceritakan rencana kanopi Anda",
-      "text": "Kirim foto lokasi lewat WhatsApp. Kami bantu dari desain sampai pemasangan.",
+      "title": "Ingin berdiskusi tentang kanopi kaca?",
+      "text": "Ceritakan kebutuhan dan lokasi proyek Anda. Kirim foto area melalui WhatsApp untuk memulai konsultasi.",
       "button": {
         "label": "Chat WhatsApp sekarang",
         "href": "#whatsapp"
@@ -112,5 +148,6 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-12-12"
+  "updatedAt": "2026-12-12",
+  "breadcrumb": "Tentang Kanopikaca"
 }

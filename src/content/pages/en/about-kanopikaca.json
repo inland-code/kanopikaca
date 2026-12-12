@@ -5,12 +5,12 @@
   "slugVerified": true,
   "contentStatus": "draft",
   "seo": {
-    "title": "About Kanopikaca – Hollow-Frame Glass Canopy Specialist",
-    "description": "Kanopikaca is the glass canopy specialist of the Inland group. We build steel frames in our own workshop and install them at homes, shophouses and buildings."
+    "title": "About Kanopikaca | Glass Canopy Specialist",
+    "description": "Meet Kanopikaca, a glass canopy specialist for homes, carports, shophouses and buildings. Frames are built in our own workshop and installed by our team."
   },
   "hero": {
-    "title": "About Kanopikaca",
-    "body": "We do one thing: glass canopies. We build the frames in our own workshop and install them ourselves at homes, shophouses and buildings.",
+    "title": "About Kanopikaca, Glass Canopy Specialist",
+    "body": "Kanopikaca focuses on building and installing glass canopies for homes and commercial buildings. We build frames in our own workshop, prepare the design before production, then install the frame and glass at your site.",
     "image": "visual/visual-rumah.jpg",
     "imageAlt": "Illustration of a hollow steel glass canopy with tie rods over a house terrace",
     "ctas": [
@@ -29,7 +29,9 @@
   "sections": [
     {
       "type": "accordion-media",
-      "title": "Why we focus on glass canopies",
+      "eyebrow": "How we work",
+      "title": "Focused on glass canopy work",
+      "intro": "Every site is different. Span, support points, sun direction, glass choice and water routes need to be considered together so the design suits how the area is used.",
       "tone": "light",
       "imageSide": "right",
       "image": "visual/visual-detail.jpg",
@@ -38,44 +40,78 @@
       "numbered": true,
       "items": [
         {
-          "title": "Built in our own workshop",
-          "text": "Frames are cut, welded and painted in our workshop. We check the sizes and finish before they go to site."
+          "title": "Frames produced in our workshop",
+          "text": "Cutting, welding and finishing are done before the frame goes to site."
         },
         {
-          "title": "One job, done every day",
-          "text": "Because glass canopies are all we do, small details like slope, rubber seals, sealant and gutters are second nature."
+          "title": "Design reviewed before production",
+          "text": "Drawings and specifications are discussed so sizes, glass layout and support positions are clear to everyone."
         },
         {
-          "title": "Drawing first, then production",
-          "text": "You see the design, frame sizes, glass layout and post positions before we start building."
+          "title": "Installation on site",
+          "text": "Our team installs the frame and glass to the agreed design."
         }
-      ],
-      "eyebrow": "How we work"
+      ]
+    },
+    {
+      "type": "service-cards",
+      "eyebrow": "Services",
+      "title": "Kanopikaca services",
+      "items": [
+        {
+          "icon": "home",
+          "title": "Glass canopies for homes & terraces",
+          "text": "Terraces, entrances, back gardens and drying areas.",
+          "href": "service-home",
+          "links": []
+        },
+        {
+          "icon": "car",
+          "title": "Glass carport canopies",
+          "text": "Parking for one or two cars.",
+          "href": "service-carport",
+          "links": []
+        },
+        {
+          "icon": "store",
+          "title": "Shophouses, offices & buildings",
+          "text": "Facades and entrances of commercial buildings.",
+          "href": "service-commercial",
+          "links": []
+        },
+        {
+          "icon": "contractor",
+          "title": "Contractor & consultant projects",
+          "text": "Discussing glass canopy requirements based on project plans.",
+          "href": "contact",
+          "links": []
+        }
+      ]
     },
     {
       "type": "steps",
       "eyebrow": "How we work",
-      "title": "Five steps, from site visit to finished canopy",
+      "title": "Our process",
       "items": [
         {
-          "title": "Site visit",
-          "text": "We come to measure and check your walls and where the rainwater will run."
+          "title": "Site survey",
+          "text": "We measure and check the condition of the walls or columns, and where rainwater will run."
         },
         {
           "title": "Design & quote",
-          "text": "You receive a drawing of the canopy, the frame sizes, the glass type and a cost breakdown."
+          "text": "You receive drawings, frame sizes, glass type and a breakdown of the work to review."
         },
         {
-          "title": "Workshop production",
-          "text": "The frame is cut, welded and painted in our workshop."
+          "title": "Production",
+          "text": "The frame is cut, welded and finished in our workshop."
         },
         {
           "title": "Installation",
-          "text": "Our team installs the frame and glass at your property."
+          "text": "Our team installs the frame and glass on site."
         },
         {
-          "title": "Handover",
-          "text": "We check the result with you and share simple care tips."
+          "title": "Final check",
+          "text": "We inspect the finished work together before handover."
         }
       ]
     },
@@ -103,8 +139,8 @@
     },
     {
       "type": "cta",
-      "title": "Tell us about your canopy plans",
-      "text": "Send photos of the spot on WhatsApp. We help from design to installation.",
+      "title": "Want to talk about a glass canopy?",
+      "text": "Tell us what you need and where. Send photos of the area on WhatsApp to start a consultation.",
       "button": {
         "label": "Chat on WhatsApp now",
         "href": "#whatsapp"
@@ -112,5 +148,6 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-12-12"
+  "updatedAt": "2026-12-12",
+  "breadcrumb": "About Kanopikaca"
 }

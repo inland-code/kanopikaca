@@ -5,12 +5,12 @@
   "slugVerified": true,
   "contentStatus": "draft",
   "seo": {
-    "title": "Kanopi Kaca Ruko & Gedung Rangka Hollow | Kanopikaca",
-    "description": "Kanopi kaca untuk muka ruko, kantor, sekolah, dan klinik. Tampilan lebih modern, fasad tetap terlihat. Siap bekerja sama dengan kontraktor dan konsultan."
+    "title": "Kanopi Kaca Ruko & Gedung | Kanopikaca",
+    "description": "Kanopi kaca untuk ruko, kantor, sekolah, dan gedung. Desain rangka, titik tumpu, dan pemasangan disesuaikan dengan kondisi fasad serta kebutuhan proyek."
   },
   "hero": {
-    "title": "Kanopi kaca ruko & gedung",
-    "body": "Muka ruko dan pintu masuk gedung tampak lebih modern, tanpa menutupi wajah bangunan. Kami juga siap bekerja sama dengan kontraktor yang membutuhkan kanopi kaca di proyeknya.",
+    "title": "Kanopi Kaca untuk Ruko, Kantor, dan Gedung",
+    "body": "Buat area masuk dan fasad bangunan lebih terlindung dengan kanopi kaca yang direncanakan sesuai karakter bangunan. Kanopikaca melayani kanopi kaca untuk ruko, kantor, sekolah, klinik, dan proyek bersama kontraktor atau konsultan.",
     "image": "visual/visual-ruko.jpg",
     "imageAlt": "Ilustrasi kanopi kaca dengan braket kantilever besi hollow di muka deretan ruko",
     "ctas": [
@@ -28,8 +28,40 @@
   },
   "sections": [
     {
+      "type": "service-cards",
+      "eyebrow": "Solusi",
+      "title": "Solusi untuk fasad dan area masuk",
+      "items": [
+        {
+          "icon": "store",
+          "title": "Kanopi muka ruko",
+          "text": "Melindungi area depan tanpa menutup tampilan fasad secara berlebihan.",
+          "links": []
+        },
+        {
+          "icon": "office",
+          "title": "Kanopi pintu masuk gedung",
+          "text": "Memberi perlindungan pada area akses pengunjung.",
+          "links": []
+        },
+        {
+          "icon": "ruler",
+          "title": "Kanopi deretan ruko",
+          "text": "Pembagian modul direncanakan mengikuti kondisi setiap unit.",
+          "links": []
+        },
+        {
+          "icon": "contractor",
+          "title": "Kanopi proyek",
+          "text": "Spesifikasi dibahas berdasarkan gambar rencana dan kebutuhan lapangan.",
+          "links": []
+        }
+      ]
+    },
+    {
       "type": "accordion-media",
-      "title": "Kanopi yang pas untuk muka ruko dan gedung",
+      "eyebrow": "Konstruksi",
+      "title": "Perencanaan struktur dan pemasangan",
       "tone": "light",
       "imageSide": "right",
       "image": "visual/visual-ruko.jpg",
@@ -37,27 +69,28 @@
       "numbered": true,
       "items": [
         {
-          "title": "Tanpa tiang di trotoar",
-          "text": "Di depan ruko sering tidak ada tempat untuk tiang. Solusinya, kanopi digantung dengan besi tarik ke dinding di atasnya."
+          "title": "Titik tumpu",
+          "text": "Rangka dan sistem penahan perlu terhubung ke struktur bangunan yang sesuai."
         },
         {
-          "title": "Dipasang ke struktur beton",
-          "text": "Rangka dan besi tarik dipasang ke kolom atau balok beton, bukan ke dinding bata biasa."
+          "title": "Sistem tanpa tiang",
+          "text": "Dapat dipertimbangkan bila bentang, angkur, dan kondisi struktur memungkinkan; tidak semua fasad cocok untuk sistem ini."
         },
         {
-          "title": "Bisa memanjang beberapa unit",
-          "text": "Kanopi untuk deretan ruko kami buat per bagian, supaya mudah dibawa dan dipasang."
+          "title": "Koordinasi fasad",
+          "text": "Warna rangka, posisi talang, dan detail pemasangan diselaraskan dengan elemen bangunan lain."
         },
         {
-          "title": "Warna menyatu dengan bangunan",
-          "text": "Warna rangka bisa disamakan dengan kusen atau warna gedung."
+          "title": "Akses pemasangan",
+          "text": "Ketinggian, ruang kerja, dan akses lokasi ditinjau sebelum pekerjaan."
         }
-      ],
-      "eyebrow": "Konstruksi"
+      ]
     },
     {
       "type": "accordion-media",
-      "title": "Bekerja sama dengan kontraktor dan pemilik proyek",
+      "eyebrow": "Kontraktor",
+      "title": "Dukungan untuk kontraktor dan konsultan",
+      "intro": "Untuk mempercepat pembahasan, kirimkan foto fasad, gambar rencana bila ada, perkiraan dimensi, lokasi proyek, dan target waktu pekerjaan. Spesifikasi final tetap dikonfirmasi melalui peninjauan teknis.",
       "tone": "light",
       "imageSide": "left",
       "image": "visual/visual-detail.jpg",
@@ -66,48 +99,47 @@
       "numbered": false,
       "items": [
         {
-          "title": "Gambar kerja sebelum produksi",
-          "text": "Kami siapkan gambar rangka, ukuran besi, cara pemasangan ke dinding, dan pembagian kaca untuk Anda periksa dulu."
+          "title": "Peninjauan gambar",
+          "text": "Gambar rencana dan kebutuhan proyek kami pelajari lebih dulu."
         },
         {
-          "title": "Spesifikasi material yang jelas",
-          "text": "Jenis dan tebal kaca, ukuran besi, serta jenis catnya kami tuliskan, supaya mudah disetujui konsultan atau pemilik."
+          "title": "Spesifikasi",
+          "text": "Pembahasan ukuran rangka, jenis kaca, dan detail titik pemasangan."
         },
         {
-          "title": "Siap jadi subkontraktor",
-          "text": "Produksi di workshop dan pemasangan di lokasi bisa mengikuti jadwal proyek Anda."
+          "title": "Koordinasi",
+          "text": "Pembagian panel kaca dan jalur pembuangan air dikoordinasikan sejak awal."
         },
         {
-          "title": "Koordinasi di lapangan",
-          "text": "Titik pemasangan dan jalur talang kami koordinasikan dengan pekerjaan fasad dan saluran air."
+          "title": "Penjadwalan",
+          "text": "Produksi dan pemasangan dijadwalkan sesuai kesiapan lapangan."
         }
-      ],
-      "eyebrow": "Untuk kontraktor"
+      ]
     },
     {
       "type": "steps",
       "eyebrow": "Cara kerja",
-      "title": "Lima langkah, dari survei sampai kanopi terpasang",
+      "title": "Proses pengerjaan",
       "items": [
         {
           "title": "Survei lokasi",
-          "text": "Kami datang untuk mengukur dan mengecek kondisi dinding serta arah aliran air."
+          "text": "Pengukuran dan pemeriksaan kondisi dinding atau kolom, serta arah aliran air."
         },
         {
           "title": "Desain & penawaran",
-          "text": "Anda menerima gambar kanopi, ukuran rangka, jenis kaca, dan rincian biayanya."
+          "text": "Gambar, ukuran rangka, jenis kaca, dan rincian pekerjaan disampaikan untuk Anda tinjau."
         },
         {
-          "title": "Produksi di workshop",
-          "text": "Rangka dipotong, dilas, dan dicat di workshop kami."
+          "title": "Produksi",
+          "text": "Rangka dipotong, dilas, dan diberi finishing di workshop."
         },
         {
           "title": "Pemasangan",
-          "text": "Tim kami memasang rangka dan kaca di lokasi Anda."
+          "text": "Rangka dan kaca dipasang di lokasi oleh tim kami."
         },
         {
-          "title": "Serah terima",
-          "text": "Kami cek ulang hasilnya bersama Anda dan memberi tips perawatan."
+          "title": "Pemeriksaan akhir",
+          "text": "Hasil pekerjaan diperiksa bersama sebelum serah terima."
         }
       ]
     },
@@ -116,35 +148,31 @@
       "title": "Pertanyaan seputar kanopi kaca ruko & gedung",
       "items": [
         {
+          "q": "Bisakah kanopi dipasang tanpa tiang di trotoar?",
+          "a": "Sistem gantung dapat dikaji bila struktur bangunan dan rancangan penahannya memadai. Keputusan tidak dapat dibuat hanya dari foto."
+        },
+        {
+          "q": "Bisakah mengikuti gambar konsultan?",
+          "a": "Gambar rencana dapat menjadi acuan pembahasan. Detail produksi dan pemasangan ditinjau serta disepakati sebelum pekerjaan dimulai."
+        },
+        {
+          "q": "Apakah melayani gedung bertingkat?",
+          "a": "Kebutuhan proyek dapat dibahas berdasarkan ketinggian, akses, kondisi lokasi, dan metode kerja yang diperlukan."
+        },
+        {
           "q": "Pilih kaca tempered atau laminated?",
-          "a": "Tempered adalah kaca yang diperkeras; kalau pecah, ia hancur menjadi butiran kecil yang tidak tajam. Laminated terdiri dari dua lembar kaca yang direkatkan lapisan film; kalau retak, pecahannya tetap menempel dan tidak jatuh. Untuk kanopi di atas tempat orang lalu-lalang atau mobil parkir, laminated sering jadi pilihan. Kami bantu menyesuaikannya dengan ukuran kanopi dan anggaran Anda."
-        },
-        {
-          "q": "Apakah rangka besinya bisa berkarat?",
-          "a": "Bisa, kalau catnya terkelupas atau air sering menggenang. Karena itu rangka kami beri cat dasar anti-karat sebelum cat akhir, bekas lasnya dirapikan, dan kanopi dibuat sedikit miring supaya air tidak diam di atasnya. Kalau suatu saat catnya tergores, sebaiknya segera ditutup cat lagi."
-        },
-        {
-          "q": "Bisa dipasang tanpa tiang di depan ruko?",
-          "a": "Bisa. Kanopi digantung dengan besi tarik ke dinding di atasnya, selama kanopinya tidak terlalu menjorok dan struktur bangunannya kuat."
-        },
-        {
-          "q": "Bisa mengikuti gambar dari konsultan?",
-          "a": "Bisa. Kami buat gambar kerja berdasarkan gambar rencana dari konsultan, lalu menyerahkannya untuk disetujui sebelum produksi."
-        },
-        {
-          "q": "Melayani gedung bertingkat?",
-          "a": "Ya. Cara kerja dan alat bantunya kami sesuaikan dengan ketinggian dan akses lokasi."
+          "a": "Tempered pecah menjadi butiran kecil, sedangkan laminated menahan pecahan pada lapisan film sehingga tidak langsung jatuh. Pemilihannya perlu mempertimbangkan posisi kanopi, bentang, dan risiko area di bawahnya."
         },
         {
           "q": "Berapa lama pengerjaannya?",
-          "a": "Tergantung ukuran kanopi dan antrean di workshop. Perkiraan jadwal produksi dan pemasangan kami tuliskan di penawaran, setelah survei."
+          "a": "Waktu pengerjaan bergantung pada ukuran, spesifikasi, kondisi lokasi, dan antrean produksi. Jadwalnya kami sampaikan dalam penawaran setelah survei."
         }
       ]
     },
     {
       "type": "cta",
-      "title": "Punya proyek ruko atau gedung?",
-      "text": "Kirim gambar rencana atau foto bangunannya lewat WhatsApp. Kami pelajari dan segera menghubungi Anda.",
+      "title": "Sedang menyiapkan proyek ruko atau gedung?",
+      "text": "Kirim gambar rencana, foto fasad, lokasi, dan perkiraan dimensi melalui WhatsApp agar kebutuhan kanopi dapat kami pelajari.",
       "button": {
         "label": "Chat WhatsApp sekarang",
         "href": "#whatsapp"
@@ -153,5 +181,6 @@
     }
   ],
   "updatedAt": "2026-12-12",
-  "relatedPosts": []
+  "relatedPosts": ["ukuran-besi-hollow-kanopi-kaca", "kaca-tempered-atau-laminated-untuk-kanopi"],
+  "breadcrumb": "Kanopi kaca ruko & gedung"
 }

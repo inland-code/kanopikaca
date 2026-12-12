@@ -5,12 +5,12 @@
   "slugVerified": true,
   "contentStatus": "draft",
   "seo": {
-    "title": "Contact Kanopikaca – Glass Canopy Enquiries on WhatsApp",
-    "description": "Contact Kanopikaca about glass canopies in Greater Jakarta. Send site photos and rough measurements via WhatsApp, the form, phone or email."
+    "title": "Contact Kanopikaca | Glass Canopy Consultation",
+    "description": "Contact Kanopikaca for a glass canopy consultation in Greater Jakarta. Send site photos, rough measurements and project needs via WhatsApp or the contact form."
   },
   "hero": {
-    "title": "Contact Kanopikaca",
-    "body": "The quickest way: send photos of the spot and rough measurements on WhatsApp. Or fill in the form below and we will reply on WhatsApp.",
+    "title": "Contact Kanopikaca for a Glass Canopy Consultation",
+    "body": "Planning a glass canopy for a home, carport, shophouse or building? Tell the Kanopikaca team what you need. For a more focused first consultation, have photos of the site and rough measurements ready.",
     "image": "visual/visual-carport.jpg",
     "imageAlt": "Illustration of a hollow steel glass carport canopy on two columns with a car underneath",
     "ctas": [
@@ -24,12 +24,67 @@
   "sections": [
     {
       "type": "contact",
-      "infoTitle": "Contact details",
+      "infoTitle": "How to reach us",
       "socialTitle": "Inland group social media",
       "socialText": "Follow the latest from the Inland group:",
       "formTitle": "Contact form",
-      "formText": "Fill in this form and WhatsApp will open with your message ready. Just press send."
+      "formText": "Fill in the form. WhatsApp will open with your message ready; check it, then press send."
+    },
+    {
+      "type": "service-cards",
+      "eyebrow": "Preparation",
+      "title": "Information that helps the consultation",
+      "items": [
+        {
+          "icon": "chat",
+          "title": "Name & WhatsApp number",
+          "text": "An active number so we can reach you easily.",
+          "links": []
+        },
+        {
+          "icon": "home",
+          "title": "Location & type of project",
+          "text": "City or project location, and the type: home, carport, shophouse or building.",
+          "links": []
+        },
+        {
+          "icon": "ruler",
+          "title": "Photos & rough size",
+          "text": "Photos of the area from several angles, rough length and width, and plans if available.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "eyebrow": "Next steps",
+      "title": "After you contact us",
+      "items": [
+        {
+          "title": "We review",
+          "text": "Our team reviews the information you send."
+        },
+        {
+          "title": "We get in touch",
+          "text": "We contact you to discuss the next steps."
+        },
+        {
+          "title": "Survey & quote",
+          "text": "Measurements, support points, materials and quote details are confirmed to suit the project."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Start on WhatsApp",
+      "text": "Tap the WhatsApp button and send site photos with rough measurements. The clearer the first details, the easier it is to discuss your canopy.",
+      "button": {
+        "label": "Chat on WhatsApp now",
+        "href": "#whatsapp"
+      },
+      "tone": "brand"
     }
   ],
-  "updatedAt": "2026-12-12"
+  "updatedAt": "2026-12-12",
+  "breadcrumb": "Contact"
 }

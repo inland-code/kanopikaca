@@ -1,22 +1,23 @@
 ---
 translationKey: post-care
 slug: glass-canopy-maintenance
-title: "How to Maintain a Glass Canopy and Prevent Rust on the Hollow Frame"
+title: "How to Maintain a Glass Canopy and Keep It Clean"
 seo:
-  title: "Glass Canopy Maintenance and Rust Prevention"
-  description: "A guide to maintaining a hollow-frame glass canopy: cleaning the glass, checking sealant and gutters, and preventing and treating rust on the steel frame."
-excerpt: "Glass canopies need little upkeep, but a few small habits keep the glass clear, the sealant tight and the hollow frame free of rust."
+  title: "Glass Canopy Maintenance: Keep It Clean & Lasting"
+  description: "Learn how to maintain a glass canopy: cleaning the panels, checking sealant and rubber, clearing gutters, and preventing rust on the hollow steel frame."
+excerpt: "A glass canopy needs regular checks to stay clean and keep its parts in good shape. Maintenance focuses on the glass surface, sealant, gutters and the protective coating on the hollow steel frame."
 category: perawatan
 image: visual/visual-rumah.jpg
 imageAlt: "Illustration of a hollow steel glass canopy with tie rods over a house terrace"
 publishedAt: 2026-12-12
+updatedAt: 2026-12-12
 faq:
   - q: "How often should a glass canopy be cleaned?"
-    a: "It depends on the surroundings. Near dusty roads or trees, more frequent cleaning is needed. Many owners clean every few months and after a long dry season."
-  - q: "Can I stand on a glass canopy to clean it?"
-    a: "It is best not to. Use a long-handled cleaning pole from a stable ladder, or ask someone experienced in working at height."
-  - q: "What are signs that canopy sealant needs replacing?"
-    a: "Sealant that is cracked, peeling or discoloured, or drips at joints when it rains, means it needs repair."
+    a: "It depends on dust, trees and the surroundings. A check every few months is a good starting point."
+  - q: "Can I stand on the glass to clean it?"
+    a: "No. Never use the glass panels as a step. Use safe access from outside the canopy area or experienced help."
+  - q: "What are the signs that sealant needs replacing?"
+    a: "Sealant that is cracked, peeling, pitted, or joints that drip during rain are signs it needs checking."
 sources:
   - title: "Rust"
     publisher: "Wikipedia"
@@ -26,54 +27,35 @@ sources:
     url: https://en.wikipedia.org/wiki/Galvanization
 ---
 
-A hollow-frame glass canopy is easy to look after. The keys are **clean glass**, **tight joints** and **intact paint on the frame**. These simple habits keep a canopy looking good for years.
+A glass canopy needs regular checks to keep it looking clean and its parts in good order. Maintenance focuses on four things: **the glass surface**, **sealant joints**, **gutters** and **the protective coating on the hollow steel frame**.
 
-## 1. Cleaning the glass
+## 1. Clean the glass the right way
 
-Dust, leaves and bird droppings make the glass dull and, if left, can leave stubborn stains.
+- Rinse the surface with clean water to soften dust and dirt.
+- Use mild soap with a sponge or microfibre cloth.
+- Use a long-handled glass cleaning tool if needed.
+- Avoid wire brushes, sandpaper and abrasive products that can scratch the glass or film.
 
-- Rinse with clean water to soften dirt.
-- Clean with mild soap and a sponge or microfibre cloth.
-- Use a long-handled squeegee.
-- Avoid wire brushes, sandpaper or abrasives that can scratch the glass or its film.
+## 2. Check the sealant and rubber
 
-**Safety:** never stand on the canopy glass. Clean from a stable ladder beside the canopy, or ask someone used to working at height.
+Check the joints a few times a year. Look for sealant that is cracked, peeling or pitted, or joints that drip during rain. Also check for rubber strips that have shifted or hardened. Damaged sealant should be cleaned out properly and replaced, not simply covered with a new layer.
 
-## 2. Checking sealant and rubber
+## 3. Keep gutters clear
 
-Sealant between glass panels and rubber on the rafters keep water out. Check a few times a year for:
+Leaves, mud and debris can block water flow. Clean gutters regularly, especially before the rainy season. Make sure downpipes are clear and water drains where it was planned to.
 
-- Cracks, peeling or gaps.
-- Drips at joints when it rains.
-- Rubber strips that have shifted or turned brittle.
+## 4. Prevent rust on the hollow steel frame
 
-Damaged sealant should be removed and replaced, not covered with a new layer on top.
+Check the frame paint, especially at welds, cut edges and areas that often get wet. If you find scratches, clean the area and repair the protective coating with a suitable paint system. Rust that leaves the steel thin or holed needs inspecting to decide whether the part should be replaced. Learn what each frame part does in [hollow steel sizes for glass canopies](/en/hollow-steel-size-glass-canopy/).
 
-## 3. Clearing the gutter
+## 5. Set an inspection schedule
 
-A blocked gutter overflows onto the wall or lets water pool at the front edge. Clear leaves and mud regularly, especially before the rainy season.
-
-## 4. Preventing rust on the hollow frame
-
-Steel rusts when it meets water and oxygen. That is why the frame gets an **anti-rust primer** before the top coat, or uses zinc-coated galvanised hollow.
-
-| Sign | Action |
-| --- | --- |
-| Small paint scratch | Clean, apply primer, then top coat |
-| Surface rust spots | Sand clean, anti-rust primer, top coat |
-| Rust at welds | Check whether water pools; correct the slope if needed |
-| Corroded or holed steel | Replace that part, do not just paint it |
-
-Standing water is the most common cause of rust. A correct slope and gutter from the start help a lot. See the frame parts on our [glass canopy for homes](/en/glass-canopy-for-homes/) page.
-
-## 5. A simple maintenance schedule
-
-| When | What to check |
-| --- | --- |
-| Every few months | Glass and gutter cleanliness |
-| Before the rainy season | Sealant, rubber, gutter and downpipe |
-| Once a year | Frame paint, wall beam bolts and posts |
+- **Every few months:** clean the glass and check the gutters.
+- **Before the rainy season:** check sealant, rubber, gutters and downpipes.
+- **Once a year:** check the frame paint, bolts, joints and posts.
 
 ## When to call a professional
 
-If glass is cracked, the frame sags, bolts are loose, or a leak persists after resealing, have the canopy inspected. Tall shophouse and building canopies need safe work-at-height methods. See also [hollow steel sizes for glass canopies](/en/hollow-steel-size-glass-canopy/) and [tempered vs laminated glass](/en/tempered-vs-laminated-glass-canopy/) if you plan to replace an old canopy.
+Ask for an on-site inspection if the glass is cracked, the frame is sagging, bolts are loose, leaks keep coming back, or rust is severe. Don't stand on the glass. Work at height must be done with safe access and safe methods.
+
+Planning a new canopy? See the design considerations on the [glass canopy for homes](/en/glass-canopy-for-homes/) page. Want to know which design suits your site? Visit the related service page or contact Kanopikaca on WhatsApp. Include site photos and rough measurements so we can discuss your initial needs on the [contact](/en/contact/) page.

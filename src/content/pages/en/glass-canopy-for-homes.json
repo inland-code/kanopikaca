@@ -5,12 +5,12 @@
   "slugVerified": true,
   "contentStatus": "draft",
   "seo": {
-    "title": "Glass Canopy for Homes, Hollow Steel Frame | Kanopikaca",
-    "description": "Glass canopies for terraces, entrances and drying areas. Your home stays bright and dry. Steel frames built in our own workshop and installed by our team."
+    "title": "Glass Canopy for Homes & Terraces | Kanopikaca",
+    "description": "Glass canopies for terraces, entrances or drying areas. The design and hollow steel frame are matched to your house, then installed by the Kanopikaca team."
   },
   "hero": {
-    "title": "Glass canopy for homes",
-    "body": "Your terrace stays bright and dry, and your home looks tidier. We build the frame to fit your home, and our own team installs it.",
+    "title": "Glass Canopies for Home Terraces, Entrances and Drying Areas",
+    "body": "Want a terrace that stays dry but bright? A glass canopy works for the front of the house, entrances, back gardens and drying areas. Kanopikaca helps you match the design, hollow steel frame and glass type to your home.",
     "image": "visual/visual-rumah.jpg",
     "imageAlt": "Illustration of a hollow steel glass canopy with tie rods over a house terrace",
     "ctas": [
@@ -28,8 +28,34 @@
   },
   "sections": [
     {
+      "type": "service-cards",
+      "eyebrow": "Where it fits",
+      "title": "Areas of the home that suit a glass canopy",
+      "items": [
+        {
+          "icon": "home",
+          "title": "Front or side terrace",
+          "text": "Shelter from rain without blocking all the light.",
+          "links": []
+        },
+        {
+          "icon": "check",
+          "title": "Entrance",
+          "text": "Keeps the space between outside and inside protected.",
+          "links": []
+        },
+        {
+          "icon": "sparkle",
+          "title": "Back garden & drying area",
+          "text": "Shade that still feels open.",
+          "links": []
+        }
+      ]
+    },
+    {
       "type": "accordion-media",
-      "title": "How we build a sturdy, leak-free home canopy",
+      "eyebrow": "Construction",
+      "title": "Construction matched to your house",
       "tone": "light",
       "imageSide": "right",
       "image": "visual/visual-rumah.jpg",
@@ -37,27 +63,27 @@
       "numbered": true,
       "items": [
         {
-          "title": "Fixed to the strong parts of the house",
-          "text": "We bolt the frame to concrete columns or beams, not just brickwork, so the weight of the glass is carried safely."
+          "title": "Support points checked",
+          "text": "The frame must connect to suitable structure, such as concrete columns or beams, not just any brick wall."
         },
         {
-          "title": "Steel sized to your terrace",
-          "text": "For a typical terrace, 4×6 or 4×8 cm box steel is common. Deeper canopies get bigger sizes."
+          "title": "Steel sized from the span",
+          "text": "Steel sizes can't be set from habit or another project's example."
         },
         {
-          "title": "A slight slope for rain",
-          "text": "The canopy slopes away from the house, so rain runs into the gutter, not onto your wall."
+          "title": "Slope and gutter planned",
+          "text": "Rainwater is directed away from walls and walkways."
         },
         {
-          "title": "Sealed, no drips",
-          "text": "The glass sits on rubber strips and the joints are sealed so water stays out."
+          "title": "Glass joints done properly",
+          "text": "The right rubber and sealant help reduce the risk of leaks at the joints."
         }
-      ],
-      "eyebrow": "Construction"
+      ]
     },
     {
       "type": "accordion-media",
-      "title": "A few things to think about",
+      "eyebrow": "Considerations",
+      "title": "Things to consider before you choose",
       "tone": "light",
       "imageSide": "left",
       "image": "visual/visual-detail.jpg",
@@ -66,48 +92,76 @@
       "numbered": false,
       "items": [
         {
-          "title": "Afternoon sun on the terrace?",
-          "text": "Choose dark (smoke) glass or add window film so the terrace doesn't get too hot."
+          "title": "Sun exposure",
+          "text": "The sun's direction and the light level you want help decide the glass tint or window film."
         },
         {
-          "title": "Want more privacy?",
-          "text": "If a neighbour's window looks down on you, frosted (sandblast) glass is an option."
+          "title": "Privacy",
+          "text": "Frosted glass is an option if the area faces another building."
         },
         {
-          "title": "Posts or no posts?",
-          "text": "For a shallow terrace, the canopy can hang from tie rods to the wall, keeping the floor clear."
+          "title": "Posts or no posts",
+          "text": "A post-free system is only possible if the structure and span allow it."
         },
         {
-          "title": "Easy to look after",
-          "text": "Clean the glass now and then and check the gutter for leaves."
+          "title": "Maintenance",
+          "text": "Plan access for cleaning the glass and checking gutters and joints."
         }
-      ],
-      "eyebrow": "Before you decide"
+      ]
+    },
+    {
+      "type": "service-cards",
+      "eyebrow": "Glass options",
+      "title": "Glass options for home canopies",
+      "intro": "Tempered glass breaks into small pieces, while laminated fragments tend to stay held by the film layer. Glass type and thickness are chosen together with the span, rafter spacing and installation conditions.",
+      "items": [
+        {
+          "icon": "shield",
+          "title": "Tempered or laminated glass?",
+          "text": "Understand how each breaks and how to choose.",
+          "href": "post-glass-type",
+          "links": []
+        },
+        {
+          "icon": "ruler",
+          "title": "Hollow steel sizes",
+          "text": "The roles of the wall beam, rafters, purlins and posts.",
+          "href": "post-hollow-size",
+          "links": []
+        },
+        {
+          "icon": "sparkle",
+          "title": "Glass canopy maintenance",
+          "text": "Simple habits to keep the glass clean and the frame rust-free.",
+          "href": "post-care",
+          "links": []
+        }
+      ]
     },
     {
       "type": "steps",
-      "eyebrow": "How we work",
-      "title": "Five steps, from site visit to finished canopy",
+      "eyebrow": "How to order",
+      "title": "How to order a glass canopy for your home",
       "items": [
         {
-          "title": "Site visit",
-          "text": "We come to measure and check your walls and where the rainwater will run."
+          "title": "Send photos & sizes",
+          "text": "Send photos of the area and rough measurements on WhatsApp."
         },
         {
-          "title": "Design & quote",
-          "text": "You receive a drawing of the canopy, the frame sizes, the glass type and a cost breakdown."
+          "title": "Survey",
+          "text": "Book a survey to measure and check the support points."
         },
         {
-          "title": "Workshop production",
-          "text": "The frame is cut, welded and painted in our workshop."
+          "title": "Review the design",
+          "text": "Review the design and specification we propose."
+        },
+        {
+          "title": "Production",
+          "text": "The frame is produced once the design and quote are approved."
         },
         {
           "title": "Installation",
-          "text": "Our team installs the frame and glass at your property."
-        },
-        {
-          "title": "Handover",
-          "text": "We check the result with you and share simple care tips."
+          "text": "Our team installs the canopy and does a final check."
         }
       ]
     },
@@ -117,19 +171,19 @@
       "items": [
         {
           "q": "Tempered or laminated glass?",
-          "a": "Tempered glass is toughened; if it breaks, it crumbles into small, blunt pieces. Laminated glass is two sheets bonded with a film; if it cracks, the pieces stay stuck together and don't fall. Over walkways and parked cars, laminated is a common choice. We help you match it to the canopy size and your budget."
+          "a": "Tempered glass breaks into small pieces, while laminated glass holds the fragments on its film layer so they don't fall straight away. The choice depends on where the canopy sits, its span and what is underneath."
         },
         {
           "q": "Can the steel frame rust?",
-          "a": "Yes, if the paint gets damaged or water sits on it. That's why we apply an anti-rust primer before the top coat, smooth the welds, and give the canopy a slight slope so water runs off. If the paint gets scratched, touch it up soon."
+          "a": "Yes, if the paint is damaged or water keeps pooling. That is why the frame gets an anti-rust primer before the top coat, welds are cleaned up, and the canopy is sloped so water doesn't sit on it. Touch up any paint scratches promptly."
         },
         {
           "q": "How long does it take?",
-          "a": "It depends on the canopy size and our workshop queue. We include an estimated production and installation schedule in the quote, after the site visit."
+          "a": "It depends on size, specification, site conditions and the production queue. We include the schedule in the quote after the survey."
         },
         {
           "q": "Does a glass canopy need posts?",
-          "a": "Not always. A canopy that doesn't stick out too far can hang from tie rods fixed to the wall, as long as the wall or column is strong. Deeper canopies, like carports, usually still need posts at the front."
+          "a": "Not always. A suspended system with tie rods can be considered if the span and supporting structure allow it. Deeper canopies may need front posts."
         },
         {
           "q": "Do I need a permit for a canopy?",
@@ -139,8 +193,8 @@
     },
     {
       "type": "cta",
-      "title": "Want a bright, dry terrace?",
-      "text": "Send photos of your terrace and rough measurements on WhatsApp. We will suggest a design that suits it.",
+      "title": "Ready to start your home glass canopy?",
+      "text": "Get photos of the terrace or area ready. Send them with rough length × width and your location on WhatsApp to start a consultation.",
       "button": {
         "label": "Chat on WhatsApp now",
         "href": "#whatsapp"
@@ -149,5 +203,6 @@
     }
   ],
   "updatedAt": "2026-12-12",
-  "relatedPosts": []
+  "relatedPosts": ["tempered-vs-laminated-glass-canopy", "glass-canopy-maintenance", "hollow-steel-size-glass-canopy"],
+  "breadcrumb": "Glass canopy for homes"
 }

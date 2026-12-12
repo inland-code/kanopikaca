@@ -5,12 +5,12 @@
   "slugVerified": true,
   "contentStatus": "draft",
   "seo": {
-    "title": "Glass Carport Canopy, Hollow Steel Frame | Kanopikaca",
-    "description": "Glass carport canopies for one or two cars. Your car stays out of rain and sun while the front of your home stays bright. Frames built in our own workshop."
+    "title": "Glass Carport Canopy for 1–2 Cars | Kanopikaca",
+    "description": "Glass carport canopies for one or two cars. Frame, post positions, glass choice and gutters are matched to your plot size and the condition of the building."
   },
   "hero": {
-    "title": "Glass carport canopy",
-    "body": "Your car stays out of the rain and sun without darkening the front of your home. Carports are deeper than terraces, so we calculate the frame and post sizes carefully first.",
+    "title": "Glass Carport Canopies for 1 or 2 Cars",
+    "body": "Keep your parking area out of the rain without making the front of your home feel closed in. A glass carport canopy is designed around the size of your car, room to open doors, frame span, post positions and rainwater flow.",
     "image": "visual/visual-carport.jpg",
     "imageAlt": "Illustration of a hollow steel glass carport canopy on two columns with a car underneath",
     "ctas": [
@@ -29,7 +29,8 @@
   "sections": [
     {
       "type": "accordion-media",
-      "title": "A stronger frame for a wide carport",
+      "eyebrow": "Construction",
+      "title": "A carport frame needs careful planning",
       "tone": "light",
       "imageSide": "right",
       "image": "visual/visual-carport.jpg",
@@ -37,27 +38,49 @@
       "numbered": true,
       "items": [
         {
-          "title": "Posts at the front",
-          "text": "Carports about 5 metres deep or more usually have two or three steel posts along the front."
+          "title": "Post positions",
+          "text": "Placed so they don't block vehicle access, car doors or the driveway."
         },
         {
-          "title": "A tighter frame",
-          "text": "More glass means more weight, so we space the steel bars closer together."
+          "title": "Span and depth",
+          "text": "The larger the covered area, the more the frame and support calculations matter."
         },
         {
-          "title": "Larger steel sections",
-          "text": "The main bars are typically 5×10 cm, or sized to suit the width of your carport."
+          "title": "Rafter spacing",
+          "text": "Affects the glass panel layout and the load on the frame."
         },
         {
           "title": "Gutter and downpipe",
-          "text": "A carport-sized canopy collects a lot of rain. A gutter and downpipe carry it away from your front door."
+          "text": "Direct runoff so it doesn't fall onto the walkway."
         }
-      ],
-      "eyebrow": "Construction"
+      ]
+    },
+    {
+      "type": "service-cards",
+      "eyebrow": "Glass options",
+      "title": "Choosing glass for a parking area",
+      "intro": "Over vehicles, think about how glass behaves when it breaks. Laminated glass has a film layer that holds fragments so they don't fall straight away, while tempered glass breaks into small pieces. The final choice depends on the glass system specification, span and structural design.",
+      "items": [
+        {
+          "icon": "shield",
+          "title": "Tempered or laminated glass?",
+          "text": "Compare how each breaks and how to choose.",
+          "href": "post-glass-type",
+          "links": []
+        },
+        {
+          "icon": "ruler",
+          "title": "Hollow steel sizes",
+          "text": "How span, rafter spacing and steel thickness shape the frame.",
+          "href": "post-hollow-size",
+          "links": []
+        }
+      ]
     },
     {
       "type": "accordion-media",
-      "title": "Things to watch for with carports",
+      "eyebrow": "Survey",
+      "title": "What we check during the survey",
       "tone": "light",
       "imageSide": "left",
       "image": "visual/visual-detail.jpg",
@@ -66,48 +89,51 @@
       "numbered": false,
       "items": [
         {
-          "title": "Room to open car doors",
-          "text": "We place the posts so they don't block the car doors or the driveway."
+          "title": "Plot size",
+          "text": "Plot dimensions and the number of cars to fit."
         },
         {
-          "title": "Safer with laminated glass",
-          "text": "If laminated glass cracks, the film holds it together, which suits an area above cars."
+          "title": "Room to move",
+          "text": "Door and boot openings, and the driveway in and out."
         },
         {
-          "title": "A cooler car",
-          "text": "Dark (smoke) glass or window film helps cut the midday heat."
+          "title": "Support points",
+          "text": "The condition of the columns, beams or walls that will carry the frame."
         },
         {
-          "title": "We check the wall first",
-          "text": "During the site visit, we check that your wall or column can carry the frame."
+          "title": "Water flow",
+          "text": "Where rainwater runs and where the gutter drains."
+        },
+        {
+          "title": "Light and heat",
+          "text": "Sun exposure and the light level you want."
         }
-      ],
-      "eyebrow": "Before you decide"
+      ]
     },
     {
       "type": "steps",
       "eyebrow": "How we work",
-      "title": "Five steps, from site visit to finished canopy",
+      "title": "Work stages",
       "items": [
         {
-          "title": "Site visit",
-          "text": "We come to measure and check your walls and where the rainwater will run."
+          "title": "Survey",
+          "text": "Site survey and measurement."
         },
         {
           "title": "Design & quote",
-          "text": "You receive a drawing of the canopy, the frame sizes, the glass type and a cost breakdown."
+          "text": "Design, frame and glass specification, and a quote."
         },
         {
-          "title": "Workshop production",
-          "text": "The frame is cut, welded and painted in our workshop."
+          "title": "Production",
+          "text": "The frame is produced in our workshop."
         },
         {
           "title": "Installation",
-          "text": "Our team installs the frame and glass at your property."
+          "text": "Installation of the frame, glass and drainage parts."
         },
         {
-          "title": "Handover",
-          "text": "We check the result with you and share simple care tips."
+          "title": "Final check",
+          "text": "We inspect the result together with you."
         }
       ]
     },
@@ -117,30 +143,30 @@
       "items": [
         {
           "q": "Tempered or laminated glass?",
-          "a": "Tempered glass is toughened; if it breaks, it crumbles into small, blunt pieces. Laminated glass is two sheets bonded with a film; if it cracks, the pieces stay stuck together and don't fall. Over walkways and parked cars, laminated is a common choice. We help you match it to the canopy size and your budget."
+          "a": "Tempered glass breaks into small pieces, while laminated glass holds the fragments on its film layer so they don't fall straight away. The choice depends on where the canopy sits, its span and what is underneath."
         },
         {
           "q": "Can the steel frame rust?",
-          "a": "Yes, if the paint gets damaged or water sits on it. That's why we apply an anti-rust primer before the top coat, smooth the welds, and give the canopy a slight slope so water runs off. If the paint gets scratched, touch it up soon."
+          "a": "Yes, if the paint is damaged or water keeps pooling. That is why the frame gets an anti-rust primer before the top coat, welds are cleaned up, and the canopy is sloped so water doesn't sit on it. Touch up any paint scratches promptly."
         },
         {
           "q": "How long does it take?",
-          "a": "It depends on the canopy size and our workshop queue. We include an estimated production and installation schedule in the quote, after the site visit."
+          "a": "It depends on size, specification, site conditions and the production queue. We include the schedule in the quote after the survey."
         },
         {
           "q": "Does a glass canopy need posts?",
-          "a": "Not always. A canopy that doesn't stick out too far can hang from tie rods fixed to the wall, as long as the wall or column is strong. Deeper canopies, like carports, usually still need posts at the front."
+          "a": "Not always. A suspended system with tie rods can be considered if the span and supporting structure allow it. Deeper canopies may need front posts."
         },
         {
-          "q": "How big is a canopy for two cars?",
-          "a": "As a guide, a two-car carport is usually 5–6 metres wide and 5–5.5 metres deep. The exact size follows your plot."
+          "q": "How big should a two-car canopy be?",
+          "a": "Carport size shouldn't be based on general estimates alone. Car dimensions, number of cars, manoeuvring space and plot boundaries need checking on site. Share your rough plot size so we can prepare for the survey."
         }
       ]
     },
     {
       "type": "cta",
-      "title": "Ready for a glass carport?",
-      "text": "Send photos of your carport and rough measurements on WhatsApp. We will work out what it needs.",
+      "title": "Want a glass canopy for one or two cars?",
+      "text": "Send photos of your carport and rough plot size on WhatsApp. Include the number of cars so we can review the parking space from the start.",
       "button": {
         "label": "Chat on WhatsApp now",
         "href": "#whatsapp"
@@ -149,5 +175,6 @@
     }
   ],
   "updatedAt": "2026-12-12",
-  "relatedPosts": []
+  "relatedPosts": ["tempered-vs-laminated-glass-canopy", "hollow-steel-size-glass-canopy"],
+  "breadcrumb": "Glass carport canopy"
 }
