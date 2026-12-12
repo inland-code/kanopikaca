@@ -30,6 +30,16 @@ rencana kerja: [`docs/superpowers/plans/2026-12-12-situs-kanopikaca.md`](superpo
 | Tautan dari situs Inland & RAC ke Kanopikaca                           | ⏳ PR terpisah      |
 | Foto proyek asli & galeri                                              | ⏳ menunggu foto    |
 
+## Lighthouse (build produksi lokal, 2026-12-12)
+
+| Halaman                 | Ponsel (perf/a11y/BP/SEO) | Desktop         | CLS |
+| ----------------------- | ------------------------- | --------------- | --- |
+| `/`                     | 100/100/100/100           | 100/100/100/100 | 0   |
+| `/kanopi-kaca-carport/` | 100/100/100/100           | 100/100/100/100 | 0   |
+| `/en/`                  | 100/100/100/100           | 100/100/100/100 | 0   |
+
+Halaman publik tanpa berkas JavaScript (hanya skrip tema & data terstruktur inline).
+
 ## Langkah peluncuran (dipandu satu per satu)
 
 1. `npx wrangler d1 create kanopikaca-db` → isi `database_id` di `wrangler.jsonc` → `npm run db:migrate`.
