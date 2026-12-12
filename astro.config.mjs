@@ -4,8 +4,8 @@ import tailwindcss from '@tailwindcss/vite';
 import preact from '@astrojs/preact';
 
 export default defineConfig({
-  site: 'https://inland.co.id',
-  // URL harus identik dengan situs WordPress lama: /slug/ (dengan trailing slash).
+  site: 'https://kanopikaca.id',
+  // Semua URL berakhiran / (sama dengan situs grup Inland).
   trailingSlash: 'always',
   build: {
     format: 'directory',
@@ -22,8 +22,8 @@ export default defineConfig({
   },
   fonts: [
     {
-      name: 'Roboto',
-      cssVariable: '--font-roboto',
+      name: 'Inter',
+      cssVariable: '--font-inter',
       provider: fontProviders.local(),
       fallbacks: ['system-ui', 'Segoe UI', 'Arial', 'sans-serif'],
       optimizedFallbacks: true,
@@ -31,7 +31,7 @@ export default defineConfig({
       options: {
         variants: [
           {
-            src: ['./node_modules/@fontsource-variable/roboto/files/roboto-latin-wght-normal.woff2'],
+            src: ['./node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2'],
             weight: '100 900',
             style: 'normal',
           },

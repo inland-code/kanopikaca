@@ -31,8 +31,8 @@ export const GET: APIRoute = async ({ props }) => {
     eyebrow: isPost
       ? eyebrows[route.entry.data.category]?.[route.locale]
       : route.locale === 'id'
-        ? 'Arsitek · Kontraktor · Maintenance'
-        : 'Architect · Build · Maintenance',
+        ? 'Kanopi Kaca Rangka Hollow'
+        : 'Hollow-Frame Glass Canopies',
     photoPath: `src/assets/images/${image}`,
     locale: route.locale,
   });

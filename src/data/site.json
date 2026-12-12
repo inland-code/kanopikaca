@@ -1,18 +1,18 @@
 {
-  "name": "Inland",
-  "legalName": "Inland",
-  "url": "https://inland.co.id",
+  "name": "Kanopikaca",
+  "legalName": "Kanopikaca",
+  "url": "https://kanopikaca.id",
   "tagline": {
-    "id": "Jasa Arsitek, Kontraktor & Perawatan Gedung",
-    "en": "Architect, Contractor & Building Maintenance Services"
+    "id": "Fabrikasi & Pemasangan Kanopi Kaca Rangka Hollow",
+    "en": "Hollow-Frame Glass Canopy Fabrication & Installation"
   },
   "email": "info@inland.co.id",
   "phoneDisplay": "+62 856 770 0883",
   "phoneE164": "+628567700883",
   "whatsapp": "628567700883",
   "whatsappMessage": {
-    "id": "Halo Inland",
-    "en": "Hello Inland"
+    "id": "Halo Kanopikaca",
+    "en": "Hello Kanopikaca"
   },
   "address": {
     "street": "Jl. Kelor II No 31, Pd. Cabe Ilir",

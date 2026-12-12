@@ -25,13 +25,14 @@ const dayLabels: Record<string, { id: string; en: string }> = {
 const address = `${site.address.street}, ${site.address.locality}, ${site.address.region} ${site.address.postalCode}`;
 ---
 
-<footer class="bg-espresso-950 text-white/80">
+<footer class="bg-graphite-950 text-white/80">
   <div class="container-site grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
     <div>
-      <div class="inline-block rounded-xl bg-white px-3 py-2">
-        <Logo class="h-12 w-auto" height={48} />
-      </div>
+      <Logo class="h-10 w-auto" height={40} variant="white" />
       <p class="mt-4 text-sm leading-relaxed">{site.tagline[locale]}.</p>
+      <p class="mt-2 text-sm leading-relaxed">
+        {locale === 'id' ? 'Kanopikaca, bagian dari grup Inland.' : 'Kanopikaca is part of the Inland group.'}
+      </p>
       <div class="mt-5">
         <SocialLinks />
       </div>
@@ -58,6 +59,11 @@ const address = `${site.address.street}, ${site.address.locality}, ${site.addres
             </a>
           </li>
         ))}
+        <li>
+          <a class="hover:text-brand-400" href={locale === 'id' ? 'https://inland.co.id/' : 'https://inland.co.id/en/'}>
+            {locale === 'id' ? 'Inland (induk grup)' : 'Inland (parent group)'}
+          </a>
+        </li>
         <li>
           <a class="hover:text-brand-400" href={locale === 'id' ? 'https://ropeaccesscenter.id/' : 'https://ropeaccesscenter.id/en/'}>
             {locale === 'id' ? 'Rope Access Center (grup Inland)' : 'Rope Access Center (Inland group)'}

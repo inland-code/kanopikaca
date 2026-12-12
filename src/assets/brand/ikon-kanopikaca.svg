@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Kanopikaca">
+<defs><linearGradient id="ki-lightFFFFFF" gradientUnits="userSpaceOnUse" x1="128" y1="0" x2="400" y2="0"><stop offset="0" stop-color="#18598A"/><stop offset=".22" stop-color="#2677AC"/><stop offset=".5" stop-color="#4FA2D2"/><stop offset=".78" stop-color="#8CCDEC"/><stop offset="1" stop-color="#BDE6F8"/></linearGradient></defs>
+<rect width="512" height="512" rx="112" fill="#FFFFFF"/>
+<polygon points="128.00,112.00 400.00,121.52 400.00,151.52 128.00,142.00" fill="url(#ki-lightFFFFFF)"/>
+<path transform="translate(106.13 436.64) scale(3.5)" d="M20.90 0L6.25 0L6.25-72.75L20.90-72.75L20.90-33.59L21.73-33.59L39.60-54.59L56.54-54.59L36.13-30.86L57.57 0L40.33 0L25.10-22.22L20.90-17.53" fill="#1E2A35"/>
+</svg>

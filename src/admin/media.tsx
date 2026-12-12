@@ -64,7 +64,7 @@ export function Uploader({ onDone, folder: initial = 'uploads' }: { onDone: (ima
   };
   return (
     <div class="flex flex-wrap items-end gap-3 rounded-xl bg-brand-50 p-4">
-      <label class="text-sm font-medium text-espresso-900">
+      <label class="text-sm font-medium text-graphite-900">
         Folder
         <input
           class="mt-1 block w-40 rounded-lg bg-white px-3 py-2 text-sm ring-1 ring-black/15"
@@ -72,7 +72,7 @@ export function Uploader({ onDone, folder: initial = 'uploads' }: { onDone: (ima
           onInput={(e) => setFolder((e.target as HTMLInputElement).value)}
         />
       </label>
-      <label class="cursor-pointer rounded-lg bg-espresso-900 px-4 py-2 text-sm font-semibold text-white">
+      <label class="cursor-pointer rounded-lg bg-graphite-900 px-4 py-2 text-sm font-semibold text-white">
         {busy ? 'Mengunggah…' : 'Unggah gambar'}
         <input
           type="file"
@@ -110,7 +110,7 @@ export function ImageField({ value, onChange }: { value: string; onChange: (v: s
         <div class="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4" onClick={() => setOpen(false)}>
           <div class="max-h-[90vh] w-full max-w-4xl overflow-auto rounded-2xl bg-white p-6" onClick={(e) => e.stopPropagation()}>
             <div class="mb-4 flex items-center justify-between">
-              <h3 class="text-lg font-bold text-espresso-900">Pilih gambar</h3>
+              <h3 class="text-lg font-bold text-graphite-900">Pilih gambar</h3>
               <button type="button" class="text-sm text-muted" onClick={() => setOpen(false)}>
                 Tutup
               </button>

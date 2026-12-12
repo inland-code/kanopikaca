@@ -1,5 +1,5 @@
 /**
- * Skema konten Inland — satu sumber kebenaran untuk:
+ * Skema konten Kanopikaca — satu sumber kebenaran untuk:
  *   1) validasi build Astro (src/content.config.ts), dan
  *   2) form editor dashboard /admin (diekspor ke JSON Schema lewat /admin/schema.json).
  * `.meta({ title, description, widget })` dipakai dashboard sebagai label & jenis input.
@@ -303,7 +303,7 @@ export const postSchema = z.object({
   imageAlt: s('Teks alternatif gambar'),
   publishedAt: z.coerce.date().meta({ title: 'Tanggal terbit', widget: 'date' }),
   updatedAt: z.coerce.date().meta({ title: 'Tanggal diperbarui', widget: 'date' }).optional(),
-  author: s('Penulis').default('Tim Inland'),
+  author: s('Penulis').default('Tim Kanopikaca'),
   draft: z.boolean().default(false).meta({ title: 'Draf (belum terbit)' }),
   faq: z
     .array(z.object({ q: s('Pertanyaan'), a: text('Jawaban') }).meta({ title: 'Tanya-jawab' }))

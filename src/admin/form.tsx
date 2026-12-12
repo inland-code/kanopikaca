@@ -104,7 +104,7 @@ export function Field({
   if (isObj(schema)) {
     return (
       <fieldset class="rounded-xl border border-black/10 bg-white/60 p-4">
-        <legend class="px-1 text-sm font-semibold text-espresso-900">
+        <legend class="px-1 text-sm font-semibold text-graphite-900">
           {title}
           {removeBtn}
         </legend>
@@ -117,7 +117,7 @@ export function Field({
 
   if (schema.enum) {
     return (
-      <label class="block text-sm font-medium text-espresso-900">
+      <label class="block text-sm font-medium text-graphite-900">
         {title}
         {removeBtn}
         <select class={input} value={String(value)} onChange={(e) => onChange((e.target as HTMLSelectElement).value)}>
@@ -130,7 +130,7 @@ export function Field({
   }
   if (schema.type === 'boolean') {
     return (
-      <label class="flex items-center gap-2 text-sm font-medium text-espresso-900">
+      <label class="flex items-center gap-2 text-sm font-medium text-graphite-900">
         <input
           type="checkbox"
           class="size-4 accent-brand-600"
@@ -143,7 +143,7 @@ export function Field({
   }
   if (schema.type === 'number' || schema.type === 'integer') {
     return (
-      <label class="block text-sm font-medium text-espresso-900">
+      <label class="block text-sm font-medium text-graphite-900">
         {title}
         {removeBtn}
         <input
@@ -160,7 +160,7 @@ export function Field({
 
   const str = String(value ?? '');
   return (
-    <div class="block text-sm font-medium text-espresso-900">
+    <div class="block text-sm font-medium text-graphite-900">
       <span>
         {title}
         <Counter value={str} s={schema} />
@@ -231,7 +231,7 @@ function ArrayField({ schema, value, onChange, title }: { schema: JsonSchema; va
   const isUnion = !!variants(item)?.some((v) => typeName(v));
   return (
     <div class="rounded-xl border border-dashed border-black/15 p-4">
-      <p class="text-sm font-semibold text-espresso-900">
+      <p class="text-sm font-semibold text-graphite-900">
         {title} <span class="font-normal text-muted">({value.length})</span>
       </p>
       <ol class="mt-3 space-y-3">
@@ -299,7 +299,7 @@ function AddItem({ schema, onAdd, label: l }: { schema: JsonSchema; onAdd: (v: V
         </select>
         <button
           type="button"
-          class="rounded-lg bg-espresso-900 px-3 py-2 text-sm font-semibold text-white"
+          class="rounded-lg bg-graphite-900 px-3 py-2 text-sm font-semibold text-white"
           onClick={() => onAdd(defaultFor(vs.find((v) => typeName(v) === pick)!))}
         >
           + Tambah section
@@ -310,7 +310,7 @@ function AddItem({ schema, onAdd, label: l }: { schema: JsonSchema; onAdd: (v: V
   return (
     <button
       type="button"
-      class="mt-3 rounded-lg bg-white px-3 py-2 text-sm font-semibold text-espresso-900 ring-1 ring-black/15 hover:bg-brand-50"
+      class="mt-3 rounded-lg bg-white px-3 py-2 text-sm font-semibold text-graphite-900 ring-1 ring-black/15 hover:bg-brand-50"
       onClick={() => onAdd(defaultFor(schema))}
     >
       + {l}

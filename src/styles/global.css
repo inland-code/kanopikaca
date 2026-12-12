@@ -4,71 +4,68 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /*
- * Palet brand Inland — diturunkan langsung dari logo:
- *   oranye logo     #F2821F  (brand-500)
- *   coklat logo     #704020  (brand-800) → espresso #482818 (espresso-700)
- * Navy situs lama diganti espresso agar seluruh palet satu keluarga dengan logo.
- * Netral dibuat hangat (krem/stone) supaya oranye terasa premium, bukan mencolok.
+ * Palet merek Kanopikaca — dari logo "garis atap" (lihat docs/brand/panduan-logo.html):
+ *   Biru Kaca Tua #18598A · Biru Kaca #4FA2D2 · Biru Kaca Muda #BDE6F8 · Grafit Kanopi #1E2A35 · Putih Kabut #F4F8FB
+ * brand-500 sedikit lebih terang dari Biru Kaca Tua agar teks putih di atasnya tetap kontras (≥ 4.5:1).
  */
 @theme {
-  --font-sans: var(--font-roboto), system-ui, 'Segoe UI', Arial, sans-serif;
+  --font-sans: var(--font-inter), system-ui, 'Segoe UI', Arial, sans-serif;
 
-  --color-brand-50: #fff6ed;
-  --color-brand-100: #ffe9d3;
-  --color-brand-200: #fdcfa5;
-  --color-brand-300: #f9ad6b;
-  --color-brand-400: #f6963f;
-  --color-brand-500: #f2821f;
-  --color-brand-600: #d96e17;
-  --color-brand-700: #b45a19;
-  --color-brand-800: #8c4a1e;
-  --color-brand-900: #704020;
-  --color-brand-950: #3d220f;
+  --color-brand-50: #f4f8fb;
+  --color-brand-100: #e3f2fa;
+  --color-brand-200: #bde6f8;
+  --color-brand-300: #8ccdec;
+  --color-brand-400: #4fa2d2;
+  --color-brand-500: #1f6e9e;
+  --color-brand-600: #18598a;
+  --color-brand-700: #134c77;
+  --color-brand-800: #103e62;
+  --color-brand-900: #0c2f4b;
+  --color-brand-950: #081f33;
 
-  --color-espresso-50: #f7f2ee;
-  --color-espresso-100: #ece1d8;
-  --color-espresso-300: #b9a08c;
-  --color-espresso-500: #6e4b33;
-  --color-espresso-700: #482818;
-  --color-espresso-900: #2c1a10;
-  --color-espresso-950: #1c110a;
+  --color-graphite-50: #f4f6f8;
+  --color-graphite-100: #e4e9ed;
+  --color-graphite-300: #9aa8b4;
+  --color-graphite-500: #4a5966;
+  --color-graphite-700: #2b3946;
+  --color-graphite-900: #1e2a35;
+  --color-graphite-950: #111920;
 
   /* Token semantik — berubah nilai di mode gelap (lihat .dark di bawah). */
-  --color-ink: #2a211b;
-  --color-muted: #6e625a;
-  --color-heading: #2c1a10;
+  --color-ink: #1e2a35;
+  --color-muted: #4a5966;
+  --color-heading: #16212b;
   --color-surface: #ffffff;
-  --color-surface-alt: #fbf6f0;
+  --color-surface-alt: #f4f8fb;
   --color-card: #ffffff;
-  --color-line: rgb(44 26 16 / 0.09);
-  --color-accent: #b45a19;
-  --color-accent-strong: #8c4a1e;
-  --color-sand: #f4ebe1;
+  --color-line: rgb(30 42 53 / 0.1);
+  --color-accent: #18598a;
+  --color-accent-strong: #134c77;
+  --color-sand: #e3f2fa;
 
   --radius-card: 1rem;
-  --shadow-card: 0 1px 2px rgb(44 26 16 / 0.06), 0 14px 34px -14px rgb(112 64 32 / 0.38);
+  --shadow-card: 0 1px 2px rgb(30 42 53 / 0.06), 0 14px 34px -14px rgb(24 89 138 / 0.3);
 
   --container-site: 76rem;
 }
 
 /*
- * Mode gelap: hanya token permukaan/teks yang berubah. Gradien oranye, section espresso,
- * tombol, dan foto tetap sama sehingga identitas brand terjaga.
+ * Mode gelap: token permukaan/teks berubah; aksen memakai biru kaca muda agar kontras di latar gelap.
  */
 .dark {
   color-scheme: dark;
-  --color-ink: #ece2d8;
-  --color-muted: #b9aa9b;
-  --color-heading: #fbf1e6;
-  --color-surface: #140d09;
-  --color-surface-alt: #1e140e;
-  --color-card: #271a12;
+  --color-ink: #e6edf2;
+  --color-muted: #a9b8c4;
+  --color-heading: #f4f8fb;
+  --color-surface: #111920;
+  --color-surface-alt: #16212a;
+  --color-card: #1a2530;
   --color-line: rgb(255 255 255 / 0.1);
-  --color-accent: #f6963f;
-  --color-accent-strong: #f9ad6b;
-  --color-sand: #2f2016;
-  --color-brand-50: #33200f;
-  --color-brand-100: #4a2d16;
+  --color-accent: #8ccdec;
+  --color-accent-strong: #bde6f8;
+  --color-sand: #1a2833;
+  --color-brand-50: #12283a;
+  --color-brand-100: #173349;
   --shadow-card: 0 1px 2px rgb(0 0 0 / 0.4), 0 14px 34px -14px rgb(0 0 0 / 0.7);
 }
 
@@ -106,13 +103,13 @@
   }
 }
 
-/* Gradien vertikal seperti pada simbol logo: oranye → coklat. */
+/* Gradien seperti garis atap logo: biru kaca tua → grafit. */
 @utility bg-brand-gradient {
-  background-image: linear-gradient(180deg, var(--color-brand-500) 0%, var(--color-brand-700) 58%, var(--color-brand-900) 100%);
+  background-image: linear-gradient(135deg, var(--color-brand-600) 0%, var(--color-brand-800) 55%, var(--color-graphite-900) 100%);
 }
 /* Teks bergradien untuk angka statistik. */
 @utility text-brand-gradient {
-  background-image: linear-gradient(180deg, var(--color-brand-400) 0%, var(--color-brand-800) 100%);
+  background-image: linear-gradient(90deg, var(--color-brand-300) 0%, var(--color-brand-500) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -147,7 +144,7 @@
   @apply btn bg-white text-brand-900 shadow-sm hover:bg-brand-50;
 }
 @utility btn-dark {
-  @apply btn bg-espresso-900 text-white shadow-sm hover:bg-espresso-700;
+  @apply btn bg-graphite-900 text-white shadow-sm hover:bg-graphite-700;
 }
 @utility btn-outline {
   @apply btn border border-white/70 text-white hover:bg-white/10;

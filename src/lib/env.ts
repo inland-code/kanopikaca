@@ -1,7 +1,7 @@
 /**
  * Mode produksi (boleh diindeks Google):
  * - PUBLIC_SITE_ENV=production, atau
- * - build otomatis Cloudflare Workers Builds dari branch main (domain inland.co.id sudah terpasang).
+ * - build otomatis Cloudflare Workers Builds dari branch main (domain kanopikaca.id sudah terpasang).
  * PUBLIC_SITE_ENV=staging memaksa noindex. Build lain (lokal, GitHub Actions, branch preview) → noindex.
  * Hanya dipakai saat build (prerender), jadi aman membaca process.env.
  */

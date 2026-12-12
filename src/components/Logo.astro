@@ -1,23 +1,42 @@
 ---
-import { Image } from 'astro:assets';
-import logo from '@/assets/brand/logo-inland.png';
+import light from '@/assets/brand/logo-kanopikaca.svg?raw';
+import dark from '@/assets/brand/logo-kanopikaca-latar-gelap.svg?raw';
+import white from '@/assets/brand/logo-kanopikaca-putih.svg?raw';
 
-/** Logo resmi Inland (PNG transparan 272×141). Dioptimasi ke WebP 1x/2x/3x saat build. */
+/**
+ * Logo resmi Kanopikaca (SVG vektor dari docs/brand/). Disisipkan inline: tajam di semua ukuran, tanpa request tambahan.
+ * - variant "auto": versi latar terang, berganti otomatis ke versi latar gelap saat mode gelap (class .dark).
+ * - variant "white": versi putih satu warna (footer, latar foto/gelap).
+ */
 interface Props {
   class?: string;
-  /** Tinggi tampilan dalam px (dipakai untuk menghitung srcset densitas). */
+  /** Tinggi tampilan dalam px. */
   height?: number;
-  priority?: boolean;
+  variant?: 'auto' | 'white';
 }
-const { class: className = '', height = 48, priority = false } = Astro.props;
+const { class: className = '', height = 48, variant = 'auto' } = Astro.props;
+
+let n = 0;
+/** Beri id gradien unik per sisipan agar beberapa logo di satu halaman tidak saling bentrok. */
+const uniq = (svg: string, cls: string) => {
+  const sfx = `-${Math.random().toString(36).slice(2, 8)}${n++}`;
+  return svg
+    .replace(/<\?xml[^>]*>/, '')
+    .replaceAll(/id="(kk-[a-z-]+)"/g, `id="$1${sfx}"`)
+    .replaceAll(/url\(#(kk-[a-z-]+)\)/g, `url(#$1${sfx})`)
+    .replace('<svg ', `<svg class="${cls}" height="${height}" focusable="false" aria-hidden="true" `)
+    .replace(/<title>.*?<\/title>/, '')
+    .replace(/ role="img"| aria-label="[^"]*"/g, '');
+};
 ---
 
-<Image
-  src={logo}
-  alt="Inland — Architect, Build And Maintenance"
-  height={height}
-  densities={[1, 2, 3]}
-  class={className}
-  loading={priority ? 'eager' : 'lazy'}
-  fetchpriority={priority ? 'high' : 'auto'}
-/>
+<span class:list={['inline-flex', className]} role="img" aria-label="Kanopikaca">
+  {variant === 'white' ? (
+    <Fragment set:html={uniq(white, 'h-full w-auto')} />
+  ) : (
+    <>
+      <Fragment set:html={uniq(light, 'h-full w-auto dark:hidden')} />
+      <Fragment set:html={uniq(dark, 'hidden h-full w-auto dark:block')} />
+    </>
+  )}
+</span>

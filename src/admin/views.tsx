@@ -11,8 +11,8 @@ import { navigate, useStatic, useToast } from './state';
 const PAGE_TECH = ['translationKey', 'slug', 'template', 'slugVerified', 'contentStatus'];
 const POST_TECH = ['translationKey', 'slug', 'slugVerified'];
 const btn = 'inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition disabled:opacity-50';
-const btnDark = `${btn} bg-espresso-900 text-white hover:bg-espresso-700`;
-const btnLight = `${btn} bg-white text-espresso-900 ring-1 ring-black/15 hover:bg-brand-50`;
+const btnDark = `${btn} bg-graphite-900 text-white hover:bg-graphite-700`;
+const btnLight = `${btn} bg-white text-graphite-900 ring-1 ring-black/15 hover:bg-brand-50`;
 const card = 'min-w-0 rounded-2xl bg-white p-5 shadow-sm ring-1 ring-black/5 sm:p-6';
 const today = () => new Date().toISOString().slice(0, 10);
 const publicPath = (locale: string, slug: string) => `${locale === 'en' ? '/en' : ''}/${slug ? `${slug}/` : ''}`;
@@ -54,7 +54,7 @@ function Issues({ issues }: { issues: { path: PropertyKey[]; message: string }[]
 function Header({ title, children }: { title: string; children?: preact.ComponentChildren }) {
   return (
     <div class="mb-6 flex flex-wrap items-center justify-between gap-3">
-      <h1 class="text-2xl font-bold text-espresso-900">{title}</h1>
+      <h1 class="text-2xl font-bold text-graphite-900">{title}</h1>
       <div class="flex flex-wrap gap-2">{children}</div>
     </div>
   );
@@ -105,7 +105,7 @@ export function Overview({ me }: { me: Me }) {
         </div>
         <div class={`${card} lg:col-span-2`}>
           <div class="flex items-center justify-between">
-            <p class="font-semibold text-espresso-900">Build & deploy terakhir</p>
+            <p class="font-semibold text-graphite-900">Build & deploy terakhir</p>
             <button class="text-xs text-muted hover:underline" onClick={runs.reload}>
               Muat ulang
             </button>
@@ -140,7 +140,7 @@ export function Overview({ me }: { me: Me }) {
           ['#/media', 'Kelola media'],
           ['#/settings', 'Data bisnis'],
         ].map(([h, l]) => (
-          <a href={h} class={`${card} font-semibold text-espresso-900 hover:ring-brand-400`}>
+          <a href={h} class={`${card} font-semibold text-graphite-900 hover:ring-brand-400`}>
             {l} →
           </a>
         ))}
@@ -166,7 +166,7 @@ export function PagesList() {
       <div class="grid gap-6 lg:grid-cols-2">
         {['id', 'en'].map((loc) => (
           <div class={card}>
-            <h2 class="font-semibold text-espresso-900">{loc === 'id' ? 'Bahasa Indonesia' : 'English'}</h2>
+            <h2 class="font-semibold text-graphite-900">{loc === 'id' ? 'Bahasa Indonesia' : 'English'}</h2>
             <ul class="mt-3 divide-y divide-black/5">
               {files
                 .data!.filter((f) => fileLocale(f.path) === loc)
@@ -304,7 +304,7 @@ export function PostsList() {
       title,
       seo: {
         title: title.slice(0, 60),
-        description: `${title}. Baca selengkapnya di blog Inland seputar arsitektur, konstruksi, dan perawatan bangunan.`.slice(0, 160),
+        description: `${title}. Baca selengkapnya di blog Kanopikaca seputar kanopi kaca rangka hollow.`.slice(0, 160),
       },
       excerpt: 'Ringkasan artikel…',
       category: 'arsitektur',
@@ -432,7 +432,7 @@ export function PostEditor({ path }: { path: string }) {
       <div class="grid gap-6 xl:grid-cols-5">
         <div class={`${card} xl:col-span-3`}>
           <div class="mb-3 flex items-center justify-between">
-            <h2 class="font-semibold text-espresso-900">Isi artikel (Markdown)</h2>
+            <h2 class="font-semibold text-graphite-900">Isi artikel (Markdown)</h2>
             <button class="text-sm font-semibold text-brand-800 hover:underline" onClick={() => setPreview(!preview)}>
               {preview ? 'Edit' : 'Pratinjau'}
             </button>
@@ -530,7 +530,7 @@ export function Messages() {
             <li class={card}>
               <div class="flex flex-wrap items-start justify-between gap-3">
                 <div>
-                  <p class="font-semibold text-espresso-900">
+                  <p class="font-semibold text-graphite-900">
                     {m.name} {m.service && <span class="ml-2 rounded bg-brand-50 px-2 py-0.5 text-xs text-brand-800">{m.service}</span>}
                   </p>
                   <p class="text-xs text-muted">

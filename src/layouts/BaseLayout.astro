@@ -70,7 +70,7 @@ const structured = graph(organizationSchema(), websiteSchema(locale), ...jsonLd)
     ))}
     {idAlt && <link rel="alternate" hreflang="x-default" href={absoluteUrl(idAlt.path)} />}
 
-    <Font cssVariable="--font-roboto" preload />
+    <Font cssVariable="--font-inter" preload />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -111,7 +111,7 @@ const structured = graph(organizationSchema(), websiteSchema(locale), ...jsonLd)
     <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt" />
     {path !== '/404/' && !noindex && <link rel="alternate" type="text/markdown" href={markdownPath(path)} />}
     <link rel="sitemap" type="application/xml" href="/sitemap_index.xml" />
-    <link rel="alternate" type="application/rss+xml" title="Inland — Artikel" href="/feed.xml" />
+    <link rel="alternate" type="application/rss+xml" title="Kanopikaca — Artikel" href="/feed.xml" />
     <script type="application/ld+json" set:html={JSON.stringify(structured)} />
     <!-- Prefetch/prerender halaman internal saat hover (Speculation Rules, tanpa JS tambahan). -->
     <script
@@ -124,7 +124,7 @@ const structured = graph(organizationSchema(), websiteSchema(locale), ...jsonLd)
   <body class="flex min-h-dvh flex-col">
     <a
       href="#main"
-      class="sr-only z-50 rounded bg-espresso-900 px-4 py-2 text-white focus:not-sr-only focus:fixed focus:top-2 focus:left-2"
+      class="sr-only z-50 rounded bg-graphite-900 px-4 py-2 text-white focus:not-sr-only focus:fixed focus:top-2 focus:left-2"
     >
       {t(locale, 'nav.skip')}
     </a>

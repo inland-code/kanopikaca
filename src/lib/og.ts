@@ -5,7 +5,7 @@ import site from '@/data/site.json';
 
 /**
  * Gambar Open Graph bermerek 1200×630 (preview saat link dibagikan ke WhatsApp, Facebook, LinkedIn, X).
- * Dibuat saat build: foto halaman + panel gradien brand + logo + judul. Teks dirender menjadi path oleh satori,
+ * Dibuat saat build: gambar halaman + panel grafit brand + logo + judul. Teks dirender menjadi path oleh satori,
  * lalu SVG diubah ke PNG oleh sharp — tidak butuh font sistem.
  */
 
@@ -17,19 +17,19 @@ let logo: string | undefined;
 async function assets() {
   fonts ??= [
     {
-      name: 'Roboto',
-      data: await readFile('node_modules/@fontsource/roboto/files/roboto-latin-400-normal.woff'),
+      name: 'Inter',
+      data: await readFile('node_modules/@fontsource/inter/files/inter-latin-400-normal.woff'),
       weight: 400,
       style: 'normal',
     },
     {
-      name: 'Roboto',
-      data: await readFile('node_modules/@fontsource/roboto/files/roboto-latin-700-normal.woff'),
+      name: 'Inter',
+      data: await readFile('node_modules/@fontsource/inter/files/inter-latin-700-normal.woff'),
       weight: 700,
       style: 'normal',
     },
   ];
-  logo ??= `data:image/png;base64,${(await sharp('src/assets/brand/logo-inland.png').resize({ height: 120 }).png().toBuffer()).toString('base64')}`;
+  logo ??= `data:image/png;base64,${(await sharp('src/assets/brand/logo-kanopikaca-latar-gelap.svg', { density: 300 }).resize({ height: 120 }).png().toBuffer()).toString('base64')}`;
   return { fonts, logo };
 }
 
@@ -45,7 +45,7 @@ export async function renderOg(opts: { title: string; eyebrow?: string; photoPat
   const title = opts.title.length > 90 ? `${opts.title.slice(0, 87).trim()}…` : opts.title;
   const size = title.length > 60 ? 50 : title.length > 36 ? 58 : 68;
 
-  const tree = h('div', { display: 'flex', width: W, height: H, fontFamily: 'Roboto', background: '#fff' }, [
+  const tree = h('div', { display: 'flex', width: W, height: H, fontFamily: 'Inter', background: '#1E2A35' }, [
     h(
       'div',
       {
@@ -54,38 +54,33 @@ export async function renderOg(opts: { title: string; eyebrow?: string; photoPat
         justifyContent: 'space-between',
         flexShrink: 0,
         width: 640 - 112,
-        height: H - 104,
+        height: H - 112,
         padding: '52px 56px',
-        backgroundImage: 'linear-gradient(180deg, #f2821f 0%, #b45a19 58%, #704020 100%)',
+        backgroundImage: 'linear-gradient(160deg, #1E2A35 0%, #16212B 60%, #103E62 100%)',
+        borderBottom: '8px solid #4FA2D2',
         color: '#fff',
       },
       [
-        h('div', { display: 'flex', alignItems: 'center' }, [
-          h(
-            'div',
-            { display: 'flex', background: '#fff', borderRadius: 18, padding: '14px 20px' },
-            h('img', { height: 64 }, undefined, { src: logo, height: 64 }),
-          ),
-        ]),
+        h('div', { display: 'flex', alignItems: 'center' }, [h('img', { height: 64 }, undefined, { src: logo, height: 64 })]),
         h('div', { display: 'flex', flexDirection: 'column' }, [
           ...(opts.eyebrow
             ? [
                 h(
                   'div',
-                  { fontSize: 24, fontWeight: 700, letterSpacing: 3, textTransform: 'uppercase', color: '#ffe9d3', marginBottom: 16 },
+                  { fontSize: 24, fontWeight: 700, letterSpacing: 3, textTransform: 'uppercase', color: '#8CCDEC', marginBottom: 16 },
                   opts.eyebrow,
                 ),
               ]
             : []),
           h('div', { fontSize: size, fontWeight: 700, lineHeight: 1.12, letterSpacing: -1 }, title),
         ]),
-        h('div', { display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: 24, color: '#fff6ed' }, [
-          h('div', { display: 'flex' }, 'inland.co.id'),
+        h('div', { display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: 24, color: '#BDE6F8' }, [
+          h('div', { display: 'flex' }, 'kanopikaca.id'),
           h(
             'div',
             {
               display: 'flex',
-              background: '#2c1a10',
+              background: '#18598A',
               color: '#fff',
               borderRadius: 999,
               padding: '10px 22px',

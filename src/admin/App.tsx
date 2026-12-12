@@ -97,10 +97,10 @@ export default function App() {
     <StaticCtx.Provider value={schema}>
       <ToastCtx.Provider value={toast}>
         <div class="min-h-dvh bg-surface-alt lg:grid lg:grid-cols-[15rem_minmax(0,1fr)]">
-          <aside class="bg-espresso-950 text-white/80 lg:sticky lg:top-0 lg:h-dvh">
+          <aside class="bg-graphite-950 text-white/80 lg:sticky lg:top-0 lg:h-dvh">
             <div class="flex items-center justify-between px-5 py-5 lg:block">
               <p class="text-lg font-bold text-white">
-                Inland <span class="text-brand-400">Dashboard</span>
+                Kanopikaca <span class="text-brand-400">Dashboard</span>
               </p>
               <p class="truncate text-xs text-white/50 lg:mt-1">{me.email}</p>
             </div>
@@ -126,7 +126,7 @@ export default function App() {
         <div class="fixed right-4 bottom-4 z-50 space-y-2" aria-live="polite">
           {toasts.map((t) => (
             <p
-              class={`max-w-sm rounded-xl px-4 py-3 text-sm shadow-lg ${t.kind === 'ok' ? 'bg-espresso-900 text-white' : 'bg-red-600 text-white'}`}
+              class={`max-w-sm rounded-xl px-4 py-3 text-sm shadow-lg ${t.kind === 'ok' ? 'bg-graphite-900 text-white' : 'bg-red-600 text-white'}`}
             >
               {t.text}
             </p>
@@ -146,10 +146,10 @@ const LOGIN_ERRORS: Record<string, string> = {
 function Login() {
   const err = new URLSearchParams(location.search).get('login');
   return (
-    <div class="flex min-h-dvh items-center justify-center bg-espresso-950 p-6">
+    <div class="flex min-h-dvh items-center justify-center bg-graphite-950 p-6">
       <div class="w-full max-w-sm rounded-2xl bg-white p-8 text-center shadow-xl">
-        <p class="text-xl font-bold text-espresso-900">
-          Inland <span class="text-brand-600">Dashboard</span>
+        <p class="text-xl font-bold text-graphite-900">
+          Kanopikaca <span class="text-brand-600">Dashboard</span>
         </p>
         <p class="mt-2 text-sm text-muted">Khusus pemilik situs. Masuk dengan akun GitHub yang terdaftar.</p>
         {err && <p class="mt-4 rounded-lg bg-red-50 p-3 text-sm text-red-700">{LOGIN_ERRORS[err] ?? 'Login gagal.'}</p>}

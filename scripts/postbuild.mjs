@@ -27,7 +27,7 @@ for (const file of html) {
   if (file.includes('/admin/')) continue;
   const src = readFileSync(file, 'utf8');
   const out = src.replace(/<a\b([^>]*?)\shref="(https?:\/\/[^"]+)"([^>]*)>/g, (tag, pre, href, post) => {
-    if (/^https?:\/\/(www\.)?inland\.co\.id(\/|$)/.test(href) || /\starget=/.test(pre + post)) return tag;
+    if (/^https?:\/\/(www\.)?kanopikaca\.id(\/|$)/.test(href) || /\starget=/.test(pre + post)) return tag;
     externalTagged++;
     return `<a${pre} href="${href}" target="_blank" rel="noopener external"${post}>`;
   });
