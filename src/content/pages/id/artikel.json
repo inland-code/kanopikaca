@@ -1,0 +1,27 @@
+{
+  "translationKey": "articles",
+  "slug": "artikel",
+  "template": "articles",
+  "slugVerified": true,
+  "contentStatus": "draft",
+  "seo": {
+    "title": "Artikel Kanopi Kaca: Panduan, Material & Biaya",
+    "description": "Panduan seputar kanopi kaca rangka hollow: memilih kaca tempered atau laminated, ukuran besi hollow, perawatan, dan cara membaca penawaran harga."
+  },
+  "hero": {
+    "title": "Artikel Kanopikaca",
+    "body": "Panduan praktis seputar kanopi kaca rangka hollow untuk pemilik rumah dan kontraktor.",
+    "image": "ilustrasi/ruko-terang.png",
+    "imageDark": "ilustrasi/ruko-gelap.png",
+    "imageAlt": "Ilustrasi 3D kanopi kaca muka ruko",
+    "ctas": [
+      {
+        "label": "Tanya via WhatsApp",
+        "href": "#whatsapp",
+        "variant": "whatsapp"
+      }
+    ]
+  },
+  "sections": [],
+  "updatedAt": "2026-12-12"
+}

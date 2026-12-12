@@ -5,6 +5,7 @@ export const ui = {
   id: {
     'nav.home': 'Beranda',
     'nav.about': 'Tentang Kami',
+    'nav.privacy': 'Kebijakan Privasi',
     'nav.services': 'Layanan Kami',
     'nav.contact': 'Kontak',
     'nav.articles': 'Artikel',
@@ -48,6 +49,7 @@ export const ui = {
   en: {
     'nav.home': 'Home',
     'nav.about': 'About Us',
+    'nav.privacy': 'Privacy Policy',
     'nav.services': 'Our Services',
     'nav.contact': 'Contact',
     'nav.articles': 'Articles',

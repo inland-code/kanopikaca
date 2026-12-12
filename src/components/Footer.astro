@@ -12,8 +12,18 @@ interface Props {
 }
 const { locale } = Astro.props;
 
-const serviceKeys: readonly (readonly [string, { id: string; en: string }])[] = []; // diisi di Tugas 8
-const companyKeys: readonly (readonly [string, Parameters<typeof t>[1]])[] = []; // diisi di Tugas 8
+const serviceKeys: readonly (readonly [string, { id: string; en: string }])[] = [
+  ['service-home', { id: 'Kanopi kaca rumah', en: 'Glass canopy for homes' }],
+  ['service-carport', { id: 'Kanopi kaca carport', en: 'Glass carport canopy' }],
+  ['service-commercial', { id: 'Kanopi kaca ruko & gedung', en: 'Shophouses & buildings' }],
+  ['price', { id: 'Harga kanopi kaca', en: 'Glass canopy prices' }],
+];
+const companyKeys: readonly (readonly [string, Parameters<typeof t>[1]])[] = [
+  ['about', 'nav.about'],
+  ['articles', 'nav.articles'],
+  ['contact', 'nav.contact'],
+  ['privacy', 'nav.privacy'],
+];
 
 const services = await Promise.all(serviceKeys.map(async ([k, l]) => ({ href: await hrefFor(k, locale), label: l[locale] })));
 const company = await Promise.all(companyKeys.map(async ([k, l]) => ({ href: await hrefFor(k, locale), label: t(locale, l) })));

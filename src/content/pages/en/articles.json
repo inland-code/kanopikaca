@@ -1,0 +1,27 @@
+{
+  "translationKey": "articles",
+  "slug": "articles",
+  "template": "articles",
+  "slugVerified": true,
+  "contentStatus": "draft",
+  "seo": {
+    "title": "Glass Canopy Articles: Guides, Materials & Costs",
+    "description": "Guides on hollow-frame glass canopies: choosing tempered or laminated glass, hollow steel sizes, maintenance and how to read a price quote."
+  },
+  "hero": {
+    "title": "Kanopikaca articles",
+    "body": "Practical guides on hollow-frame glass canopies for homeowners and contractors.",
+    "image": "ilustrasi/ruko-terang.png",
+    "imageDark": "ilustrasi/ruko-gelap.png",
+    "imageAlt": "3D illustration of a shophouse glass canopy",
+    "ctas": [
+      {
+        "label": "Ask on WhatsApp",
+        "href": "#whatsapp",
+        "variant": "whatsapp"
+      }
+    ]
+  },
+  "sections": [],
+  "updatedAt": "2026-12-12"
+}

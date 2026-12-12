@@ -59,6 +59,8 @@ export const iconNames = [
   'ruler',
   'check',
   'rope',
+  'car',
+  'tag',
   'sparkle',
 ] as const;
 const icon = z.enum(iconNames).meta({ title: 'Ikon' });

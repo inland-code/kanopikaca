@@ -10,6 +10,8 @@ type Props = Extract<Section, { type: 'accordion-media' }> & { locale: Locale; i
 const { eyebrow, title, intro, tone, imageSide, image, imageDark, imageAlt, numbered, items, cta, locale, index } = Astro.props;
 const ctaUrl = cta ? await resolveHref(cta.href, locale) : undefined;
 const brand = tone === 'brand';
+// Ilustrasi 3D berlatar transparan tampil utuh; foto memenuhi panel.
+const fit = image.startsWith('ilustrasi/') ? 'object-contain p-6 sm:p-10' : 'object-cover';
 const group = `acc-${index}`;
 ---
 
@@ -65,7 +67,7 @@ const group = `acc-${index}`;
       alt={imageAlt}
       width={900}
       sizes="(min-width: 1024px) 42vw, 100vw"
-      class:list={['absolute inset-0 size-full object-cover', imageDark && 'dark:hidden']}
+      class:list={['absolute inset-0 size-full', fit, imageDark && 'dark:hidden']}
     />
     {imageDark && (
       <Picture
@@ -74,7 +76,7 @@ const group = `acc-${index}`;
         alt={imageAlt}
         width={900}
         sizes="(min-width: 1024px) 42vw, 100vw"
-        class="absolute inset-0 hidden size-full object-cover dark:block"
+        class:list={['absolute inset-0 hidden size-full dark:block', fit]}
       />
     )}
   </div>

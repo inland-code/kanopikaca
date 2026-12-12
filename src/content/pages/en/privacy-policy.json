@@ -1,0 +1,44 @@
+{
+  "translationKey": "privacy",
+  "slug": "privacy-policy",
+  "template": "generic",
+  "slugVerified": true,
+  "contentStatus": "draft",
+  "seo": {
+    "title": "Kanopikaca Privacy Policy",
+    "description": "Privacy policy for the Kanopikaca website: what data we collect through the contact form, how we use it, and how to contact us about your data."
+  },
+  "hero": {
+    "title": "Privacy policy",
+    "body": "This page explains what data we receive through this website and how we use it.",
+    "image": "ilustrasi/detail-terang.png",
+    "imageDark": "ilustrasi/detail-gelap.png",
+    "imageAlt": "3D close-up of a glass canopy",
+    "ctas": []
+  },
+  "sections": [
+    {
+      "type": "faq",
+      "title": "Privacy policy summary",
+      "items": [
+        {
+          "q": "What data is collected?",
+          "a": "When you fill in the contact form we receive your name, WhatsApp number, service need and message, plus basic technical information such as approximate city and browser type."
+        },
+        {
+          "q": "What is it used for?",
+          "a": "Only to respond to your enquiry and follow up on quote requests. We do not sell your data."
+        },
+        {
+          "q": "How long is it kept?",
+          "a": "Messages are kept for as long as needed to follow up on the request and for job records."
+        },
+        {
+          "q": "How can I ask for deletion?",
+          "a": "Email info@inland.co.id with the name and number you used to contact us."
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-12"
+}

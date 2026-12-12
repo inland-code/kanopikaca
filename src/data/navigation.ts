@@ -1,6 +1,6 @@
 import type { UiKey } from '@/i18n/ui';
 
-/** Menu utama; item merujuk translationKey supaya URL otomatis sesuai bahasa. */
+/** Menu utama; item merujuk translationKey supaya URL otomatis sesuai bahasa. Beranda lewat logo. */
 export type NavItem = {
   key: string;
   /** Nama ikon dari src/components/icons/Icon.astro */
@@ -14,4 +14,12 @@ export type NavItem = {
   }[];
 };
 
-export const mainNav: NavItem[] = [{ key: 'home', icon: 'home', label: 'nav.home' }]; // diisi di Tugas 8
+export const mainNav: NavItem[] = [
+  { key: 'service-home', icon: 'home', label: { id: 'Kanopi Rumah', en: 'Homes' } },
+  { key: 'service-carport', icon: 'car', label: { id: 'Carport', en: 'Carports' } },
+  { key: 'service-commercial', icon: 'store', label: { id: 'Ruko & Gedung', en: 'Shophouses' } },
+  { key: 'price', icon: 'tag', label: { id: 'Harga', en: 'Prices' } },
+  { key: 'articles', icon: 'news', label: 'nav.articles' },
+  { key: 'about', icon: 'info', label: { id: 'Tentang', en: 'About' } },
+  { key: 'contact', icon: 'phone', label: 'nav.contact' },
+];

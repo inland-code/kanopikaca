@@ -1,0 +1,44 @@
+{
+  "translationKey": "privacy",
+  "slug": "kebijakan-privasi",
+  "template": "generic",
+  "slugVerified": true,
+  "contentStatus": "draft",
+  "seo": {
+    "title": "Kebijakan Privasi Kanopikaca",
+    "description": "Kebijakan privasi situs Kanopikaca: data yang kami kumpulkan dari formulir kontak, cara kami menggunakannya, dan cara menghubungi kami terkait data Anda."
+  },
+  "hero": {
+    "title": "Kebijakan privasi",
+    "body": "Halaman ini menjelaskan data apa yang kami terima melalui situs ini dan bagaimana kami menggunakannya.",
+    "image": "ilustrasi/detail-terang.png",
+    "imageDark": "ilustrasi/detail-gelap.png",
+    "imageAlt": "Ilustrasi 3D detail kanopi kaca",
+    "ctas": []
+  },
+  "sections": [
+    {
+      "type": "faq",
+      "title": "Ringkasan kebijakan privasi",
+      "items": [
+        {
+          "q": "Data apa yang dikumpulkan?",
+          "a": "Saat Anda mengisi formulir kontak, kami menerima nama, nomor WhatsApp, kebutuhan layanan, dan isi pesan Anda, serta informasi teknis dasar seperti perkiraan kota dan jenis peramban."
+        },
+        {
+          "q": "Untuk apa data digunakan?",
+          "a": "Data digunakan hanya untuk menanggapi pertanyaan Anda dan menindaklanjuti permintaan penawaran. Kami tidak menjual data Anda."
+        },
+        {
+          "q": "Berapa lama data disimpan?",
+          "a": "Pesan disimpan selama diperlukan untuk menindaklanjuti permintaan dan administrasi pekerjaan."
+        },
+        {
+          "q": "Bagaimana meminta data dihapus?",
+          "a": "Kirim email ke info@inland.co.id dengan menyebut nama dan nomor yang Anda gunakan saat menghubungi kami."
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-12"
+}
