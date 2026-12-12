@@ -1,0 +1,30 @@
+{
+  "translationKey": "home",
+  "slug": "",
+  "template": "home",
+  "slugVerified": true,
+  "contentStatus": "draft",
+  "seo": {
+    "title": "Kanopikaca: Kanopi Kaca Rangka Hollow",
+    "description": "Kanopikaca membuat dan memasang kanopi kaca rangka besi hollow untuk rumah, carport, ruko, dan gedung di Jabodetabek, dengan workshop sendiri."
+  },
+  "hero": {
+    "title": "Kanopikaca",
+    "tagline": "Kanopi kaca rangka hollow",
+    "body": "Halaman sementara.",
+    "image": "ilustrasi/sementara.png",
+    "imageAlt": "Logo Kanopikaca",
+    "ctas": []
+  },
+  "sections": [
+    {
+      "type": "cta",
+      "title": "Hubungi kami",
+      "text": "Chat WhatsApp.",
+      "button": {
+        "label": "WhatsApp",
+        "href": "#whatsapp"
+      }
+    }
+  ]
+}

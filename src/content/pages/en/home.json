@@ -1,0 +1,30 @@
+{
+  "translationKey": "home",
+  "slug": "",
+  "template": "home",
+  "slugVerified": true,
+  "contentStatus": "draft",
+  "seo": {
+    "title": "Kanopikaca: Hollow-Frame Glass Canopy",
+    "description": "Kanopikaca fabricates and installs hollow steel frame glass canopies for homes, carports, shophouses and buildings in Greater Jakarta."
+  },
+  "hero": {
+    "title": "Kanopikaca",
+    "tagline": "Hollow-frame glass canopy",
+    "body": "Temporary page.",
+    "image": "ilustrasi/sementara.png",
+    "imageAlt": "Logo Kanopikaca",
+    "ctas": []
+  },
+  "sections": [
+    {
+      "type": "cta",
+      "title": "Contact us",
+      "text": "Chat WhatsApp.",
+      "button": {
+        "label": "WhatsApp",
+        "href": "#whatsapp"
+      }
+    }
+  ]
+}
