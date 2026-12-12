@@ -6,11 +6,11 @@
   "contentStatus": "draft",
   "seo": {
     "title": "Kebijakan Privasi Kanopikaca",
-    "description": "Kebijakan privasi situs Kanopikaca: data yang kami kumpulkan dari formulir kontak, cara kami menggunakannya, dan cara menghubungi kami terkait data Anda."
+    "description": "Kebijakan privasi Kanopikaca tentang data yang dikirim melalui formulir kontak, tujuan penggunaannya, masa penyimpanan, dan permintaan penghapusan data."
   },
   "hero": {
-    "title": "Kebijakan privasi",
-    "body": "Halaman ini menjelaskan data apa yang kami terima melalui situs ini dan bagaimana kami menggunakannya.",
+    "title": "Kebijakan Privasi Kanopikaca",
+    "body": "Halaman ini menjelaskan informasi yang dapat kami terima ketika Anda menghubungi Kanopikaca melalui situs, serta bagaimana informasi tersebut digunakan untuk menanggapi permintaan Anda.",
     "image": "visual/visual-detail.jpg",
     "imageDark": "visual/visual-detail-malam.jpg",
     "imageAlt": "Ilustrasi detail rangka hollow, besi tarik, dan pelat dinding kanopi kaca",
@@ -22,23 +22,28 @@
       "title": "Ringkasan kebijakan privasi",
       "items": [
         {
-          "q": "Data apa yang dikumpulkan?",
-          "a": "Saat Anda mengisi formulir kontak, kami menerima nama, nomor WhatsApp, kebutuhan layanan, dan isi pesan Anda, serta informasi teknis dasar seperti perkiraan kota dan jenis peramban."
+          "q": "Informasi apa yang kami terima?",
+          "a": "Ketika Anda mengisi formulir atau menghubungi kami, informasi yang kami terima mencakup nama, nomor WhatsApp, kebutuhan layanan, dan isi pesan. Situs juga dapat memproses informasi teknis dasar, seperti jenis peramban atau perkiraan lokasi berdasarkan koneksi."
         },
         {
-          "q": "Untuk apa data digunakan?",
-          "a": "Data digunakan hanya untuk menanggapi pertanyaan Anda dan menindaklanjuti permintaan penawaran. Kami tidak menjual data Anda."
+          "q": "Bagaimana informasi digunakan?",
+          "a": "Informasi digunakan untuk menanggapi pertanyaan, membahas kebutuhan kanopi kaca, dan menindaklanjuti permintaan penawaran atau komunikasi terkait. Kami tidak menjual data Anda kepada pihak lain."
         },
         {
-          "q": "Berapa lama data disimpan?",
-          "a": "Pesan disimpan selama diperlukan untuk menindaklanjuti permintaan dan administrasi pekerjaan."
+          "q": "Berapa lama informasi disimpan?",
+          "a": "Pesan dan informasi kontak disimpan selama diperlukan untuk menindaklanjuti permintaan serta keperluan administrasi pekerjaan."
         },
         {
           "q": "Bagaimana meminta data dihapus?",
-          "a": "Kirim email ke info@inland.co.id dengan menyebut nama dan nomor yang Anda gunakan saat menghubungi kami."
+          "a": "Kirim email ke info@inland.co.id. Sertakan nama dan nomor yang Anda gunakan ketika menghubungi kami agar permintaan dapat ditelusuri."
+        },
+        {
+          "q": "Punya pertanyaan lain soal data Anda?",
+          "a": "Hubungi kami melalui info@inland.co.id."
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-12"
+  "updatedAt": "2026-12-12",
+  "breadcrumb": "Kebijakan privasi"
 }

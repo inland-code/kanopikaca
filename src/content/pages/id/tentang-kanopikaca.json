@@ -5,17 +5,17 @@
   "slugVerified": true,
   "contentStatus": "draft",
   "seo": {
-    "title": "Tentang Kanopikaca – Spesialis Kanopi Kaca Hollow",
-    "description": "Kanopikaca adalah brand spesialis fabrikasi dan pemasangan kanopi kaca rangka besi hollow dari grup Inland, dengan workshop sendiri untuk membuat rangka."
+    "title": "Tentang Kanopikaca | Spesialis Kanopi Kaca",
+    "description": "Kenali Kanopikaca, spesialis kanopi kaca untuk rumah, carport, ruko, dan gedung. Rangka dibuat di workshop sendiri dan dipasang langsung oleh tim."
   },
   "hero": {
-    "title": "Tentang Kanopikaca",
-    "body": "Kanopikaca berfokus pada satu hal: kanopi kaca rangka besi hollow. Rangka dibuat di workshop sendiri, lalu dipasang bersama kacanya di rumah, ruko, dan gedung pelanggan.",
+    "title": "Tentang Kanopikaca, Spesialis Kanopi Kaca",
+    "body": "Kanopikaca berfokus pada pembuatan dan pemasangan kanopi kaca untuk rumah maupun bangunan komersial. Kami membuat rangka di workshop sendiri, menyiapkan desain sebelum produksi, lalu memasang rangka dan kaca di lokasi pelanggan.",
     "image": "visual/visual-rumah.jpg",
     "imageAlt": "Ilustrasi kanopi kaca rangka besi hollow dengan besi tarik di teras rumah",
     "ctas": [
       {
-        "label": "Hubungi kami",
+        "label": "Chat WhatsApp",
         "href": "#whatsapp",
         "variant": "whatsapp"
       },
@@ -29,7 +29,9 @@
   "sections": [
     {
       "type": "accordion-media",
-      "title": "Kenapa fokus pada kanopi kaca",
+      "eyebrow": "Cara kami bekerja",
+      "title": "Fokus pada pekerjaan kanopi kaca",
+      "intro": "Setiap lokasi memiliki kebutuhan berbeda. Bentang, titik tumpu, arah matahari, pilihan kaca, dan jalur air perlu dipertimbangkan bersama agar rancangan sesuai dengan fungsi area.",
       "tone": "light",
       "imageSide": "right",
       "image": "visual/visual-detail.jpg",
@@ -38,44 +40,78 @@
       "numbered": true,
       "items": [
         {
-          "title": "Workshop sendiri",
-          "text": "Pemotongan, pengelasan, dan pengecatan rangka dilakukan di workshop kami, sehingga ukuran dan kerapian bisa dikontrol sebelum dikirim."
+          "title": "Produksi rangka di workshop",
+          "text": "Pemotongan, pengelasan, dan finishing dilakukan sebelum rangka dibawa ke lokasi."
         },
         {
-          "title": "Satu jenis pekerjaan, ditekuni",
-          "text": "Dengan fokus pada kanopi kaca, detail seperti kemiringan, karet, sealant, dan talang menjadi kebiasaan kerja, bukan tambahan."
+          "title": "Desain ditinjau sebelum produksi",
+          "text": "Gambar dan spesifikasi dibahas agar ukuran, pembagian kaca, serta posisi penopang dipahami bersama."
         },
         {
-          "title": "Gambar kerja sebelum produksi",
-          "text": "Pelanggan dan kontraktor melihat ukuran hollow, pembagian kaca, dan posisi tiang sebelum besi dipotong."
+          "title": "Pemasangan di lokasi",
+          "text": "Tim kami memasang rangka dan kaca sesuai rancangan yang telah disepakati."
         }
-      ],
-      "eyebrow": "Cara kami bekerja"
+      ]
+    },
+    {
+      "type": "service-cards",
+      "eyebrow": "Layanan",
+      "title": "Layanan Kanopikaca",
+      "items": [
+        {
+          "icon": "home",
+          "title": "Kanopi kaca rumah & teras",
+          "text": "Teras, pintu masuk, halaman belakang, dan area jemur.",
+          "href": "service-home",
+          "links": []
+        },
+        {
+          "icon": "car",
+          "title": "Kanopi kaca carport",
+          "text": "Area parkir untuk satu atau dua mobil.",
+          "href": "service-carport",
+          "links": []
+        },
+        {
+          "icon": "store",
+          "title": "Kanopi kaca ruko, kantor & gedung",
+          "text": "Fasad dan area masuk bangunan komersial.",
+          "href": "service-commercial",
+          "links": []
+        },
+        {
+          "icon": "contractor",
+          "title": "Proyek kontraktor & konsultan",
+          "text": "Pembahasan kebutuhan kanopi kaca berdasarkan gambar rencana.",
+          "href": "contact",
+          "links": []
+        }
+      ]
     },
     {
       "type": "steps",
       "eyebrow": "Cara kerja",
-      "title": "Dari survei sampai serah terima",
+      "title": "Proses pengerjaan",
       "items": [
         {
-          "title": "Survei & ukur",
-          "text": "Cek dinding, bentang, dan aliran air di lokasi."
+          "title": "Survei lokasi",
+          "text": "Pengukuran dan pemeriksaan kondisi dinding atau kolom, serta arah aliran air."
         },
         {
-          "title": "Gambar & penawaran",
-          "text": "Gambar kerja, ukuran hollow, jenis kaca, dan harga rinci."
+          "title": "Desain & penawaran",
+          "text": "Gambar, ukuran rangka, jenis kaca, dan rincian pekerjaan disampaikan untuk Anda tinjau."
         },
         {
-          "title": "Fabrikasi",
-          "text": "Hollow dipotong, dilas, dan dicat di workshop."
+          "title": "Produksi",
+          "text": "Rangka dipotong, dilas, dan diberi finishing di workshop."
         },
         {
           "title": "Pemasangan",
-          "text": "Rangka dan kaca dipasang di lokasi."
+          "text": "Rangka dan kaca dipasang di lokasi oleh tim kami."
         },
         {
-          "title": "Serah terima",
-          "text": "Cek sealant, kemiringan, dan panduan perawatan."
+          "title": "Pemeriksaan akhir",
+          "text": "Hasil pekerjaan diperiksa bersama sebelum serah terima."
         }
       ]
     },
@@ -83,7 +119,7 @@
       "type": "service-cards",
       "eyebrow": "Grup Inland",
       "title": "Bagian dari grup Inland",
-      "intro": "Kanopikaca adalah brand spesialis di dalam grup Inland.",
+      "intro": "Kanopikaca merupakan bagian dari grup Inland, bersama dua brand berikut.",
       "items": [
         {
           "icon": "contractor",
@@ -95,7 +131,7 @@
         {
           "icon": "rope",
           "title": "Rope Access Center",
-          "text": "Pelatihan dan jasa akses tali untuk pekerjaan di ketinggian.",
+          "text": "Pelatihan dan jasa kerja di ketinggian dengan tali (rope access).",
           "href": "https://ropeaccesscenter.id/",
           "links": []
         }
@@ -103,14 +139,15 @@
     },
     {
       "type": "cta",
-      "title": "Mari bicarakan kanopi Anda",
-      "text": "Ceritakan kebutuhan Anda lewat WhatsApp.",
+      "title": "Ingin berdiskusi tentang kanopi kaca?",
+      "text": "Ceritakan kebutuhan dan lokasi proyek Anda. Kirim foto area melalui WhatsApp untuk memulai konsultasi.",
       "button": {
-        "label": "Chat WhatsApp",
+        "label": "Chat WhatsApp sekarang",
         "href": "#whatsapp"
       },
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-12-12"
+  "updatedAt": "2026-12-12",
+  "breadcrumb": "Tentang Kanopikaca"
 }

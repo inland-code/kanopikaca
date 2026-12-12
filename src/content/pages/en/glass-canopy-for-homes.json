@@ -5,12 +5,12 @@
   "slugVerified": true,
   "contentStatus": "draft",
   "seo": {
-    "title": "Glass Canopy for Homes, Hollow Steel Frame | Kanopikaca",
-    "description": "Glass canopies for terraces, entrances and drying areas with a hollow steel frame built in our own workshop. See construction, glass options and how we work."
+    "title": "Glass Canopy for Homes & Terraces | Kanopikaca",
+    "description": "Glass canopies for terraces, entrances or drying areas. The design and hollow steel frame are matched to your house, then installed by the Kanopikaca team."
   },
   "hero": {
-    "title": "Glass canopy for homes",
-    "body": "Keep your terrace and entrance bright, dry and tidy. The hollow steel frame is made to your measurements in our workshop and installed together with the glass.",
+    "title": "Glass Canopies for Home Terraces, Entrances and Drying Areas",
+    "body": "Want a terrace that stays dry but bright? A glass canopy works for the front of the house, entrances, back gardens and drying areas. Kanopikaca helps you match the design, hollow steel frame and glass type to your home.",
     "image": "visual/visual-rumah.jpg",
     "imageAlt": "Illustration of a hollow steel glass canopy with tie rods over a house terrace",
     "ctas": [
@@ -28,8 +28,34 @@
   },
   "sections": [
     {
+      "type": "service-cards",
+      "eyebrow": "Where it fits",
+      "title": "Areas of the home that suit a glass canopy",
+      "items": [
+        {
+          "icon": "home",
+          "title": "Front or side terrace",
+          "text": "Shelter from rain without blocking all the light.",
+          "links": []
+        },
+        {
+          "icon": "check",
+          "title": "Entrance",
+          "text": "Keeps the space between outside and inside protected.",
+          "links": []
+        },
+        {
+          "icon": "sparkle",
+          "title": "Back garden & drying area",
+          "text": "Shade that still feels open.",
+          "links": []
+        }
+      ]
+    },
+    {
       "type": "accordion-media",
-      "title": "Typical construction for homes",
+      "eyebrow": "Construction",
+      "title": "Construction matched to your house",
       "tone": "light",
       "imageSide": "right",
       "image": "visual/visual-rumah.jpg",
@@ -37,27 +63,27 @@
       "numbered": true,
       "items": [
         {
-          "title": "Wall beam bolted to the structure",
-          "text": "The beam is fixed to columns or the ring beam, not just brickwork, so the glass load is carried safely."
+          "title": "Support points checked",
+          "text": "The frame must connect to suitable structure, such as concrete columns or beams, not just any brick wall."
         },
         {
-          "title": "4×6 or 4×8 cm hollow rafters",
-          "text": "Common sizes for terraces of moderate depth; deeper spans need larger sections."
+          "title": "Steel sized from the span",
+          "text": "Steel sizes can't be set from habit or another project's example."
         },
         {
-          "title": "A slope for rainwater",
-          "text": "The canopy falls away from the wall so water runs to the gutter, not towards the house."
+          "title": "Slope and gutter planned",
+          "text": "Rainwater is directed away from walls and walkways."
         },
         {
-          "title": "Rubber and sealant",
-          "text": "Glass sits on rubber strips and joints between panels are sealed to prevent leaks."
+          "title": "Glass joints done properly",
+          "text": "The right rubber and sealant help reduce the risk of leaks at the joints."
         }
-      ],
-      "eyebrow": "Construction"
+      ]
     },
     {
       "type": "accordion-media",
-      "title": "Things to consider",
+      "eyebrow": "Considerations",
+      "title": "Things to consider before you choose",
       "tone": "light",
       "imageSide": "left",
       "image": "visual/visual-detail.jpg",
@@ -66,88 +92,117 @@
       "numbered": false,
       "items": [
         {
-          "title": "Sun direction",
-          "text": "A terrace facing the afternoon sun can use tinted (smoke) glass or a film to reduce heat."
+          "title": "Sun exposure",
+          "text": "The sun's direction and the light level you want help decide the glass tint or window film."
         },
         {
-          "title": "Privacy from above",
-          "text": "If neighbours look down from higher windows, frosted (sandblast) glass may help."
+          "title": "Privacy",
+          "text": "Frosted glass is an option if the area faces another building."
         },
         {
           "title": "Posts or no posts",
-          "text": "A shallow terrace often only needs tie rods to the wall, keeping the floor clear."
+          "text": "A post-free system is only possible if the structure and span allow it."
         },
         {
-          "title": "Upkeep",
-          "text": "Clean the glass regularly and check the gutter for leaves."
+          "title": "Maintenance",
+          "text": "Plan access for cleaning the glass and checking gutters and joints."
         }
-      ],
-      "eyebrow": "Considerations"
+      ]
+    },
+    {
+      "type": "service-cards",
+      "eyebrow": "Glass options",
+      "title": "Glass options for home canopies",
+      "intro": "Tempered glass breaks into small pieces, while laminated fragments tend to stay held by the film layer. Glass type and thickness are chosen together with the span, rafter spacing and installation conditions.",
+      "items": [
+        {
+          "icon": "shield",
+          "title": "Tempered or laminated glass?",
+          "text": "Understand how each breaks and how to choose.",
+          "href": "post-glass-type",
+          "links": []
+        },
+        {
+          "icon": "ruler",
+          "title": "Hollow steel sizes",
+          "text": "The roles of the wall beam, rafters, purlins and posts.",
+          "href": "post-hollow-size",
+          "links": []
+        },
+        {
+          "icon": "sparkle",
+          "title": "Glass canopy maintenance",
+          "text": "Simple habits to keep the glass clean and the frame rust-free.",
+          "href": "post-care",
+          "links": []
+        }
+      ]
     },
     {
       "type": "steps",
-      "eyebrow": "How we work",
-      "title": "From site survey to handover",
+      "eyebrow": "How to order",
+      "title": "How to order a glass canopy for your home",
       "items": [
         {
-          "title": "Survey & measure",
-          "text": "We check the wall, the span and how rainwater will drain."
+          "title": "Send photos & sizes",
+          "text": "Send photos of the area and rough measurements on WhatsApp."
         },
         {
-          "title": "Drawing & quote",
-          "text": "A shop drawing, hollow sizes, glass type and an itemised price."
+          "title": "Survey",
+          "text": "Book a survey to measure and check the support points."
         },
         {
-          "title": "Fabrication",
-          "text": "Hollow sections are cut, welded and painted in our workshop."
+          "title": "Review the design",
+          "text": "Review the design and specification we propose."
+        },
+        {
+          "title": "Production",
+          "text": "The frame is produced once the design and quote are approved."
         },
         {
           "title": "Installation",
-          "text": "The frame and glass are installed on site."
-        },
-        {
-          "title": "Handover",
-          "text": "We check sealant and slope together and explain basic care."
+          "text": "Our team installs the canopy and does a final check."
         }
       ]
     },
     {
       "type": "faq",
-      "title": "Questions about home glass canopies",
+      "title": "Questions about glass canopies for homes",
       "items": [
         {
-          "q": "Is tempered or laminated glass better?",
-          "a": "Tempered glass is stronger against impact and breaks into small granules. Laminated glass has two layers bonded with a film, so the pieces stay in place if it cracks. Many designers prefer laminated over walkways; we match the choice to the span and your budget."
+          "q": "Tempered or laminated glass?",
+          "a": "Tempered glass breaks into small pieces, while laminated glass holds the fragments on its film layer so they don't fall straight away. The choice depends on where the canopy sits, its span and what is underneath."
         },
         {
-          "q": "Can a hollow steel frame rust?",
-          "a": "Hollow steel can rust if the paint is damaged or water sits on it. That is why the frame gets an anti-rust primer before the top coat, welds are cleaned up and the canopy is sloped so water does not pool. Paint scratches should be touched up quickly."
+          "q": "Can the steel frame rust?",
+          "a": "Yes, if the paint is damaged or water keeps pooling. That is why the frame gets an anti-rust primer before the top coat, welds are cleaned up, and the canopy is sloped so water doesn't sit on it. Touch up any paint scratches promptly."
         },
         {
           "q": "How long does it take?",
-          "a": "It depends on the size and the production queue. We state the fabrication and installation schedule in the quote after the survey."
+          "a": "It depends on size, specification, site conditions and the production queue. We include the schedule in the quote after the survey."
         },
         {
           "q": "Does a glass canopy need posts?",
-          "a": "Not always. A shallow canopy can hang from tie rods anchored to the wall, as long as the wall or column is strong enough. Deep spans such as carports usually need front posts."
+          "a": "Not always. A suspended system with tie rods can be considered if the span and supporting structure allow it. Deeper canopies may need front posts."
         },
         {
           "q": "Do I need a permit for a canopy?",
-          "a": "For a private house you usually only need to follow your housing estate or local rules, such as setback lines. Check with the estate management if unsure."
+          "a": "For a house, you usually just follow your housing estate or neighbourhood rules, such as the building line. If unsure, ask your estate management first."
         }
       ]
     },
     {
       "type": "cta",
-      "title": "Want a glass canopy for your terrace?",
-      "text": "Send a photo of the terrace and rough measurements on WhatsApp to get started.",
+      "title": "Ready to start your home glass canopy?",
+      "text": "Get photos of the terrace or area ready. Send them with rough length × width and your location on WhatsApp to start a consultation.",
       "button": {
-        "label": "Chat on WhatsApp",
+        "label": "Chat on WhatsApp now",
         "href": "#whatsapp"
       },
       "tone": "brand"
     }
   ],
   "updatedAt": "2026-12-12",
-  "relatedPosts": []
+  "relatedPosts": ["tempered-vs-laminated-glass-canopy", "glass-canopy-maintenance", "hollow-steel-size-glass-canopy"],
+  "breadcrumb": "Glass canopy for homes"
 }

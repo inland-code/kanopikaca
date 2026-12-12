@@ -5,17 +5,17 @@
   "slugVerified": true,
   "contentStatus": "draft",
   "seo": {
-    "title": "Kanopi Kaca Carport Rangka Hollow | Kanopikaca",
-    "description": "Kanopi kaca carport dengan rangka besi hollow dan tiang depan untuk satu atau dua mobil. Pelajari konstruksi bentang lebar, pilihan kaca, dan cara kerjanya."
+    "title": "Kanopi Kaca Carport untuk 1–2 Mobil | Kanopikaca",
+    "description": "Kanopi kaca carport untuk satu atau dua mobil. Rangka, posisi tiang, pilihan kaca, dan talang disesuaikan dengan ukuran lahan serta kondisi bangunan."
   },
   "hero": {
-    "title": "Kanopi kaca carport",
-    "body": "Mobil terlindung dari hujan dan panas, sementara carport tetap terang. Bentang carport lebih dalam dari teras biasa, jadi ukuran rangka dan tiang perlu dihitung dengan cermat.",
+    "title": "Kanopi Kaca Carport untuk Area Parkir 1 atau 2 Mobil",
+    "body": "Lindungi area parkir dari hujan tanpa membuat tampilan depan rumah terasa tertutup. Kanopi kaca carport dirancang dengan memperhitungkan ukuran kendaraan, ruang buka pintu, bentang rangka, posisi tiang, dan aliran air hujan.",
     "image": "visual/visual-carport.jpg",
     "imageAlt": "Ilustrasi kanopi kaca carport rangka besi hollow dengan dua tiang dan mobil di bawahnya",
     "ctas": [
       {
-        "label": "Konsultasi via WhatsApp",
+        "label": "Tanya lewat WhatsApp",
         "href": "#whatsapp",
         "variant": "whatsapp"
       },
@@ -29,7 +29,8 @@
   "sections": [
     {
       "type": "accordion-media",
-      "title": "Konstruksi carport bentang lebar",
+      "eyebrow": "Konstruksi",
+      "title": "Rangka carport perlu direncanakan dengan cermat",
       "tone": "light",
       "imageSide": "right",
       "image": "visual/visual-carport.jpg",
@@ -37,27 +38,49 @@
       "numbered": true,
       "items": [
         {
-          "title": "Tiang depan",
-          "text": "Carport sedalam 5 m atau lebih biasanya memakai dua atau tiga tiang hollow di sisi depan."
+          "title": "Posisi tiang",
+          "text": "Ditempatkan agar tidak mengganggu akses kendaraan, pintu mobil, dan jalur keluar-masuk."
         },
         {
-          "title": "Kasau dan gording lebih rapat",
-          "text": "Kaca yang lebih banyak berarti beban lebih besar, sehingga jarak kasau dan jumlah gording disesuaikan."
+          "title": "Bentang dan kedalaman",
+          "text": "Semakin besar area yang ditutup, semakin penting perhitungan rangka dan titik tumpu."
         },
         {
-          "title": "Hollow ukuran besar",
-          "text": "Balok depan dan kasau umumnya memakai 5×10 cm atau ukuran yang dihitung dari bentangnya."
+          "title": "Jarak kasau",
+          "text": "Memengaruhi pembagian panel kaca dan beban yang diterima rangka."
         },
         {
-          "title": "Talang dan pipa turun",
-          "text": "Air dari atap selebar carport cukup banyak; talang dan pipa turun mencegah air jatuh di depan pintu."
+          "title": "Talang dan pipa pembuangan",
+          "text": "Mengarahkan limpasan air agar tidak jatuh ke jalur akses."
         }
-      ],
-      "eyebrow": "Konstruksi"
+      ]
+    },
+    {
+      "type": "service-cards",
+      "eyebrow": "Pilihan kaca",
+      "title": "Memilih kaca untuk area parkir",
+      "intro": "Untuk area di atas kendaraan, pertimbangkan perilaku kaca saat pecah. Kaca laminated memiliki lapisan film yang menahan pecahan agar tidak langsung jatuh, sedangkan tempered pecah menjadi butiran kecil. Pilihan akhir mempertimbangkan spesifikasi sistem kaca, bentang, dan rancangan struktur.",
+      "items": [
+        {
+          "icon": "shield",
+          "title": "Kaca tempered atau laminated?",
+          "text": "Bandingkan cara pecah dan pertimbangan memilih keduanya.",
+          "href": "post-glass-type",
+          "links": []
+        },
+        {
+          "icon": "ruler",
+          "title": "Ukuran besi hollow",
+          "text": "Faktor bentang, jarak kasau, dan tebal besi yang menentukan rangka.",
+          "href": "post-hollow-size",
+          "links": []
+        }
+      ]
     },
     {
       "type": "accordion-media",
-      "title": "Pertimbangan khusus carport",
+      "eyebrow": "Survei",
+      "title": "Hal yang kami periksa saat survei",
       "tone": "light",
       "imageSide": "left",
       "image": "visual/visual-detail.jpg",
@@ -66,48 +89,51 @@
       "numbered": false,
       "items": [
         {
-          "title": "Ruang buka pintu mobil",
-          "text": "Posisi tiang diatur supaya tidak mengganggu pintu mobil dan jalur masuk."
+          "title": "Dimensi lahan",
+          "text": "Ukuran lahan dan jumlah kendaraan yang akan ditampung."
         },
         {
-          "title": "Kaca laminated di atas mobil",
-          "text": "Bila retak, kaca laminated tetap menempel pada film sehingga lebih aman untuk area parkir."
+          "title": "Ruang gerak kendaraan",
+          "text": "Bukaan pintu, bagasi, dan jalur keluar-masuk mobil."
         },
         {
-          "title": "Panas di siang hari",
-          "text": "Kaca smoke atau lapisan film membantu mengurangi panas di dalam mobil."
+          "title": "Titik tumpu",
+          "text": "Kondisi kolom, balok, atau dinding yang akan menahan rangka."
         },
         {
-          "title": "Kekuatan dinding",
-          "text": "Dinding atau kolom tempat balok dibaut dicek saat survei."
+          "title": "Aliran air",
+          "text": "Arah aliran air dan lokasi pembuangan talang."
+        },
+        {
+          "title": "Cahaya dan panas",
+          "text": "Paparan matahari dan tingkat cahaya yang Anda inginkan."
         }
-      ],
-      "eyebrow": "Pertimbangan"
+      ]
     },
     {
       "type": "steps",
       "eyebrow": "Cara kerja",
-      "title": "Dari survei sampai serah terima",
+      "title": "Tahapan pengerjaan",
       "items": [
         {
-          "title": "Survei & ukur",
-          "text": "Cek dinding, bentang, dan aliran air di lokasi."
+          "title": "Survei",
+          "text": "Survei dan pengukuran lokasi."
         },
         {
-          "title": "Gambar & penawaran",
-          "text": "Gambar kerja, ukuran hollow, jenis kaca, dan harga rinci."
+          "title": "Desain & penawaran",
+          "text": "Desain, spesifikasi rangka dan kaca, serta penawaran."
         },
         {
-          "title": "Fabrikasi",
-          "text": "Hollow dipotong, dilas, dan dicat di workshop."
+          "title": "Produksi",
+          "text": "Rangka diproduksi di workshop."
         },
         {
           "title": "Pemasangan",
-          "text": "Rangka dan kaca dipasang di lokasi."
+          "text": "Pemasangan rangka, kaca, dan komponen pembuangan air."
         },
         {
-          "title": "Serah terima",
-          "text": "Cek sealant, kemiringan, dan panduan perawatan."
+          "title": "Pemeriksaan akhir",
+          "text": "Hasil diperiksa bersama pelanggan."
         }
       ]
     },
@@ -116,38 +142,39 @@
       "title": "Pertanyaan seputar kanopi kaca carport",
       "items": [
         {
-          "q": "Lebih baik kaca tempered atau laminated?",
-          "a": "Tempered lebih kuat terhadap benturan dan bila pecah menjadi butiran kecil. Laminated terdiri dari dua lapis kaca dengan lapisan film, sehingga bila retak pecahannya tetap menempel. Untuk kanopi di atas area yang sering dilalui orang, banyak perencana memilih laminated; keputusan akhirnya kami sesuaikan dengan bentang dan anggaran."
+          "q": "Pilih kaca tempered atau laminated?",
+          "a": "Tempered pecah menjadi butiran kecil, sedangkan laminated menahan pecahan pada lapisan film sehingga tidak langsung jatuh. Pemilihannya perlu mempertimbangkan posisi kanopi, bentang, dan risiko area di bawahnya."
         },
         {
-          "q": "Apakah rangka hollow bisa berkarat?",
-          "a": "Besi hollow bisa berkarat bila catnya rusak atau air menggenang. Karena itu rangka diberi cat dasar anti-karat sebelum cat akhir, sambungan las dirapikan, dan kemiringan dibuat agar air tidak tergenang. Goresan cat sebaiknya segera ditutup."
+          "q": "Apakah rangka besinya bisa berkarat?",
+          "a": "Bisa, bila lapisan catnya rusak atau air sering menggenang. Karena itu rangka diberi cat dasar anti-karat sebelum cat akhir, sambungan las dirapikan, dan kanopi dibuat miring agar air tidak tertahan. Goresan cat sebaiknya segera diperbaiki."
         },
         {
           "q": "Berapa lama pengerjaannya?",
-          "a": "Tergantung ukuran dan antrean produksi. Jadwal fabrikasi dan pemasangan kami sampaikan di penawaran setelah survei."
+          "a": "Waktu pengerjaan bergantung pada ukuran, spesifikasi, kondisi lokasi, dan antrean produksi. Jadwalnya kami sampaikan dalam penawaran setelah survei."
         },
         {
           "q": "Apakah kanopi kaca harus memakai tiang?",
-          "a": "Tidak selalu. Kanopi yang tidak terlalu dalam bisa digantung dengan besi tarik ke dinding, asalkan dinding atau kolomnya cukup kuat. Untuk bentang dalam seperti carport, tiang depan biasanya diperlukan."
+          "a": "Tidak selalu. Sistem gantung dengan besi tarik dapat dipertimbangkan bila bentang dan struktur penahannya memungkinkan. Untuk kanopi yang lebih dalam, tiang depan mungkin diperlukan."
         },
         {
-          "q": "Berapa luas kanopi untuk dua mobil?",
-          "a": "Sebagai gambaran, carport dua mobil umumnya selebar 5–6 m dengan kedalaman 5–5,5 m. Ukuran pasti mengikuti lahan Anda."
+          "q": "Berapa ukuran kanopi untuk dua mobil?",
+          "a": "Ukuran carport sebaiknya tidak ditentukan dari angka perkiraan umum saja. Dimensi kendaraan, jumlah mobil, ruang manuver, dan batas lahan perlu diperiksa langsung. Sampaikan ukuran lahan awal agar tim dapat menyiapkan kebutuhan survei."
         }
       ]
     },
     {
       "type": "cta",
-      "title": "Siap merencanakan carport kaca?",
-      "text": "Kirim foto carport dan ukuran lahannya lewat WhatsApp.",
+      "title": "Ingin kanopi kaca untuk satu atau dua mobil?",
+      "text": "Kirim foto carport dan perkiraan ukuran lahan melalui WhatsApp. Sertakan jumlah mobil agar kebutuhan ruang parkir dapat ditinjau sejak awal.",
       "button": {
-        "label": "Chat WhatsApp",
+        "label": "Chat WhatsApp sekarang",
         "href": "#whatsapp"
       },
       "tone": "brand"
     }
   ],
   "updatedAt": "2026-12-12",
-  "relatedPosts": []
+  "relatedPosts": ["kaca-tempered-atau-laminated-untuk-kanopi", "ukuran-besi-hollow-kanopi-kaca"],
+  "breadcrumb": "Kanopi kaca carport"
 }

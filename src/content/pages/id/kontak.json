@@ -5,12 +5,12 @@
   "slugVerified": true,
   "contentStatus": "draft",
   "seo": {
-    "title": "Kontak Kanopikaca – Konsultasi Kanopi Kaca via WhatsApp",
-    "description": "Hubungi Kanopikaca untuk konsultasi kanopi kaca rangka hollow di Jabodetabek. Kirim foto lokasi dan ukuran lewat WhatsApp, formulir, telepon, atau email."
+    "title": "Kontak Kanopikaca | Konsultasi Kanopi Kaca",
+    "description": "Hubungi Kanopikaca untuk konsultasi kanopi kaca di Jabodetabek. Kirim foto lokasi, perkiraan ukuran, dan kebutuhan proyek melalui WhatsApp atau formulir kontak."
   },
   "hero": {
-    "title": "Kontak Kanopikaca",
-    "body": "Kirim foto lokasi dan ukuran kasar, atau isi formulir di bawah. Kami akan membalas lewat WhatsApp.",
+    "title": "Hubungi Kanopikaca untuk Konsultasi Kanopi Kaca",
+    "body": "Punya rencana memasang kanopi kaca di rumah, carport, ruko, atau gedung? Ceritakan kebutuhan Anda kepada tim Kanopikaca. Agar konsultasi awal lebih terarah, siapkan foto lokasi dan perkiraan ukuran area.",
     "image": "visual/visual-carport.jpg",
     "imageAlt": "Ilustrasi kanopi kaca carport rangka besi hollow dengan dua tiang dan mobil di bawahnya",
     "ctas": [
@@ -24,12 +24,67 @@
   "sections": [
     {
       "type": "contact",
-      "infoTitle": "Informasi kontak",
+      "infoTitle": "Cara menghubungi kami",
       "socialTitle": "Media sosial grup Inland",
       "socialText": "Ikuti kabar terbaru dari grup Inland:",
       "formTitle": "Formulir kontak",
-      "formText": "Isi formulir ini; WhatsApp akan terbuka dengan pesan yang sudah terisi."
+      "formText": "Isi data pada formulir. WhatsApp akan terbuka dengan pesan yang sudah terisi; periksa kembali isinya, lalu tekan kirim."
+    },
+    {
+      "type": "service-cards",
+      "eyebrow": "Persiapan",
+      "title": "Informasi yang membantu proses konsultasi",
+      "items": [
+        {
+          "icon": "chat",
+          "title": "Nama & nomor WhatsApp",
+          "text": "Nomor yang aktif agar kami mudah menghubungi Anda.",
+          "links": []
+        },
+        {
+          "icon": "home",
+          "title": "Lokasi & jenis kebutuhan",
+          "text": "Kota atau lokasi proyek, serta jenisnya: rumah, carport, ruko, atau gedung.",
+          "links": []
+        },
+        {
+          "icon": "ruler",
+          "title": "Foto & perkiraan ukuran",
+          "text": "Foto area dari beberapa sudut, perkiraan panjang dan lebar, serta gambar rencana bila ada.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "eyebrow": "Langkah berikutnya",
+      "title": "Setelah Anda menghubungi kami",
+      "items": [
+        {
+          "title": "Kami tinjau",
+          "text": "Tim meninjau informasi awal yang Anda kirim."
+        },
+        {
+          "title": "Kami hubungi",
+          "text": "Kami menghubungi Anda untuk membahas kebutuhan berikutnya."
+        },
+        {
+          "title": "Survei & penawaran",
+          "text": "Pengukuran, titik tumpu, pilihan material, dan rincian penawaran dikonfirmasi sesuai kondisi proyek."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Mulai dari WhatsApp",
+      "text": "Klik tombol WhatsApp dan kirim foto lokasi beserta perkiraan ukuran. Semakin jelas informasi awal, semakin mudah kebutuhan kanopi Anda dibahas.",
+      "button": {
+        "label": "Chat WhatsApp sekarang",
+        "href": "#whatsapp"
+      },
+      "tone": "brand"
     }
   ],
-  "updatedAt": "2026-12-12"
+  "updatedAt": "2026-12-12",
+  "breadcrumb": "Kontak"
 }

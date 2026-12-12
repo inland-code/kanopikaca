@@ -5,17 +5,17 @@
   "slugVerified": true,
   "contentStatus": "draft",
   "seo": {
-    "title": "Kanopi Kaca Rumah Rangka Hollow | Kanopikaca",
-    "description": "Kanopi kaca untuk teras, pintu masuk, dan area jemur rumah dengan rangka besi hollow buatan workshop sendiri. Lihat konstruksi, pilihan kaca, dan cara kerjanya."
+    "title": "Kanopi Kaca Rumah & Teras | Kanopikaca",
+    "description": "Pasang kanopi kaca rumah untuk teras, pintu masuk, atau area jemur. Desain dan rangka hollow disesuaikan dengan kondisi bangunan, lalu dipasang tim Kanopikaca."
   },
   "hero": {
-    "title": "Kanopi kaca untuk rumah",
-    "body": "Teras dan pintu masuk tetap terang, terlindung dari hujan, dan tampak rapi. Rangka besi hollow dibuat sesuai ukuran rumah Anda di workshop kami, lalu dipasang bersama kacanya.",
+    "title": "Kanopi Kaca Rumah untuk Teras, Pintu Masuk, dan Area Jemur",
+    "body": "Ingin teras terlindung dari hujan tetapi tetap terang? Kanopi kaca rumah bisa dipasang di area depan, pintu masuk, halaman belakang, maupun tempat jemur. Kanopikaca membantu menyesuaikan desain, rangka hollow, dan jenis kaca dengan kondisi rumah Anda.",
     "image": "visual/visual-rumah.jpg",
     "imageAlt": "Ilustrasi kanopi kaca rangka besi hollow dengan besi tarik di teras rumah",
     "ctas": [
       {
-        "label": "Konsultasi via WhatsApp",
+        "label": "Tanya lewat WhatsApp",
         "href": "#whatsapp",
         "variant": "whatsapp"
       },
@@ -28,8 +28,34 @@
   },
   "sections": [
     {
+      "type": "service-cards",
+      "eyebrow": "Area pemasangan",
+      "title": "Area rumah yang bisa menggunakan kanopi kaca",
+      "items": [
+        {
+          "icon": "home",
+          "title": "Teras depan atau samping",
+          "text": "Memberi perlindungan dari hujan tanpa menutup seluruh cahaya.",
+          "links": []
+        },
+        {
+          "icon": "check",
+          "title": "Pintu masuk",
+          "text": "Menjaga area transisi dari luar ke dalam rumah tetap terlindung.",
+          "links": []
+        },
+        {
+          "icon": "sparkle",
+          "title": "Halaman belakang & area jemur",
+          "text": "Memberi naungan dengan tampilan yang tetap terbuka.",
+          "links": []
+        }
+      ]
+    },
+    {
       "type": "accordion-media",
-      "title": "Konstruksi yang umum untuk rumah",
+      "eyebrow": "Konstruksi",
+      "title": "Konstruksi disesuaikan dengan kondisi rumah",
       "tone": "light",
       "imageSide": "right",
       "image": "visual/visual-rumah.jpg",
@@ -37,27 +63,27 @@
       "numbered": true,
       "items": [
         {
-          "title": "Balok dinding dibaut ke struktur",
-          "text": "Balok dipasang ke kolom atau ring balok, bukan hanya ke bata, agar beban kaca tersalur dengan aman."
+          "title": "Titik tumpu diperiksa",
+          "text": "Rangka perlu terhubung ke bagian struktur yang sesuai, seperti kolom atau balok beton; bukan asal dipasang pada dinding bata."
         },
         {
-          "title": "Kasau hollow 4×6 atau 4×8 cm",
-          "text": "Ukuran yang lazim untuk teras dengan kedalaman sedang; bentang yang lebih dalam butuh ukuran lebih besar."
+          "title": "Ukuran hollow dihitung dari bentang",
+          "text": "Ukuran besi tidak bisa ditentukan hanya dari kebiasaan atau contoh proyek lain."
         },
         {
-          "title": "Kemiringan untuk air hujan",
-          "text": "Kanopi dibuat miring menjauhi dinding agar air mengalir ke talang, tidak ke arah rumah."
+          "title": "Kemiringan dan talang direncanakan",
+          "text": "Air hujan diarahkan menjauhi dinding dan area akses."
         },
         {
-          "title": "Karet dan sealant",
-          "text": "Kaca diletakkan di atas karet dan sambungan antar-panel ditutup sealant supaya tidak bocor."
+          "title": "Sambungan kaca diperhatikan",
+          "text": "Karet dan sealant yang sesuai membantu mengurangi risiko rembes pada sambungan."
         }
-      ],
-      "eyebrow": "Konstruksi"
+      ]
     },
     {
       "type": "accordion-media",
-      "title": "Hal yang perlu dipertimbangkan",
+      "eyebrow": "Pertimbangan",
+      "title": "Hal yang perlu dipertimbangkan sebelum memilih",
       "tone": "light",
       "imageSide": "left",
       "image": "visual/visual-detail.jpg",
@@ -66,48 +92,76 @@
       "numbered": false,
       "items": [
         {
-          "title": "Arah matahari",
-          "text": "Teras yang terkena matahari sore bisa memakai kaca gelap (smoke) atau lapisan film agar tidak terlalu panas."
+          "title": "Paparan matahari",
+          "text": "Arah matahari dan tingkat cahaya yang diinginkan membantu menentukan warna kaca atau kebutuhan kaca film."
         },
         {
-          "title": "Privasi dari atas",
-          "text": "Bila ada jendela tetangga yang lebih tinggi, kaca buram (sandblast) bisa jadi pilihan."
+          "title": "Privasi",
+          "text": "Kaca buram dapat dipertimbangkan bila area berhadapan dengan bangunan lain."
         },
         {
-          "title": "Tiang atau tanpa tiang",
-          "text": "Teras dangkal sering cukup dengan besi tarik ke dinding sehingga lantai tetap lega."
+          "title": "Kebutuhan tiang",
+          "text": "Sistem tanpa tiang hanya dapat dipilih bila kondisi struktur dan bentang memungkinkan."
         },
         {
           "title": "Perawatan",
-          "text": "Kaca perlu dibersihkan berkala dan talang dicek agar tidak tersumbat daun."
+          "text": "Rencanakan akses untuk membersihkan kaca serta memeriksa talang dan sambungan."
         }
-      ],
-      "eyebrow": "Pertimbangan"
+      ]
+    },
+    {
+      "type": "service-cards",
+      "eyebrow": "Pilihan kaca",
+      "title": "Pilihan kaca untuk kanopi rumah",
+      "intro": "Tempered pecah menjadi butiran kecil, sementara pecahan laminated cenderung tertahan oleh lapisan film. Jenis dan ketebalan kaca ditentukan bersama perhitungan bentang, jarak kasau, dan kondisi pemasangan.",
+      "items": [
+        {
+          "icon": "shield",
+          "title": "Kaca tempered atau laminated?",
+          "text": "Pahami perbedaan cara pecah dan pertimbangan memilih keduanya.",
+          "href": "post-glass-type",
+          "links": []
+        },
+        {
+          "icon": "ruler",
+          "title": "Ukuran besi hollow",
+          "text": "Kenali fungsi balok, kasau, gording, dan tiang pada rangka kanopi.",
+          "href": "post-hollow-size",
+          "links": []
+        },
+        {
+          "icon": "sparkle",
+          "title": "Cara merawat kanopi kaca",
+          "text": "Kebiasaan sederhana agar kaca tetap bersih dan rangka bebas karat.",
+          "href": "post-care",
+          "links": []
+        }
+      ]
     },
     {
       "type": "steps",
-      "eyebrow": "Cara kerja",
-      "title": "Dari survei sampai serah terima",
+      "eyebrow": "Cara pemesanan",
+      "title": "Cara memesan kanopi kaca rumah",
       "items": [
         {
-          "title": "Survei & ukur",
-          "text": "Cek dinding, bentang, dan aliran air di lokasi."
+          "title": "Kirim foto & ukuran",
+          "text": "Kirim foto area dan perkiraan ukuran melalui WhatsApp."
         },
         {
-          "title": "Gambar & penawaran",
-          "text": "Gambar kerja, ukuran hollow, jenis kaca, dan harga rinci."
+          "title": "Survei",
+          "text": "Jadwalkan survei untuk pengukuran serta pemeriksaan titik tumpu."
         },
         {
-          "title": "Fabrikasi",
-          "text": "Hollow dipotong, dilas, dan dicat di workshop."
+          "title": "Tinjau desain",
+          "text": "Tinjau desain dan spesifikasi yang kami ajukan."
+        },
+        {
+          "title": "Produksi",
+          "text": "Rangka diproduksi setelah desain dan penawaran disetujui."
         },
         {
           "title": "Pemasangan",
-          "text": "Rangka dan kaca dipasang di lokasi."
-        },
-        {
-          "title": "Serah terima",
-          "text": "Cek sealant, kemiringan, dan panduan perawatan."
+          "text": "Tim kami memasang kanopi dan melakukan pemeriksaan akhir."
         }
       ]
     },
@@ -116,38 +170,39 @@
       "title": "Pertanyaan seputar kanopi kaca rumah",
       "items": [
         {
-          "q": "Lebih baik kaca tempered atau laminated?",
-          "a": "Tempered lebih kuat terhadap benturan dan bila pecah menjadi butiran kecil. Laminated terdiri dari dua lapis kaca dengan lapisan film, sehingga bila retak pecahannya tetap menempel. Untuk kanopi di atas area yang sering dilalui orang, banyak perencana memilih laminated; keputusan akhirnya kami sesuaikan dengan bentang dan anggaran."
+          "q": "Pilih kaca tempered atau laminated?",
+          "a": "Tempered pecah menjadi butiran kecil, sedangkan laminated menahan pecahan pada lapisan film sehingga tidak langsung jatuh. Pemilihannya perlu mempertimbangkan posisi kanopi, bentang, dan risiko area di bawahnya."
         },
         {
-          "q": "Apakah rangka hollow bisa berkarat?",
-          "a": "Besi hollow bisa berkarat bila catnya rusak atau air menggenang. Karena itu rangka diberi cat dasar anti-karat sebelum cat akhir, sambungan las dirapikan, dan kemiringan dibuat agar air tidak tergenang. Goresan cat sebaiknya segera ditutup."
+          "q": "Apakah rangka besinya bisa berkarat?",
+          "a": "Bisa, bila lapisan catnya rusak atau air sering menggenang. Karena itu rangka diberi cat dasar anti-karat sebelum cat akhir, sambungan las dirapikan, dan kanopi dibuat miring agar air tidak tertahan. Goresan cat sebaiknya segera diperbaiki."
         },
         {
           "q": "Berapa lama pengerjaannya?",
-          "a": "Tergantung ukuran dan antrean produksi. Jadwal fabrikasi dan pemasangan kami sampaikan di penawaran setelah survei."
+          "a": "Waktu pengerjaan bergantung pada ukuran, spesifikasi, kondisi lokasi, dan antrean produksi. Jadwalnya kami sampaikan dalam penawaran setelah survei."
         },
         {
           "q": "Apakah kanopi kaca harus memakai tiang?",
-          "a": "Tidak selalu. Kanopi yang tidak terlalu dalam bisa digantung dengan besi tarik ke dinding, asalkan dinding atau kolomnya cukup kuat. Untuk bentang dalam seperti carport, tiang depan biasanya diperlukan."
+          "a": "Tidak selalu. Sistem gantung dengan besi tarik dapat dipertimbangkan bila bentang dan struktur penahannya memungkinkan. Untuk kanopi yang lebih dalam, tiang depan mungkin diperlukan."
         },
         {
-          "q": "Apakah perlu izin untuk memasang kanopi?",
-          "a": "Untuk rumah tinggal biasanya cukup memperhatikan aturan perumahan atau lingkungan setempat, misalnya batas garis sempadan. Tanyakan ke pengelola perumahan bila ragu."
+          "q": "Perlu izin untuk memasang kanopi?",
+          "a": "Untuk rumah tinggal, biasanya cukup mengikuti aturan perumahan atau lingkungan setempat, misalnya batas maju bangunan. Bila ragu, tanyakan dulu ke pengelola perumahan."
         }
       ]
     },
     {
       "type": "cta",
-      "title": "Mau kanopi kaca untuk teras Anda?",
-      "text": "Kirim foto teras dan perkiraan ukurannya lewat WhatsApp untuk memulai.",
+      "title": "Siap memulai kanopi kaca rumah?",
+      "text": "Siapkan foto teras atau area yang ingin dipasangi kanopi. Kirim bersama perkiraan panjang × lebar dan lokasi Anda melalui WhatsApp untuk memulai konsultasi.",
       "button": {
-        "label": "Chat WhatsApp",
+        "label": "Chat WhatsApp sekarang",
         "href": "#whatsapp"
       },
       "tone": "brand"
     }
   ],
   "updatedAt": "2026-12-12",
-  "relatedPosts": []
+  "relatedPosts": ["kaca-tempered-atau-laminated-untuk-kanopi", "cara-merawat-kanopi-kaca", "ukuran-besi-hollow-kanopi-kaca"],
+  "breadcrumb": "Kanopi kaca rumah"
 }

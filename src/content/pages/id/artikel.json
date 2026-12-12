@@ -5,12 +5,12 @@
   "slugVerified": true,
   "contentStatus": "draft",
   "seo": {
-    "title": "Artikel Kanopi Kaca: Panduan, Material & Biaya",
-    "description": "Panduan seputar kanopi kaca rangka hollow: memilih kaca tempered atau laminated, ukuran besi hollow, perawatan, dan cara membaca penawaran harga."
+    "title": "Artikel Kanopi Kaca: Panduan Memilih & Merawat",
+    "description": "Baca panduan kanopi kaca untuk rumah dan bangunan: pilihan tempered atau laminated, ukuran besi hollow, perbandingan material atap, dan perawatan."
   },
   "hero": {
-    "title": "Artikel Kanopikaca",
-    "body": "Panduan praktis seputar kanopi kaca rangka hollow untuk pemilik rumah dan kontraktor.",
+    "title": "Artikel dan Panduan Seputar Kanopi Kaca",
+    "body": "Memilih kanopi kaca bukan hanya soal tampilan. Jenis kaca, ukuran rangka, kondisi bangunan, dan perawatan juga perlu dipahami sebelum pemasangan. Temukan panduan praktis untuk menyiapkan proyek kanopi kaca Anda.",
     "image": "visual/visual-ruko.jpg",
     "imageAlt": "Ilustrasi kanopi kaca dengan braket kantilever besi hollow di muka deretan ruko",
     "ctas": [
@@ -21,6 +21,54 @@
       }
     ]
   },
-  "sections": [],
-  "updatedAt": "2026-12-12"
+  "sections": [
+    {
+      "type": "service-cards",
+      "eyebrow": "Panduan",
+      "title": "Panduan memilih material & merawat",
+      "intro": "Artikel membantu memberi gambaran awal. Ukuran rangka dan spesifikasi kaca tetap perlu disesuaikan dengan bentang, kondisi struktur, dan fungsi area.",
+      "items": [
+        {
+          "icon": "shield",
+          "title": "Kaca tempered atau laminated",
+          "text": "Pahami perbedaan karakteristik dan perilaku kedua jenis kaca saat pecah.",
+          "href": "post-glass-type",
+          "links": []
+        },
+        {
+          "icon": "sparkle",
+          "title": "Kanopi kaca vs Alderon vs polycarbonate",
+          "text": "Bandingkan tampilan, cahaya, suara hujan, bobot, dan perawatan.",
+          "href": "post-compare",
+          "links": []
+        },
+        {
+          "icon": "ruler",
+          "title": "Ukuran besi hollow",
+          "text": "Kenali fungsi balok, kasau, gording, dan tiang.",
+          "href": "post-hollow-size",
+          "links": []
+        },
+        {
+          "icon": "check",
+          "title": "Cara merawat kanopi kaca",
+          "text": "Membersihkan kaca, memeriksa sealant dan talang, serta mengenali tanda awal karat.",
+          "href": "post-care",
+          "links": []
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Masih ragu menentukan jenis kaca atau rangka?",
+      "text": "Kirim foto lokasi dan perkiraan ukuran melalui WhatsApp untuk konsultasi awal.",
+      "button": {
+        "label": "Chat WhatsApp sekarang",
+        "href": "#whatsapp"
+      },
+      "tone": "brand"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "breadcrumb": "Artikel"
 }

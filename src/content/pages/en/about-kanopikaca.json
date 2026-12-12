@@ -5,17 +5,17 @@
   "slugVerified": true,
   "contentStatus": "draft",
   "seo": {
-    "title": "About Kanopikaca – Hollow-Frame Glass Canopy Specialist",
-    "description": "Kanopikaca is a specialist brand of the Inland group for hollow steel frame glass canopy fabrication and installation, with its own workshop for the frames."
+    "title": "About Kanopikaca | Glass Canopy Specialist",
+    "description": "Meet Kanopikaca, a glass canopy specialist for homes, carports, shophouses and buildings. Frames are built in our own workshop and installed by our team."
   },
   "hero": {
-    "title": "About Kanopikaca",
-    "body": "Kanopikaca focuses on one thing: hollow steel frame glass canopies. Frames are built in our own workshop and installed with the glass at homes, shophouses and buildings.",
+    "title": "About Kanopikaca, Glass Canopy Specialist",
+    "body": "Kanopikaca focuses on building and installing glass canopies for homes and commercial buildings. We build frames in our own workshop, prepare the design before production, then install the frame and glass at your site.",
     "image": "visual/visual-rumah.jpg",
     "imageAlt": "Illustration of a hollow steel glass canopy with tie rods over a house terrace",
     "ctas": [
       {
-        "label": "Contact us",
+        "label": "Chat on WhatsApp",
         "href": "#whatsapp",
         "variant": "whatsapp"
       },
@@ -29,7 +29,9 @@
   "sections": [
     {
       "type": "accordion-media",
-      "title": "Why we focus on glass canopies",
+      "eyebrow": "How we work",
+      "title": "Focused on glass canopy work",
+      "intro": "Every site is different. Span, support points, sun direction, glass choice and water routes need to be considered together so the design suits how the area is used.",
       "tone": "light",
       "imageSide": "right",
       "image": "visual/visual-detail.jpg",
@@ -38,44 +40,78 @@
       "numbered": true,
       "items": [
         {
-          "title": "Our own workshop",
-          "text": "Frames are cut, welded and painted in our workshop, so size and finish are checked before delivery."
+          "title": "Frames produced in our workshop",
+          "text": "Cutting, welding and finishing are done before the frame goes to site."
         },
         {
-          "title": "One trade, done well",
-          "text": "With a single focus, details like slope, rubber, sealant and gutters become routine rather than extras."
+          "title": "Design reviewed before production",
+          "text": "Drawings and specifications are discussed so sizes, glass layout and support positions are clear to everyone."
         },
         {
-          "title": "Drawings before production",
-          "text": "Clients and contractors see hollow sizes, glass layout and post positions before any steel is cut."
+          "title": "Installation on site",
+          "text": "Our team installs the frame and glass to the agreed design."
         }
-      ],
-      "eyebrow": "How we work"
+      ]
+    },
+    {
+      "type": "service-cards",
+      "eyebrow": "Services",
+      "title": "Kanopikaca services",
+      "items": [
+        {
+          "icon": "home",
+          "title": "Glass canopies for homes & terraces",
+          "text": "Terraces, entrances, back gardens and drying areas.",
+          "href": "service-home",
+          "links": []
+        },
+        {
+          "icon": "car",
+          "title": "Glass carport canopies",
+          "text": "Parking for one or two cars.",
+          "href": "service-carport",
+          "links": []
+        },
+        {
+          "icon": "store",
+          "title": "Shophouses, offices & buildings",
+          "text": "Facades and entrances of commercial buildings.",
+          "href": "service-commercial",
+          "links": []
+        },
+        {
+          "icon": "contractor",
+          "title": "Contractor & consultant projects",
+          "text": "Discussing glass canopy requirements based on project plans.",
+          "href": "contact",
+          "links": []
+        }
+      ]
     },
     {
       "type": "steps",
       "eyebrow": "How we work",
-      "title": "From site survey to handover",
+      "title": "Our process",
       "items": [
         {
-          "title": "Survey & measure",
-          "text": "We check the wall, the span and how rainwater will drain."
+          "title": "Site survey",
+          "text": "We measure and check the condition of the walls or columns, and where rainwater will run."
         },
         {
-          "title": "Drawing & quote",
-          "text": "A shop drawing, hollow sizes, glass type and an itemised price."
+          "title": "Design & quote",
+          "text": "You receive drawings, frame sizes, glass type and a breakdown of the work to review."
         },
         {
-          "title": "Fabrication",
-          "text": "Hollow sections are cut, welded and painted in our workshop."
+          "title": "Production",
+          "text": "The frame is cut, welded and finished in our workshop."
         },
         {
           "title": "Installation",
-          "text": "The frame and glass are installed on site."
+          "text": "Our team installs the frame and glass on site."
         },
         {
-          "title": "Handover",
-          "text": "We check sealant and slope together and explain basic care."
+          "title": "Final check",
+          "text": "We inspect the finished work together before handover."
         }
       ]
     },
@@ -83,7 +119,7 @@
       "type": "service-cards",
       "eyebrow": "Inland group",
       "title": "Part of the Inland group",
-      "intro": "Kanopikaca is a specialist brand within the Inland group.",
+      "intro": "Kanopikaca is part of the Inland group, alongside these two brands.",
       "items": [
         {
           "icon": "contractor",
@@ -95,7 +131,7 @@
         {
           "icon": "rope",
           "title": "Rope Access Center",
-          "text": "Rope access training and services for work at height.",
+          "text": "Training and services for working at height on ropes (rope access).",
           "href": "https://ropeaccesscenter.id/en/",
           "links": []
         }
@@ -103,14 +139,15 @@
     },
     {
       "type": "cta",
-      "title": "Let’s talk about your canopy",
-      "text": "Tell us what you need on WhatsApp.",
+      "title": "Want to talk about a glass canopy?",
+      "text": "Tell us what you need and where. Send photos of the area on WhatsApp to start a consultation.",
       "button": {
-        "label": "Chat on WhatsApp",
+        "label": "Chat on WhatsApp now",
         "href": "#whatsapp"
       },
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-12-12"
+  "updatedAt": "2026-12-12",
+  "breadcrumb": "About Kanopikaca"
 }

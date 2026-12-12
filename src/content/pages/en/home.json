@@ -5,17 +5,17 @@
   "slugVerified": true,
   "contentStatus": "draft",
   "seo": {
-    "title": "Kanopikaca – Hollow-Frame Glass Canopies, Jakarta",
-    "description": "Fabrication and installation of hollow steel frame glass canopies for homes, carports, shophouses and buildings in Greater Jakarta, built in our own workshop."
+    "title": "Glass Canopies in Greater Jakarta | Kanopikaca",
+    "description": "Need a glass canopy in Greater Jakarta? We build hollow steel frames in our own workshop and install them for homes, carports, shophouses and buildings."
   },
   "hero": {
-    "title": "Hollow-frame glass canopies, built in our own workshop",
-    "body": "For carports, terraces and entrances through to shophouse and office fronts. The hollow steel frame is fabricated and painted in our workshop, then installed with the glass at your site.",
+    "title": "Glass Canopies in Greater Jakarta for Homes, Carports & Buildings",
+    "body": "Get a sheltered area without losing natural light. Kanopikaca designs glass canopies to suit your building, builds the frame in our own workshop, then installs it on site. We serve homes, carports, shophouses and buildings across Greater Jakarta.",
     "image": "visual/visual-rumah.jpg",
     "imageAlt": "Illustration of a hollow steel glass canopy with tie rods over a house terrace",
     "ctas": [
       {
-        "label": "Request a survey on WhatsApp",
+        "label": "Ask on WhatsApp",
         "href": "#whatsapp",
         "variant": "whatsapp"
       },
@@ -25,53 +25,58 @@
         "variant": "outline"
       }
     ],
-    "tagline": "Hollow-frame glass canopies · Greater Jakarta"
+    "tagline": "Glass canopy specialist · Greater Jakarta"
   },
   "sections": [
     {
       "type": "trust",
       "items": [
         {
-          "icon": "shield",
-          "title": "Tempered / laminated glass",
-          "text": "The glass type is chosen for the span and what happens underneath."
+          "icon": "contractor",
+          "title": "Frames built in our own workshop",
+          "text": "Cutting, welding and finishing are done in our workshop."
         },
         {
           "icon": "ruler",
-          "title": "Shop drawing before production",
-          "text": "Hollow sizes, rafter spacing and glass type are agreed on paper first."
+          "title": "Design before production",
+          "text": "Review the drawings, frame sizes, glass layout and support positions before work begins."
         },
         {
-          "icon": "contractor",
-          "title": "Part of the Inland group",
-          "text": "Sister company of Inland, a building and renovation contractor in Greater Jakarta."
+          "icon": "check",
+          "title": "Built and installed by our team",
+          "text": "The Kanopikaca team builds and installs the frame."
+        },
+        {
+          "icon": "shield",
+          "title": "Specified for your site",
+          "text": "Frame and glass are chosen based on span, structural condition and how the area is used."
         }
       ]
     },
     {
       "type": "service-cards",
-      "eyebrow": "Who it is for",
-      "title": "Homes, shophouses and projects",
-      "intro": "Choose your use case to see typical construction and key considerations.",
+      "eyebrow": "Services",
+      "title": "Glass canopies for different needs",
+      "intro": "Choose what you need to see the construction considerations and glass options.",
       "items": [
         {
           "icon": "home",
           "title": "Glass canopy for homes",
-          "text": "Terraces, entrances, drying areas and back yards with a neat hollow frame.",
+          "text": "For terraces, entrances, back gardens and drying areas.",
           "href": "service-home",
           "links": []
         },
         {
           "icon": "car",
           "title": "Glass carport canopy",
-          "text": "Wide spans for one or two cars, with front posts and a gutter.",
+          "text": "Shelters parking for one or two cars while keeping an open feel.",
           "href": "service-carport",
           "links": []
         },
         {
           "icon": "store",
-          "title": "Shophouses & buildings",
-          "text": "Shophouse fronts, offices, schools and clinics, with drawings and specifications for contractors.",
+          "title": "Glass canopy for shophouses & buildings",
+          "text": "For entrances, facades, offices, schools, clinics and contractor projects.",
           "href": "service-commercial",
           "links": []
         }
@@ -79,7 +84,9 @@
     },
     {
       "type": "accordion-media",
-      "title": "Parts of a hollow-frame glass canopy",
+      "eyebrow": "Construction",
+      "title": "Know the parts of a glass canopy",
+      "intro": "Every part has a job. So don't compare quotes on looks or the size of the main steel alone; check the full specification.",
       "tone": "light",
       "imageSide": "right",
       "image": "visual/visual-detail.jpg",
@@ -89,112 +96,106 @@
       "items": [
         {
           "title": "Wall beam",
-          "text": "A hollow section bolted to the wall or column that carries the back of the canopy."
+          "text": "The steel bar bolted to the wall or column. It holds the back of the canopy."
         },
         {
           "title": "Rafters",
-          "text": "Sloping hollow members from the wall to the front; their spacing sets the width of each glass panel."
+          "text": "Steel bars running from the wall to the front. The gap between them sets the size of each glass panel."
         },
         {
           "title": "Purlins",
-          "text": "Cross members that lock the rafters together and help support the glass."
+          "text": "Cross bars that tie the rafters together, keep the frame rigid and help carry the glass."
         },
         {
           "title": "Front beam & posts",
-          "text": "Carry the front edge. Without posts, the front beam can hang from tie rods anchored to the wall."
+          "text": "Hold the front edge. Without posts, the front beam can be held by tie rods to the wall."
         },
         {
-          "title": "Glass panels",
-          "text": "Tempered or laminated glass laid on the frame with rubber strips and sealant."
+          "title": "Glass panels, rubber & sealant",
+          "text": "Glass sits on rubber strips and the joints are sealed so water doesn't seep through."
         },
         {
           "title": "Finish & gutter",
-          "text": "Anti-rust primer and a top coat; the slope and a gutter carry rainwater away."
+          "text": "The frame gets an anti-rust coating. The slope and gutter send rainwater where it should go."
         }
-      ],
-      "eyebrow": "How it is built",
-      "intro": "So you can compare quotes fairly: these are the parts that decide strength and price."
+      ]
     },
     {
       "type": "table",
-      "title": "Common options on the market",
-      "columns": ["Component", "Common market options"],
+      "eyebrow": "Materials",
+      "title": "Material options",
+      "columns": ["Part", "Common market options"],
       "rows": [
-        ["Hollow size", "4×4, 4×6, 4×8, 5×10 cm"],
-        ["Glass", "Tempered 8–10 mm · Laminated 5+5 / 6+6 mm"],
-        ["Glass colour", "Clear, tinted (smoke), frosted (sandblast)"],
-        ["Frame finish", "Primer + steel paint, or powder coating"],
-        ["Front support", "Hollow posts, or tie rods to the wall"]
+        ["Hollow steel size", "4×4, 4×6, 4×8, 5×10 cm"],
+        ["Glass type", "Tempered or laminated"],
+        ["Glass tint", "Clear, dark (smoke), or frosted (sandblast)"],
+        ["Frame finish", "Steel paint or powder coating"],
+        ["Front support", "Steel posts, or tie rods to the wall"]
       ],
-      "note": "Common market options, not a fixed Kanopikaca specification. Final sizes are set after the survey and span calculation.",
-      "eyebrow": "Materials"
+      "note": "These figures and options are not a fixed size for every project. Final sizes are set after measuring and reviewing the site."
     },
     {
       "type": "steps",
       "eyebrow": "How we work",
-      "title": "From site survey to handover",
+      "title": "Our process",
       "items": [
         {
-          "title": "Survey & measure",
-          "text": "We check the wall, the span and how rainwater will drain."
+          "title": "Site survey",
+          "text": "We measure and check the condition of the walls or columns, and where rainwater will run."
         },
         {
-          "title": "Drawing & quote",
-          "text": "A shop drawing, hollow sizes, glass type and an itemised price."
+          "title": "Design & quote",
+          "text": "You receive drawings, frame sizes, glass type and a breakdown of the work to review."
         },
         {
-          "title": "Fabrication",
-          "text": "Hollow sections are cut, welded and painted in our workshop."
+          "title": "Production",
+          "text": "The frame is cut, welded and finished in our workshop."
         },
         {
           "title": "Installation",
-          "text": "The frame and glass are installed on site."
+          "text": "Our team installs the frame and glass on site."
         },
         {
-          "title": "Handover",
-          "text": "We check sealant and slope together and explain basic care."
+          "title": "Final check",
+          "text": "We inspect the finished work together before handover."
         }
       ]
     },
     {
       "type": "faq",
+      "eyebrow": "FAQ",
       "title": "Frequently asked questions",
       "items": [
         {
-          "q": "Is tempered or laminated glass better?",
-          "a": "Tempered glass is stronger against impact and breaks into small granules. Laminated glass has two layers bonded with a film, so the pieces stay in place if it cracks. Many designers prefer laminated over walkways; we match the choice to the span and your budget."
-        },
-        {
-          "q": "Can a hollow steel frame rust?",
-          "a": "Hollow steel can rust if the paint is damaged or water sits on it. That is why the frame gets an anti-rust primer before the top coat, welds are cleaned up and the canopy is sloped so water does not pool. Paint scratches should be touched up quickly."
-        },
-        {
-          "q": "How long does it take?",
-          "a": "It depends on the size and the production queue. We state the fabrication and installation schedule in the quote after the survey."
+          "q": "Tempered or laminated glass?",
+          "a": "Tempered glass breaks into small pieces, while laminated glass holds the fragments on its film layer so they don't fall straight away. The choice depends on where the canopy sits, its span and what is underneath."
         },
         {
           "q": "Does a glass canopy need posts?",
-          "a": "Not always. A shallow canopy can hang from tie rods anchored to the wall, as long as the wall or column is strong enough. Deep spans such as carports usually need front posts."
+          "a": "Not always. A suspended system with tie rods can be considered if the span and supporting structure allow it. Deeper canopies may need front posts."
+        },
+        {
+          "q": "How long does it take?",
+          "a": "It depends on size, specification, site conditions and the production queue. We include the schedule in the quote after the survey."
         }
-      ],
-      "eyebrow": "FAQ"
+      ]
     },
     {
       "type": "latest-posts",
       "eyebrow": "Articles",
-      "title": "Glass canopy guides",
+      "title": "Guides before you install a glass canopy",
       "limit": 3,
       "cta": {
-        "label": "All articles",
+        "label": "See all articles",
         "href": "articles"
       }
     },
     {
       "type": "cta",
       "title": "Planning a glass canopy?",
-      "text": "Send photos of the site and rough measurements on WhatsApp. We will help you work out the frame and glass you need.",
+      "text": "Send photos of the area, rough length and width, and the project location on WhatsApp. The Kanopikaca team will review your initial needs and the next survey steps.",
       "button": {
-        "label": "Chat on WhatsApp",
+        "label": "Chat on WhatsApp now",
         "href": "#whatsapp"
       },
       "tone": "brand"

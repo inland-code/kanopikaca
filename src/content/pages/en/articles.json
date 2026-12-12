@@ -5,12 +5,12 @@
   "slugVerified": true,
   "contentStatus": "draft",
   "seo": {
-    "title": "Glass Canopy Articles: Guides, Materials & Costs",
-    "description": "Guides on hollow-frame glass canopies: choosing tempered or laminated glass, hollow steel sizes, maintenance and how to read a price quote."
+    "title": "Glass Canopy Articles: Choosing & Care Guides",
+    "description": "Glass canopy guides for homes and buildings: tempered or laminated glass, hollow steel sizes, roofing material comparisons and maintenance."
   },
   "hero": {
-    "title": "Kanopikaca articles",
-    "body": "Practical guides on hollow-frame glass canopies for homeowners and contractors.",
+    "title": "Glass Canopy Articles and Guides",
+    "body": "Choosing a glass canopy isn't just about looks. Glass type, frame size, building condition and maintenance are worth understanding before installation. Find practical guides to help you plan your glass canopy project.",
     "image": "visual/visual-ruko.jpg",
     "imageAlt": "Illustration of a glass canopy on hollow steel cantilever brackets along a row of shophouses",
     "ctas": [
@@ -21,6 +21,54 @@
       }
     ]
   },
-  "sections": [],
-  "updatedAt": "2026-12-12"
+  "sections": [
+    {
+      "type": "service-cards",
+      "eyebrow": "Guides",
+      "title": "Guides to materials & care",
+      "intro": "Articles give you a starting point. Frame sizes and glass specifications still need to suit the span, structural condition and how the area is used.",
+      "items": [
+        {
+          "icon": "shield",
+          "title": "Tempered or laminated glass",
+          "text": "Understand how the two glass types differ and behave when they break.",
+          "href": "post-glass-type",
+          "links": []
+        },
+        {
+          "icon": "sparkle",
+          "title": "Glass vs Alderon vs polycarbonate",
+          "text": "Compare looks, light, rain noise, weight and maintenance.",
+          "href": "post-compare",
+          "links": []
+        },
+        {
+          "icon": "ruler",
+          "title": "Hollow steel sizes",
+          "text": "The roles of the wall beam, rafters, purlins and posts.",
+          "href": "post-hollow-size",
+          "links": []
+        },
+        {
+          "icon": "check",
+          "title": "Glass canopy maintenance",
+          "text": "Cleaning glass, checking sealant and gutters, and spotting early rust.",
+          "href": "post-care",
+          "links": []
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Still unsure about the glass or frame?",
+      "text": "Send site photos and rough measurements on WhatsApp for an initial consultation.",
+      "button": {
+        "label": "Chat on WhatsApp now",
+        "href": "#whatsapp"
+      },
+      "tone": "brand"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "breadcrumb": "Articles"
 }
