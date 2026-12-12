@@ -11,9 +11,8 @@
   "hero": {
     "title": "Kanopi kaca rangka hollow, dibuat di workshop sendiri",
     "body": "Untuk carport, teras, dan pintu masuk rumah sampai muka ruko dan kantor. Rangka besi hollow difabrikasi dan dicat di workshop, lalu dipasang bersama kacanya di lokasi Anda.",
-    "image": "ilustrasi/rumah-terang.png",
-    "imageDark": "ilustrasi/rumah-gelap.png",
-    "imageAlt": "Ilustrasi 3D kanopi kaca rangka besi hollow di depan rumah",
+    "image": "visual/visual-rumah.jpg",
+    "imageAlt": "Ilustrasi kanopi kaca rangka besi hollow dengan besi tarik di teras rumah",
     "ctas": [
       {
         "label": "Minta survei via WhatsApp",
@@ -83,9 +82,9 @@
       "title": "Bagian-bagian kanopi kaca rangka hollow",
       "tone": "light",
       "imageSide": "right",
-      "image": "ilustrasi/detail-terang.png",
-      "imageDark": "ilustrasi/detail-gelap.png",
-      "imageAlt": "Ilustrasi 3D detail kasau, gording, kaca, dan talang kanopi",
+      "image": "visual/visual-detail.jpg",
+      "imageDark": "visual/visual-detail-malam.jpg",
+      "imageAlt": "Ilustrasi detail rangka hollow, besi tarik, dan pelat dinding kanopi kaca",
       "numbered": true,
       "items": [
         {

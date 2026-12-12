@@ -11,9 +11,8 @@
   "hero": {
     "title": "Hollow-frame glass canopies, built in our own workshop",
     "body": "For carports, terraces and entrances through to shophouse and office fronts. The hollow steel frame is fabricated and painted in our workshop, then installed with the glass at your site.",
-    "image": "ilustrasi/rumah-terang.png",
-    "imageDark": "ilustrasi/rumah-gelap.png",
-    "imageAlt": "3D illustration of a hollow steel frame glass canopy in front of a house",
+    "image": "visual/visual-rumah.jpg",
+    "imageAlt": "Illustration of a hollow steel glass canopy with tie rods over a house terrace",
     "ctas": [
       {
         "label": "Request a survey on WhatsApp",
@@ -83,9 +82,9 @@
       "title": "Parts of a hollow-frame glass canopy",
       "tone": "light",
       "imageSide": "right",
-      "image": "ilustrasi/detail-terang.png",
-      "imageDark": "ilustrasi/detail-gelap.png",
-      "imageAlt": "3D close-up of rafters, purlins, glass and gutter of a canopy",
+      "image": "visual/visual-detail.jpg",
+      "imageDark": "visual/visual-detail-malam.jpg",
+      "imageAlt": "Illustration of a canopy detail: hollow steel frame, tie rod, and wall plate",
       "numbered": true,
       "items": [
         {

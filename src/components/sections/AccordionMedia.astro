@@ -1,6 +1,7 @@
 ---
 import { Picture } from 'astro:assets';
 import Icon from '@/components/icons/Icon.astro';
+import IllustrationLabel from '@/components/IllustrationLabel.astro';
 import SectionHeading from './SectionHeading.astro';
 import type { Section } from '@/content.config';
 import type { Locale } from '@/i18n/config';
@@ -79,5 +80,6 @@ const group = `acc-${index}`;
         class:list={['absolute inset-0 hidden size-full dark:block', fit]}
       />
     )}
+    <IllustrationLabel image={image} locale={locale} />
   </div>
 </section>

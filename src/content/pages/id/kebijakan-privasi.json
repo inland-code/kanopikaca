@@ -11,9 +11,9 @@
   "hero": {
     "title": "Kebijakan privasi",
     "body": "Halaman ini menjelaskan data apa yang kami terima melalui situs ini dan bagaimana kami menggunakannya.",
-    "image": "ilustrasi/detail-terang.png",
-    "imageDark": "ilustrasi/detail-gelap.png",
-    "imageAlt": "Ilustrasi 3D detail kanopi kaca",
+    "image": "visual/visual-detail.jpg",
+    "imageDark": "visual/visual-detail-malam.jpg",
+    "imageAlt": "Ilustrasi detail rangka hollow, besi tarik, dan pelat dinding kanopi kaca",
     "ctas": []
   },
   "sections": [

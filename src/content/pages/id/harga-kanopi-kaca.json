@@ -11,9 +11,9 @@
   "hero": {
     "title": "Harga kanopi kaca rangka hollow",
     "body": "Gambaran kisaran harga pasar per meter persegi dan faktor yang memengaruhinya, supaya Anda bisa menyusun anggaran dan membandingkan penawaran dengan adil.",
-    "image": "ilustrasi/detail-terang.png",
-    "imageDark": "ilustrasi/detail-gelap.png",
-    "imageAlt": "Ilustrasi 3D detail rangka dan kaca kanopi",
+    "image": "visual/visual-detail.jpg",
+    "imageDark": "visual/visual-detail-malam.jpg",
+    "imageAlt": "Ilustrasi detail rangka hollow, besi tarik, dan pelat dinding kanopi kaca",
     "ctas": [
       {
         "label": "Minta penawaran via WhatsApp",

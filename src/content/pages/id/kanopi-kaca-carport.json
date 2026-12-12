@@ -11,9 +11,8 @@
   "hero": {
     "title": "Kanopi kaca carport",
     "body": "Mobil terlindung dari hujan dan panas, sementara carport tetap terang. Bentang carport lebih dalam dari teras biasa, jadi ukuran rangka dan tiang perlu dihitung dengan cermat.",
-    "image": "ilustrasi/carport-terang.png",
-    "imageDark": "ilustrasi/carport-gelap.png",
-    "imageAlt": "Ilustrasi 3D kanopi kaca carport dengan mobil di bawahnya",
+    "image": "visual/visual-carport.jpg",
+    "imageAlt": "Ilustrasi kanopi kaca carport rangka besi hollow dengan dua tiang dan mobil di bawahnya",
     "ctas": [
       {
         "label": "Konsultasi via WhatsApp",
@@ -33,9 +32,8 @@
       "title": "Konstruksi carport bentang lebar",
       "tone": "light",
       "imageSide": "right",
-      "image": "ilustrasi/carport-terang.png",
-      "imageDark": "ilustrasi/carport-gelap.png",
-      "imageAlt": "Ilustrasi 3D rangka kanopi kaca carport",
+      "image": "visual/visual-carport.jpg",
+      "imageAlt": "Ilustrasi kanopi kaca carport rangka besi hollow dengan dua tiang dan mobil di bawahnya",
       "numbered": true,
       "items": [
         {
@@ -62,9 +60,9 @@
       "title": "Pertimbangan khusus carport",
       "tone": "light",
       "imageSide": "left",
-      "image": "ilustrasi/detail-terang.png",
-      "imageDark": "ilustrasi/detail-gelap.png",
-      "imageAlt": "Ilustrasi 3D detail talang dan rangka carport",
+      "image": "visual/visual-detail.jpg",
+      "imageDark": "visual/visual-detail-malam.jpg",
+      "imageAlt": "Ilustrasi detail rangka hollow, besi tarik, dan pelat dinding kanopi kaca",
       "numbered": false,
       "items": [
         {

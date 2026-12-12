@@ -1,0 +1,19 @@
+---
+import type { Locale } from '@/i18n/config';
+import { needsIllustrationLabel } from '@/lib/media';
+
+interface Props {
+  image: string;
+  locale: Locale;
+}
+const { image, locale } = Astro.props;
+---
+
+{needsIllustrationLabel(image) && (
+  <span
+    data-label="ilustrasi"
+    class="pointer-events-none absolute bottom-3 left-3 z-10 rounded-full bg-graphite-900/75 px-2.5 py-1 text-xs font-semibold text-white backdrop-blur-sm"
+  >
+    {locale === 'en' ? 'Illustration' : 'Ilustrasi'}
+  </span>
+)}

@@ -11,9 +11,8 @@
   "hero": {
     "title": "Kanopikaca articles",
     "body": "Practical guides on hollow-frame glass canopies for homeowners and contractors.",
-    "image": "ilustrasi/ruko-terang.png",
-    "imageDark": "ilustrasi/ruko-gelap.png",
-    "imageAlt": "3D illustration of a shophouse glass canopy",
+    "image": "visual/visual-ruko.jpg",
+    "imageAlt": "Illustration of a glass canopy on hollow steel cantilever brackets along a row of shophouses",
     "ctas": [
       {
         "label": "Ask on WhatsApp",

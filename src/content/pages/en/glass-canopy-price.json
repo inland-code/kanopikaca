@@ -11,9 +11,9 @@
   "hero": {
     "title": "Hollow-frame glass canopy prices",
     "body": "An overview of market price ranges per square metre and what drives them, so you can set a budget and compare quotes fairly.",
-    "image": "ilustrasi/detail-terang.png",
-    "imageDark": "ilustrasi/detail-gelap.png",
-    "imageAlt": "3D close-up of a canopy frame and glass",
+    "image": "visual/visual-detail.jpg",
+    "imageDark": "visual/visual-detail-malam.jpg",
+    "imageAlt": "Illustration of a canopy detail: hollow steel frame, tie rod, and wall plate",
     "ctas": [
       {
         "label": "Request a quote on WhatsApp",

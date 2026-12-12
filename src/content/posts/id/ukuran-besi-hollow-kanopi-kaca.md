@@ -7,8 +7,8 @@ seo:
   description: "Mengenal ukuran besi hollow yang umum untuk kanopi kaca: balok dinding, kasau, gording, dan tiang, serta faktor bentang dan tebal besi yang menentukan pilihannya."
 excerpt: "Ukuran hollow menentukan kekuatan dan harga kanopi kaca. Ini ukuran yang umum dipakai di pasar dan faktor yang membuat ukuran final berbeda di tiap lokasi."
 category: panduan
-image: ilustrasi/carport-terang.png
-imageAlt: "Ilustrasi 3D rangka besi hollow kanopi kaca carport dengan tiang depan"
+image: visual/visual-carport.jpg
+imageAlt: "Ilustrasi kanopi kaca carport rangka besi hollow dengan dua tiang dan mobil di bawahnya"
 publishedAt: 2026-12-12
 faq:
   - q: "Apakah hollow 4×4 cukup untuk kanopi kaca?"

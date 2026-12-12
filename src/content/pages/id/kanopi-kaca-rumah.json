@@ -11,9 +11,8 @@
   "hero": {
     "title": "Kanopi kaca untuk rumah",
     "body": "Teras dan pintu masuk tetap terang, terlindung dari hujan, dan tampak rapi. Rangka besi hollow dibuat sesuai ukuran rumah Anda di workshop kami, lalu dipasang bersama kacanya.",
-    "image": "ilustrasi/rumah-terang.png",
-    "imageDark": "ilustrasi/rumah-gelap.png",
-    "imageAlt": "Ilustrasi 3D kanopi kaca di teras rumah",
+    "image": "visual/visual-rumah.jpg",
+    "imageAlt": "Ilustrasi kanopi kaca rangka besi hollow dengan besi tarik di teras rumah",
     "ctas": [
       {
         "label": "Konsultasi via WhatsApp",
@@ -33,9 +32,8 @@
       "title": "Konstruksi yang umum untuk rumah",
       "tone": "light",
       "imageSide": "right",
-      "image": "ilustrasi/rumah-terang.png",
-      "imageDark": "ilustrasi/rumah-gelap.png",
-      "imageAlt": "Ilustrasi 3D rangka kanopi kaca rumah",
+      "image": "visual/visual-rumah.jpg",
+      "imageAlt": "Ilustrasi kanopi kaca rangka besi hollow dengan besi tarik di teras rumah",
       "numbered": true,
       "items": [
         {
@@ -62,9 +60,9 @@
       "title": "Hal yang perlu dipertimbangkan",
       "tone": "light",
       "imageSide": "left",
-      "image": "ilustrasi/detail-terang.png",
-      "imageDark": "ilustrasi/detail-gelap.png",
-      "imageAlt": "Ilustrasi 3D detail kaca dan talang kanopi",
+      "image": "visual/visual-detail.jpg",
+      "imageDark": "visual/visual-detail-malam.jpg",
+      "imageAlt": "Ilustrasi detail rangka hollow, besi tarik, dan pelat dinding kanopi kaca",
       "numbered": false,
       "items": [
         {

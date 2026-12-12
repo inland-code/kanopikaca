@@ -11,9 +11,9 @@
   "hero": {
     "title": "Privacy policy",
     "body": "This page explains what data we receive through this website and how we use it.",
-    "image": "ilustrasi/detail-terang.png",
-    "imageDark": "ilustrasi/detail-gelap.png",
-    "imageAlt": "3D close-up of a glass canopy",
+    "image": "visual/visual-detail.jpg",
+    "imageDark": "visual/visual-detail-malam.jpg",
+    "imageAlt": "Illustration of a canopy detail: hollow steel frame, tie rod, and wall plate",
     "ctas": []
   },
   "sections": [

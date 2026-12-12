@@ -11,9 +11,8 @@
   "hero": {
     "title": "Glass carport canopy",
     "body": "Your car stays out of the rain and sun while the carport stays bright. Carports are deeper than ordinary terraces, so frame and post sizes must be calculated carefully.",
-    "image": "ilustrasi/carport-terang.png",
-    "imageDark": "ilustrasi/carport-gelap.png",
-    "imageAlt": "3D illustration of a glass carport canopy with a car underneath",
+    "image": "visual/visual-carport.jpg",
+    "imageAlt": "Illustration of a hollow steel glass carport canopy on two columns with a car underneath",
     "ctas": [
       {
         "label": "Ask on WhatsApp",
@@ -33,9 +32,8 @@
       "title": "Wide-span carport construction",
       "tone": "light",
       "imageSide": "right",
-      "image": "ilustrasi/carport-terang.png",
-      "imageDark": "ilustrasi/carport-gelap.png",
-      "imageAlt": "3D illustration of a carport glass canopy frame",
+      "image": "visual/visual-carport.jpg",
+      "imageAlt": "Illustration of a hollow steel glass carport canopy on two columns with a car underneath",
       "numbered": true,
       "items": [
         {
@@ -62,9 +60,9 @@
       "title": "Carport-specific considerations",
       "tone": "light",
       "imageSide": "left",
-      "image": "ilustrasi/detail-terang.png",
-      "imageDark": "ilustrasi/detail-gelap.png",
-      "imageAlt": "3D close-up of a carport gutter and frame",
+      "image": "visual/visual-detail.jpg",
+      "imageDark": "visual/visual-detail-malam.jpg",
+      "imageAlt": "Illustration of a canopy detail: hollow steel frame, tie rod, and wall plate",
       "numbered": false,
       "items": [
         {

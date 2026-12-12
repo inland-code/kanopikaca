@@ -7,8 +7,8 @@ seo:
   description: "Perbedaan kaca tempered dan laminated untuk kanopi: kekuatan, cara pecah, tebal yang umum, harga, dan kapan sebaiknya memilih masing-masing jenis kaca."
 excerpt: "Dua-duanya kaca pengaman, tapi perilakunya saat pecah sangat berbeda. Ini perbandingan tempered dan laminated untuk kanopi rumah, carport, dan ruko."
 category: material
-image: ilustrasi/detail-terang.png
-imageAlt: "Ilustrasi 3D panel kaca di atas rangka hollow kanopi"
+image: visual/visual-detail.jpg
+imageAlt: "Ilustrasi detail rangka hollow, besi tarik, dan pelat dinding kanopi kaca"
 publishedAt: 2026-12-12
 faq:
   - q: "Mana yang lebih kuat, tempered atau laminated?"
