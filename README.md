@@ -1,2 +1,0 @@
-# jurulas.id
-jurulas.id
