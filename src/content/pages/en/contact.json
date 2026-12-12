@@ -1,0 +1,36 @@
+{
+  "translationKey": "contact",
+  "slug": "contact",
+  "template": "contact",
+  "slugVerified": true,
+  "contentStatus": "draft",
+  "seo": {
+    "title": "Contact Kanopikaca – Glass Canopy Enquiries on WhatsApp",
+    "description": "Contact Kanopikaca about hollow-frame glass canopies in Greater Jakarta. Send site photos and measurements via WhatsApp, the form, phone or email."
+  },
+  "hero": {
+    "title": "Contact Kanopikaca",
+    "body": "Send site photos and rough measurements, or fill in the form below. We will reply on WhatsApp.",
+    "image": "ilustrasi/carport-terang.png",
+    "imageDark": "ilustrasi/carport-gelap.png",
+    "imageAlt": "3D illustration of a glass carport canopy",
+    "ctas": [
+      {
+        "label": "Chat on WhatsApp",
+        "href": "#whatsapp",
+        "variant": "whatsapp"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "contact",
+      "infoTitle": "Contact details",
+      "socialTitle": "Inland group social media",
+      "socialText": "Follow the latest from the Inland group:",
+      "formTitle": "Contact form",
+      "formText": "Fill in this form; WhatsApp will open with your message ready to send."
+    }
+  ],
+  "updatedAt": "2026-12-12"
+}

@@ -1,0 +1,117 @@
+{
+  "translationKey": "about",
+  "slug": "tentang-kanopikaca",
+  "template": "about",
+  "slugVerified": true,
+  "contentStatus": "draft",
+  "seo": {
+    "title": "Tentang Kanopikaca – Spesialis Kanopi Kaca Hollow",
+    "description": "Kanopikaca adalah brand spesialis fabrikasi dan pemasangan kanopi kaca rangka besi hollow dari grup Inland, dengan workshop sendiri untuk membuat rangka."
+  },
+  "hero": {
+    "title": "Tentang Kanopikaca",
+    "body": "Kanopikaca berfokus pada satu hal: kanopi kaca rangka besi hollow. Rangka dibuat di workshop sendiri, lalu dipasang bersama kacanya di rumah, ruko, dan gedung pelanggan.",
+    "image": "ilustrasi/rumah-terang.png",
+    "imageDark": "ilustrasi/rumah-gelap.png",
+    "imageAlt": "Ilustrasi 3D kanopi kaca rangka hollow",
+    "ctas": [
+      {
+        "label": "Hubungi kami",
+        "href": "#whatsapp",
+        "variant": "whatsapp"
+      },
+      {
+        "label": "Lihat layanan",
+        "href": "service-home",
+        "variant": "outline"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "accordion-media",
+      "title": "Kenapa fokus pada kanopi kaca",
+      "tone": "light",
+      "imageSide": "right",
+      "image": "ilustrasi/detail-terang.png",
+      "imageDark": "ilustrasi/detail-gelap.png",
+      "imageAlt": "Ilustrasi 3D detail rangka kanopi",
+      "numbered": true,
+      "items": [
+        {
+          "title": "Workshop sendiri",
+          "text": "Pemotongan, pengelasan, dan pengecatan rangka dilakukan di workshop kami, sehingga ukuran dan kerapian bisa dikontrol sebelum dikirim."
+        },
+        {
+          "title": "Satu jenis pekerjaan, ditekuni",
+          "text": "Dengan fokus pada kanopi kaca, detail seperti kemiringan, karet, sealant, dan talang menjadi kebiasaan kerja, bukan tambahan."
+        },
+        {
+          "title": "Gambar kerja sebelum produksi",
+          "text": "Pelanggan dan kontraktor melihat ukuran hollow, pembagian kaca, dan posisi tiang sebelum besi dipotong."
+        }
+      ],
+      "eyebrow": "Cara kami bekerja"
+    },
+    {
+      "type": "steps",
+      "eyebrow": "Cara kerja",
+      "title": "Dari survei sampai serah terima",
+      "items": [
+        {
+          "title": "Survei & ukur",
+          "text": "Cek dinding, bentang, dan aliran air di lokasi."
+        },
+        {
+          "title": "Gambar & penawaran",
+          "text": "Gambar kerja, ukuran hollow, jenis kaca, dan harga rinci."
+        },
+        {
+          "title": "Fabrikasi",
+          "text": "Hollow dipotong, dilas, dan dicat di workshop."
+        },
+        {
+          "title": "Pemasangan",
+          "text": "Rangka dan kaca dipasang di lokasi."
+        },
+        {
+          "title": "Serah terima",
+          "text": "Cek sealant, kemiringan, dan panduan perawatan."
+        }
+      ]
+    },
+    {
+      "type": "service-cards",
+      "eyebrow": "Grup Inland",
+      "title": "Bagian dari grup Inland",
+      "intro": "Kanopikaca adalah brand spesialis di dalam grup Inland.",
+      "items": [
+        {
+          "icon": "contractor",
+          "title": "Inland",
+          "text": "Jasa arsitek, kontraktor bangun dan renovasi rumah, serta perawatan gedung.",
+          "href": "https://inland.co.id/",
+          "links": []
+        },
+        {
+          "icon": "rope",
+          "title": "Rope Access Center",
+          "text": "Pelatihan dan jasa akses tali untuk pekerjaan di ketinggian.",
+          "href": "https://ropeaccesscenter.id/",
+          "links": []
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Mari bicarakan kanopi Anda",
+      "text": "Ceritakan kebutuhan Anda lewat WhatsApp.",
+      "button": {
+        "label": "Chat WhatsApp",
+        "href": "#whatsapp"
+      },
+      "tone": "brand"
+    }
+  ],
+  "updatedAt": "2026-12-12"
+}

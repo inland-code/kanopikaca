@@ -1,0 +1,169 @@
+{
+  "translationKey": "service-carport",
+  "slug": "glass-carport-canopy",
+  "template": "service",
+  "slugVerified": true,
+  "contentStatus": "draft",
+  "seo": {
+    "title": "Glass Carport Canopy, Hollow Steel Frame | Kanopikaca",
+    "description": "Glass carport canopies with a hollow steel frame and front posts for one or two cars. Learn about wide-span construction, glass choices and typical cost ranges."
+  },
+  "hero": {
+    "title": "Glass carport canopy",
+    "body": "Your car stays out of the rain and sun while the carport stays bright. Carports are deeper than ordinary terraces, so frame and post sizes must be calculated carefully.",
+    "image": "ilustrasi/carport-terang.png",
+    "imageDark": "ilustrasi/carport-gelap.png",
+    "imageAlt": "3D illustration of a glass carport canopy with a car underneath",
+    "ctas": [
+      {
+        "label": "Ask on WhatsApp",
+        "href": "#whatsapp",
+        "variant": "whatsapp"
+      },
+      {
+        "label": "Price ranges",
+        "href": "price",
+        "variant": "outline"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "accordion-media",
+      "title": "Wide-span carport construction",
+      "tone": "light",
+      "imageSide": "right",
+      "image": "ilustrasi/carport-terang.png",
+      "imageDark": "ilustrasi/carport-gelap.png",
+      "imageAlt": "3D illustration of a carport glass canopy frame",
+      "numbered": true,
+      "items": [
+        {
+          "title": "Front posts",
+          "text": "A carport 5 m deep or more usually has two or three hollow posts along the front."
+        },
+        {
+          "title": "Closer rafters and purlins",
+          "text": "More glass means more weight, so rafter spacing and the number of purlins are adjusted."
+        },
+        {
+          "title": "Larger hollow sections",
+          "text": "Front beams and rafters are commonly 5×10 cm or sized from the span."
+        },
+        {
+          "title": "Gutter and downpipe",
+          "text": "A carport-wide roof collects a lot of water; a gutter and downpipe stop it falling in front of the door."
+        }
+      ],
+      "eyebrow": "Construction"
+    },
+    {
+      "type": "accordion-media",
+      "title": "Carport-specific considerations",
+      "tone": "light",
+      "imageSide": "left",
+      "image": "ilustrasi/detail-terang.png",
+      "imageDark": "ilustrasi/detail-gelap.png",
+      "imageAlt": "3D close-up of a carport gutter and frame",
+      "numbered": false,
+      "items": [
+        {
+          "title": "Room to open car doors",
+          "text": "Posts are placed so they do not get in the way of doors or the driveway."
+        },
+        {
+          "title": "Laminated glass over cars",
+          "text": "If it cracks, laminated glass stays bonded to its film, which is safer over a parking area."
+        },
+        {
+          "title": "Midday heat",
+          "text": "Tinted glass or a film helps keep the car cooler."
+        },
+        {
+          "title": "Wall strength",
+          "text": "The wall or columns that carry the beam are checked during the survey."
+        }
+      ],
+      "eyebrow": "Considerations"
+    },
+    {
+      "type": "table",
+      "title": "Cost range for a glass carport canopy",
+      "columns": ["Specification", "Range per m² (installed)"],
+      "rows": [
+        ["8 mm clear tempered + 4×8 hollow", "IDR 1.2 – 1.7 million"],
+        ["10 mm tempered + 5×10 hollow", "IDR 1.5 – 2.0 million"],
+        ["5+5 mm laminated + 4×8 hollow", "IDR 1.7 – 2.2 million"],
+        ["6+6 mm laminated + 5×10 hollow", "IDR 2.0 – 2.8 million"]
+      ],
+      "note": "Greater Jakarta market range for 2026 based on prices published by several suppliers, not a Kanopikaca quote. A firm price is given after the site survey.",
+      "eyebrow": "Cost",
+      "intro": "Carports usually need larger hollow sections, so they tend to sit at the upper end of the range."
+    },
+    {
+      "type": "steps",
+      "eyebrow": "How we work",
+      "title": "From site survey to handover",
+      "items": [
+        {
+          "title": "Survey & measure",
+          "text": "We check the wall, the span and how rainwater will drain."
+        },
+        {
+          "title": "Drawing & quote",
+          "text": "A shop drawing, hollow sizes, glass type and an itemised price."
+        },
+        {
+          "title": "Fabrication",
+          "text": "Hollow sections are cut, welded and painted in our workshop."
+        },
+        {
+          "title": "Installation",
+          "text": "The frame and glass are installed on site."
+        },
+        {
+          "title": "Handover",
+          "text": "We check sealant and slope together and explain basic care."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions about glass carport canopies",
+      "items": [
+        {
+          "q": "Is tempered or laminated glass better?",
+          "a": "Tempered glass is stronger against impact and breaks into small granules. Laminated glass has two layers bonded with a film, so the pieces stay in place if it cracks. Many designers prefer laminated over walkways; we match the choice to the span and your budget."
+        },
+        {
+          "q": "Can a hollow steel frame rust?",
+          "a": "Hollow steel can rust if the paint is damaged or water sits on it. That is why the frame gets an anti-rust primer before the top coat, welds are cleaned up and the canopy is sloped so water does not pool. Paint scratches should be touched up quickly."
+        },
+        {
+          "q": "How long does it take?",
+          "a": "It depends on the size and the production queue. We state the fabrication and installation schedule in the quote after the survey."
+        },
+        {
+          "q": "Does a glass canopy need posts?",
+          "a": "Not always. A shallow canopy can hang from tie rods anchored to the wall, as long as the wall or column is strong enough. Deep spans such as carports usually need front posts."
+        },
+        {
+          "q": "How big is a canopy for two cars?",
+          "a": "As a guide, a two-car carport is usually 5–6 m wide and 5–5.5 m deep. The final size follows your plot."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Ready to plan a glass carport?",
+      "text": "Send photos of the carport and the plot size on WhatsApp.",
+      "button": {
+        "label": "Chat on WhatsApp",
+        "href": "#whatsapp"
+      },
+      "tone": "brand"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "relatedPosts": []
+}

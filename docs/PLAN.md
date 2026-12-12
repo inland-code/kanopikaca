@@ -1,0 +1,49 @@
+# Rencana & riwayat keputusan — kanopikaca.id
+
+Rancangan lengkap: [`docs/superpowers/specs/2026-12-12-situs-kanopikaca-design.md`](superpowers/specs/2026-12-12-situs-kanopikaca-design.md) ·
+rencana kerja: [`docs/superpowers/plans/2026-12-12-situs-kanopikaca.md`](superpowers/plans/2026-12-12-situs-kanopikaca.md).
+
+## Keputusan pemilik
+
+1. Kanopikaca adalah brand tersendiri (fabrikasi & pemasangan kanopi kaca), bukan sub-layanan Inland. Tetap **satu
+   grup** dengan Inland dan Rope Access Center, saling menautkan.
+2. Domain `kanopikaca.id`, mulai dari nol.
+3. Pelanggan: pemilik rumah dan kontraktor (rumah tinggal dan gedung).
+4. Kontak & alamat memakai data Inland dulu.
+5. Logo "garis atap": panel kaca miring bergradasi biru gelap (kiri) → biru terang (kanan) di atas tulisan
+   `kanopi` (Inter Light) + `kaca` (Inter Bold), tanpa tagline. Panduan: `docs/brand/panduan-logo.html`.
+6. Warna: Grafit Kanopi `#1E2A35`, Biru Kaca Tua `#18598A`, Biru Kaca `#4FA2D2`, Biru Kaca Muda `#BDE6F8`,
+   Putih Kabut `#F4F8FB`. Font Inter.
+7. Tampilan mengikuti mockup Beranda v2; mode terang & gelap; dua bahasa (ID/EN).
+8. Ilustrasi 3D kanopi kaca rangka hollow sebagai gambar sampai foto asli tersedia.
+9. Fokus tahap pertama: rangka besi hollow.
+10. Workshop fabrikasi milik sendiri.
+
+## Status
+
+| Fase                                                                   | Status              |
+| ---------------------------------------------------------------------- | ------------------- |
+| Logo & panduan merek                                                   | ✅                  |
+| Kerangka situs dari Inland, identitas merek, Worker                    | ✅ (PR #2)          |
+| 9 halaman ID + EN, 4 artikel, ilustrasi 3D                             | ✅ (PR #2)          |
+| Peluncuran: Workers Builds, D1, secret, OAuth App, DNS, Search Console | ⏳ menunggu pemilik |
+| Tautan dari situs Inland & RAC ke Kanopikaca                           | ⏳ PR terpisah      |
+| Foto proyek asli & galeri                                              | ⏳ menunggu foto    |
+
+## Lighthouse (build produksi lokal, 2026-12-12)
+
+| Halaman                 | Ponsel (perf/a11y/BP/SEO) | Desktop         | CLS |
+| ----------------------- | ------------------------- | --------------- | --- |
+| `/`                     | 100/100/100/100           | 100/100/100/100 | 0   |
+| `/kanopi-kaca-carport/` | 100/100/100/100           | 100/100/100/100 | 0   |
+| `/en/`                  | 100/100/100/100           | 100/100/100/100 | 0   |
+
+Halaman publik tanpa berkas JavaScript (hanya skrip tema & data terstruktur inline).
+
+## Langkah peluncuran (dipandu satu per satu)
+
+1. ✅ Database D1 `kanopikaca-db` dibuat (APAC), tabel terpasang, `database_id` di `wrangler.jsonc`.
+2. Cloudflare Workers Builds: hubungkan repo `inland-code/kanopikaca`, branch `main`; matikan build preview.
+3. Secret & OAuth App sesuai [`docs/DASHBOARD.md`](DASHBOARD.md).
+4. DNS `kanopikaca.id`: hapus A record lama `2.57.91.91`, pasang custom domain Worker `kanopikaca-id`.
+5. Google Search Console: tambah properti, kirim `https://kanopikaca.id/sitemap_index.xml`.

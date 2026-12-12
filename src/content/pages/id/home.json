@@ -1,0 +1,205 @@
+{
+  "translationKey": "home",
+  "slug": "",
+  "template": "home",
+  "slugVerified": true,
+  "contentStatus": "draft",
+  "seo": {
+    "title": "Kanopikaca – Kanopi Kaca Rangka Hollow Jabodetabek",
+    "description": "Fabrikasi dan pemasangan kanopi kaca rangka besi hollow untuk rumah, carport, ruko, dan gedung di Jabodetabek. Rangka dibuat di workshop sendiri."
+  },
+  "hero": {
+    "title": "Kanopi kaca rangka hollow, dibuat di workshop sendiri",
+    "body": "Untuk carport, teras, dan pintu masuk rumah sampai muka ruko dan kantor. Rangka besi hollow difabrikasi dan dicat di workshop, lalu dipasang bersama kacanya di lokasi Anda.",
+    "image": "ilustrasi/rumah-terang.png",
+    "imageDark": "ilustrasi/rumah-gelap.png",
+    "imageAlt": "Ilustrasi 3D kanopi kaca rangka besi hollow di depan rumah",
+    "ctas": [
+      {
+        "label": "Minta survei via WhatsApp",
+        "href": "#whatsapp",
+        "variant": "whatsapp"
+      },
+      {
+        "label": "Lihat kisaran harga",
+        "href": "/harga-kanopi-kaca/",
+        "variant": "outline"
+      }
+    ],
+    "tagline": "Kanopi kaca rangka hollow · Jabodetabek"
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        {
+          "icon": "shield",
+          "title": "Kaca tempered / laminated",
+          "text": "Jenis kaca dipilih sesuai bentang dan fungsi area di bawahnya."
+        },
+        {
+          "icon": "ruler",
+          "title": "Gambar kerja sebelum produksi",
+          "text": "Ukuran hollow, jarak kasau, dan jenis kaca disepakati di atas gambar."
+        },
+        {
+          "icon": "contractor",
+          "title": "Bagian dari grup Inland",
+          "text": "Satu grup dengan Inland, kontraktor bangun dan renovasi di Jabodetabek."
+        }
+      ]
+    },
+    {
+      "type": "service-cards",
+      "eyebrow": "Untuk siapa",
+      "title": "Rumah tinggal, ruko, dan proyek",
+      "intro": "Pilih kebutuhan Anda untuk melihat contoh konstruksi, pertimbangan, dan kisaran biayanya.",
+      "items": [
+        {
+          "icon": "home",
+          "title": "Kanopi kaca rumah",
+          "text": "Teras, pintu masuk, area jemur, dan belakang rumah dengan rangka hollow yang rapi.",
+          "href": "service-home",
+          "links": []
+        },
+        {
+          "icon": "car",
+          "title": "Kanopi kaca carport",
+          "text": "Bentang lebar untuk satu atau dua mobil, dengan tiang depan dan talang.",
+          "href": "service-carport",
+          "links": []
+        },
+        {
+          "icon": "store",
+          "title": "Kanopi kaca ruko & gedung",
+          "text": "Muka ruko, kantor, sekolah, dan klinik. Gambar kerja dan spesifikasi untuk kontraktor.",
+          "href": "service-commercial",
+          "links": []
+        }
+      ]
+    },
+    {
+      "type": "accordion-media",
+      "title": "Bagian-bagian kanopi kaca rangka hollow",
+      "tone": "light",
+      "imageSide": "right",
+      "image": "ilustrasi/detail-terang.png",
+      "imageDark": "ilustrasi/detail-gelap.png",
+      "imageAlt": "Ilustrasi 3D detail kasau, gording, kaca, dan talang kanopi",
+      "numbered": true,
+      "items": [
+        {
+          "title": "Balok dinding",
+          "text": "Hollow yang dibaut ke dinding atau kolom; menahan sisi belakang kanopi."
+        },
+        {
+          "title": "Kasau (rangka miring)",
+          "text": "Hollow dari dinding ke depan; jaraknya menentukan lebar tiap panel kaca."
+        },
+        {
+          "title": "Gording",
+          "text": "Hollow melintang yang mengunci kasau dan ikut menopang kaca."
+        },
+        {
+          "title": "Balok depan & tiang",
+          "text": "Menahan sisi depan. Tanpa tiang, balok depan bisa ditahan besi tarik ke dinding."
+        },
+        {
+          "title": "Panel kaca",
+          "text": "Tempered atau laminated, dipasang di atas rangka dengan karet dan sealant."
+        },
+        {
+          "title": "Finishing & talang",
+          "text": "Cat dasar anti-karat lalu cat akhir; kemiringan dan talang mengalirkan air hujan."
+        }
+      ],
+      "eyebrow": "Mengenal konstruksinya",
+      "intro": "Supaya Anda bisa membandingkan penawaran dengan adil: inilah komponen yang menentukan kekuatan dan harga."
+    },
+    {
+      "type": "table",
+      "title": "Pilihan umum di pasar",
+      "columns": ["Komponen", "Pilihan umum di pasar"],
+      "rows": [
+        ["Ukuran hollow", "4×4, 4×6, 4×8, 5×10 cm"],
+        ["Kaca", "Tempered 8–10 mm · Laminated 5+5 / 6+6 mm"],
+        ["Warna kaca", "Bening, gelap (smoke), buram (sandblast/es)"],
+        ["Finishing rangka", "Cat dasar + cat besi, atau powder coating"],
+        ["Penyangga depan", "Tiang hollow, atau besi tarik ke dinding"]
+      ],
+      "note": "Pilihan umum di pasar, bukan spesifikasi baku Kanopikaca. Ukuran final ditentukan setelah survei dan perhitungan bentang.",
+      "eyebrow": "Material"
+    },
+    {
+      "type": "steps",
+      "eyebrow": "Cara kerja",
+      "title": "Dari survei sampai serah terima",
+      "items": [
+        {
+          "title": "Survei & ukur",
+          "text": "Cek dinding, bentang, dan aliran air di lokasi."
+        },
+        {
+          "title": "Gambar & penawaran",
+          "text": "Gambar kerja, ukuran hollow, jenis kaca, dan harga rinci."
+        },
+        {
+          "title": "Fabrikasi",
+          "text": "Hollow dipotong, dilas, dan dicat di workshop."
+        },
+        {
+          "title": "Pemasangan",
+          "text": "Rangka dan kaca dipasang di lokasi."
+        },
+        {
+          "title": "Serah terima",
+          "text": "Cek sealant, kemiringan, dan panduan perawatan."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Pertanyaan umum",
+      "items": [
+        {
+          "q": "Lebih baik kaca tempered atau laminated?",
+          "a": "Tempered lebih kuat terhadap benturan dan bila pecah menjadi butiran kecil. Laminated terdiri dari dua lapis kaca dengan lapisan film, sehingga bila retak pecahannya tetap menempel. Untuk kanopi di atas area yang sering dilalui orang, banyak perencana memilih laminated; keputusan akhirnya kami sesuaikan dengan bentang dan anggaran."
+        },
+        {
+          "q": "Apakah rangka hollow bisa berkarat?",
+          "a": "Besi hollow bisa berkarat bila catnya rusak atau air menggenang. Karena itu rangka diberi cat dasar anti-karat sebelum cat akhir, sambungan las dirapikan, dan kemiringan dibuat agar air tidak tergenang. Goresan cat sebaiknya segera ditutup."
+        },
+        {
+          "q": "Berapa lama pengerjaannya?",
+          "a": "Tergantung ukuran dan antrean produksi. Jadwal fabrikasi dan pemasangan kami sampaikan di penawaran setelah survei."
+        },
+        {
+          "q": "Apakah kanopi kaca harus memakai tiang?",
+          "a": "Tidak selalu. Kanopi yang tidak terlalu dalam bisa digantung dengan besi tarik ke dinding, asalkan dinding atau kolomnya cukup kuat. Untuk bentang dalam seperti carport, tiang depan biasanya diperlukan."
+        }
+      ],
+      "eyebrow": "FAQ"
+    },
+    {
+      "type": "latest-posts",
+      "eyebrow": "Artikel",
+      "title": "Panduan kanopi kaca",
+      "limit": 3,
+      "cta": {
+        "label": "Semua artikel",
+        "href": "articles"
+      }
+    },
+    {
+      "type": "cta",
+      "title": "Punya rencana kanopi kaca?",
+      "text": "Kirim foto lokasi dan ukuran kasar lewat WhatsApp. Kami bantu hitung kebutuhan rangka dan kacanya.",
+      "button": {
+        "label": "Chat WhatsApp",
+        "href": "#whatsapp"
+      },
+      "tone": "brand"
+    }
+  ],
+  "updatedAt": "2026-12-12"
+}

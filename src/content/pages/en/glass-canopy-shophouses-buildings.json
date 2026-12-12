@@ -1,0 +1,173 @@
+{
+  "translationKey": "service-commercial",
+  "slug": "glass-canopy-shophouses-buildings",
+  "template": "service",
+  "slugVerified": true,
+  "contentStatus": "draft",
+  "seo": {
+    "title": "Glass Canopy for Shophouses & Buildings | Kanopikaca",
+    "description": "Glass canopies for shophouse fronts, offices, schools and clinics. Workshop-built hollow frames, shop drawings and material specifications for contractors."
+  },
+  "hero": {
+    "title": "Glass canopy for shophouses & buildings",
+    "body": "Shophouse fronts and building entrances look modern without hiding the facade. We also work with contractors who need glass canopy fabrication and installation in their projects.",
+    "image": "ilustrasi/ruko-terang.png",
+    "imageDark": "ilustrasi/ruko-gelap.png",
+    "imageAlt": "3D illustration of a suspended glass canopy with tie rods on a shophouse front",
+    "ctas": [
+      {
+        "label": "Ask on WhatsApp",
+        "href": "#whatsapp",
+        "variant": "whatsapp"
+      },
+      {
+        "label": "Price ranges",
+        "href": "price",
+        "variant": "outline"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "accordion-media",
+      "title": "Construction for shophouses and buildings",
+      "tone": "light",
+      "imageSide": "right",
+      "image": "ilustrasi/ruko-terang.png",
+      "imageDark": "ilustrasi/ruko-gelap.png",
+      "imageAlt": "3D illustration of a shophouse glass canopy",
+      "numbered": true,
+      "items": [
+        {
+          "title": "Suspended canopy with tie rods",
+          "text": "Shophouse fronts often cannot have posts on the pavement, so the front beam hangs from tie rods anchored to the wall above."
+        },
+        {
+          "title": "Anchored to the structure",
+          "text": "Tie rods and the wall beam are anchored to concrete columns or beams, not infill walls."
+        },
+        {
+          "title": "Long continuous runs",
+          "text": "Canopies spanning several units are split into modules for transport and installation."
+        },
+        {
+          "title": "Matching finish",
+          "text": "The frame colour can match window frames or the building facade."
+        }
+      ],
+      "eyebrow": "Construction"
+    },
+    {
+      "type": "accordion-media",
+      "title": "For contractors and project owners",
+      "tone": "light",
+      "imageSide": "left",
+      "image": "ilustrasi/detail-terang.png",
+      "imageDark": "ilustrasi/detail-gelap.png",
+      "imageAlt": "3D close-up of glass canopy joints",
+      "numbered": false,
+      "items": [
+        {
+          "title": "Shop drawings",
+          "text": "Frame layout, hollow sizes, anchor details and glass division are prepared for review before production."
+        },
+        {
+          "title": "Material specifications for approval",
+          "text": "Glass type and thickness, hollow sizes and paint system are listed for the consultant or owner to approve."
+        },
+        {
+          "title": "Ready to subcontract",
+          "text": "Workshop fabrication and site installation can follow your project schedule."
+        },
+        {
+          "title": "Site coordination",
+          "text": "Anchor positions and gutter outlets are coordinated with facade and plumbing works."
+        }
+      ],
+      "eyebrow": "Contractors"
+    },
+    {
+      "type": "table",
+      "title": "Cost range for shophouse & building glass canopies",
+      "columns": ["Specification", "Range per m² (installed)"],
+      "rows": [
+        ["8 mm clear tempered + 4×8 hollow", "IDR 1.2 – 1.7 million"],
+        ["10 mm tempered + 5×10 hollow", "IDR 1.5 – 2.0 million"],
+        ["5+5 mm laminated + 4×8 hollow", "IDR 1.7 – 2.2 million"],
+        ["6+6 mm laminated + 5×10 hollow", "IDR 2.0 – 2.8 million"]
+      ],
+      "note": "Greater Jakarta market range for 2026 based on prices published by several suppliers, not a Kanopikaca quote. A firm price is given after the site survey.",
+      "eyebrow": "Cost",
+      "intro": "Suspended canopies and multi-storey work may need scaffolding and extra anchors beyond this range."
+    },
+    {
+      "type": "steps",
+      "eyebrow": "How we work",
+      "title": "From site survey to handover",
+      "items": [
+        {
+          "title": "Survey & measure",
+          "text": "We check the wall, the span and how rainwater will drain."
+        },
+        {
+          "title": "Drawing & quote",
+          "text": "A shop drawing, hollow sizes, glass type and an itemised price."
+        },
+        {
+          "title": "Fabrication",
+          "text": "Hollow sections are cut, welded and painted in our workshop."
+        },
+        {
+          "title": "Installation",
+          "text": "The frame and glass are installed on site."
+        },
+        {
+          "title": "Handover",
+          "text": "We check sealant and slope together and explain basic care."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions about shophouse & building glass canopies",
+      "items": [
+        {
+          "q": "Is tempered or laminated glass better?",
+          "a": "Tempered glass is stronger against impact and breaks into small granules. Laminated glass has two layers bonded with a film, so the pieces stay in place if it cracks. Many designers prefer laminated over walkways; we match the choice to the span and your budget."
+        },
+        {
+          "q": "Can a hollow steel frame rust?",
+          "a": "Hollow steel can rust if the paint is damaged or water sits on it. That is why the frame gets an anti-rust primer before the top coat, welds are cleaned up and the canopy is sloped so water does not pool. Paint scratches should be touched up quickly."
+        },
+        {
+          "q": "Can a canopy go up without posts in front of a shophouse?",
+          "a": "Yes, using tie rods to the wall above, as long as the canopy is not too deep and the anchoring structure is strong."
+        },
+        {
+          "q": "Can you work from a consultant’s drawings?",
+          "a": "Yes. We prepare shop drawings from the design drawings and submit them for approval before production."
+        },
+        {
+          "q": "Do you work on multi-storey buildings?",
+          "a": "Yes, with work methods and access equipment suited to the height and site access."
+        },
+        {
+          "q": "How long does it take?",
+          "a": "It depends on the size and the production queue. We state the fabrication and installation schedule in the quote after the survey."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Have a shophouse or building project?",
+      "text": "Send the design drawings or facade photos on WhatsApp for us to review.",
+      "button": {
+        "label": "Chat on WhatsApp",
+        "href": "#whatsapp"
+      },
+      "tone": "brand"
+    }
+  ],
+  "updatedAt": "2026-12-12",
+  "relatedPosts": []
+}
