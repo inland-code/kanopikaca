@@ -12,11 +12,13 @@ interface Props {
   tagline?: string;
   body: string;
   image: string;
+  /** Gambar khusus mode gelap (opsional). */
+  imageDark?: string;
   imageAlt: string;
   ctas?: { label: string; href: string; variant: 'light' | 'dark' | 'whatsapp' | 'outline' }[];
   crumbs?: { name: string; path: string }[];
 }
-const { locale, title, tagline, body, image, imageAlt, ctas = [], crumbs } = Astro.props;
+const { locale, title, tagline, body, image, imageDark, imageAlt, ctas = [], crumbs } = Astro.props;
 const resolved = await Promise.all(
   ctas.map(async (c) => ({ ...c, url: await resolveHref(c.href, locale), external: c.href === '#whatsapp' })),
 );
@@ -33,8 +35,19 @@ const cls = { light: 'btn-light', dark: 'btn-dark', whatsapp: 'btn-dark', outlin
       priority
       layout="full-width"
       sizes="(min-width: 1024px) 42vw, 100vw"
-      class="absolute inset-0 size-full object-cover"
+      class:list={['absolute inset-0 size-full object-cover', imageDark && 'dark:hidden']}
     />
+    {imageDark && (
+      <Picture
+        formats={['avif', 'webp']}
+        src={imageFor(imageDark)}
+        alt={imageAlt}
+        loading="eager"
+        layout="full-width"
+        sizes="(min-width: 1024px) 42vw, 100vw"
+        class="absolute inset-0 hidden size-full object-cover dark:block"
+      />
+    )}
     <div
       class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-black/10"
       aria-hidden="true"

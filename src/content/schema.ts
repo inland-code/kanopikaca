@@ -38,6 +38,7 @@ export const heroSchema = z
     tagline: s('Tagline').optional(),
     body: text('Paragraf'),
     image: img('Foto hero'),
+    imageDark: img('Gambar versi mode gelap').optional(),
     imageAlt: s('Teks alternatif foto'),
     ctas: z.array(cta).default([]).meta({ title: 'Tombol' }),
   })
@@ -188,6 +189,7 @@ export const sectionSchema = z.discriminatedUnion('type', [
       tone: z.enum(['brand', 'light']).default('brand').meta({ title: 'Latar' }),
       imageSide: z.enum(['left', 'right']).default('right').meta({ title: 'Posisi foto' }),
       image: img('Foto'),
+      imageDark: img('Gambar versi mode gelap').optional(),
       imageAlt: s('Teks alternatif foto'),
       numbered: z.boolean().default(false).meta({ title: 'Bernomor' }),
       items: z

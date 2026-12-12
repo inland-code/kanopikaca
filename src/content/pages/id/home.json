@@ -14,7 +14,8 @@
     "body": "Halaman sementara.",
     "image": "ilustrasi/sementara.png",
     "imageAlt": "Logo Kanopikaca",
-    "ctas": []
+    "ctas": [],
+    "imageDark": "ilustrasi/sementara-gelap.png"
   },
   "sections": [
     {

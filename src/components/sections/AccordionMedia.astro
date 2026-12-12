@@ -7,7 +7,7 @@ import type { Locale } from '@/i18n/config';
 import { imageFor } from '@/lib/media';
 import { resolveHref } from '@/lib/links';
 type Props = Extract<Section, { type: 'accordion-media' }> & { locale: Locale; index: number };
-const { eyebrow, title, intro, tone, imageSide, image, imageAlt, numbered, items, cta, locale, index } = Astro.props;
+const { eyebrow, title, intro, tone, imageSide, image, imageDark, imageAlt, numbered, items, cta, locale, index } = Astro.props;
 const ctaUrl = cta ? await resolveHref(cta.href, locale) : undefined;
 const brand = tone === 'brand';
 const group = `acc-${index}`;
@@ -65,7 +65,17 @@ const group = `acc-${index}`;
       alt={imageAlt}
       width={900}
       sizes="(min-width: 1024px) 42vw, 100vw"
-      class="absolute inset-0 size-full object-cover"
+      class:list={['absolute inset-0 size-full object-cover', imageDark && 'dark:hidden']}
     />
+    {imageDark && (
+      <Picture
+        formats={['avif', 'webp']}
+        src={imageFor(imageDark)}
+        alt={imageAlt}
+        width={900}
+        sizes="(min-width: 1024px) 42vw, 100vw"
+        class="absolute inset-0 hidden size-full object-cover dark:block"
+      />
+    )}
   </div>
 </section>
