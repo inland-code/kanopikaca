@@ -23,3 +23,12 @@ describe('gambar versi mode gelap', () => {
     expect(b.type === 'accordion-media' && b.imageDark).toBe('ilustrasi/b.png');
   });
 });
+
+describe('section steps', () => {
+  const item = (n: number) => ({ title: `Langkah ${n}`, text: 'Teks' });
+  it('steps butuh 3–6 langkah', () => {
+    expect(sectionSchema.safeParse({ type: 'steps', title: 'Cara kerja', items: [1, 2].map(item) }).success).toBe(false);
+    expect(sectionSchema.safeParse({ type: 'steps', title: 'Cara kerja', items: [1, 2, 3, 4, 5].map(item) }).success).toBe(true);
+    expect(sectionSchema.safeParse({ type: 'steps', title: 'Cara kerja', items: [1, 2, 3, 4, 5, 6, 7].map(item) }).success).toBe(false);
+  });
+});

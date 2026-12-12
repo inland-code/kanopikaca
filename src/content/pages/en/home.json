@@ -19,6 +19,33 @@
   },
   "sections": [
     {
+      "type": "steps",
+      "eyebrow": "How we work",
+      "title": "From survey to handover",
+      "items": [
+        {
+          "title": "Survey & measure",
+          "text": "We check the wall, span and water flow on site."
+        },
+        {
+          "title": "Drawing & quote",
+          "text": "Shop drawing, hollow size, glass type and a detailed price."
+        },
+        {
+          "title": "Fabrication",
+          "text": "Hollow sections are cut, welded and painted in our workshop."
+        },
+        {
+          "title": "Installation",
+          "text": "Frame and glass are installed on site."
+        },
+        {
+          "title": "Handover",
+          "text": "Sealant, slope and care guide are checked with you."
+        }
+      ]
+    },
+    {
       "type": "cta",
       "title": "Contact us",
       "text": "Chat WhatsApp.",

@@ -1,0 +1,36 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import type { Section } from '@/content.config';
+type Props = Extract<Section, { type: 'steps' }>;
+const { eyebrow, title, intro, items } = Astro.props;
+// Kolom desktop mengikuti jumlah langkah (3–6) agar satu baris penuh.
+const cols = { 3: 'lg:grid-cols-3', 4: 'lg:grid-cols-4', 5: 'lg:grid-cols-5', 6: 'lg:grid-cols-6' }[items.length] ?? 'lg:grid-cols-5';
+---
+
+<section class="bg-surface py-20 sm:py-24">
+  <div class="container-site">
+    <SectionHeading eyebrow={eyebrow} title={title} intro={intro} />
+    <ol class:list={['mt-12 grid gap-8 lg:gap-5', cols]}>
+      {items.map((step, i) => (
+        <li class="relative flex gap-4 lg:block lg:pt-14">
+          <span
+            class="relative z-10 grid size-10 shrink-0 place-items-center rounded-full bg-brand-600 text-base font-bold text-white lg:absolute lg:top-0 lg:left-0 dark:bg-brand-300 dark:text-graphite-950"
+            aria-hidden="true"
+          >
+            {i + 1}
+          </span>
+          {i < items.length - 1 && (
+            <span
+              class="absolute top-12 bottom-[-1.5rem] left-5 w-0.5 bg-gradient-to-b from-brand-400 to-transparent lg:top-5 lg:right-[-0.75rem] lg:bottom-auto lg:left-14 lg:h-0.5 lg:w-auto lg:bg-gradient-to-r"
+              aria-hidden="true"
+            />
+          )}
+          <div>
+            <h3 class="text-lg font-semibold text-heading">{step.title}</h3>
+            <p class="mt-1.5 leading-relaxed text-muted">{step.text}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>

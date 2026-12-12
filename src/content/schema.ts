@@ -227,6 +227,17 @@ export const sectionSchema = z.discriminatedUnion('type', [
     .meta({ title: 'Artikel terbaru' }),
   z
     .object({
+      type: z.literal('steps'),
+      ...heading,
+      items: z
+        .array(z.object({ title: s('Judul langkah'), text: text('Teks') }).meta({ title: 'Langkah' }))
+        .min(3)
+        .max(6)
+        .meta({ title: 'Langkah (3–6)' }),
+    })
+    .meta({ title: 'Langkah kerja' }),
+  z
+    .object({
       type: z.literal('faq'),
       ...heading,
       items: z

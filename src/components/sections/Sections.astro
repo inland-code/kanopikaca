@@ -17,6 +17,7 @@ import Contact from './Contact.astro';
 import Faq from './Faq.astro';
 import Table from './Table.astro';
 import Areas from './Areas.astro';
+import Steps from './Steps.astro';
 
 interface Props {
   sections: Section[];
@@ -53,6 +54,8 @@ const { sections, locale } = Astro.props;
       return <Gallery {...s} />;
     case 'contact':
       return <Contact {...s} locale={locale} />;
+    case 'steps':
+      return <Steps {...s} />;
     case 'faq':
       return <Faq {...s} index={i} />;
     case 'table':

@@ -19,6 +19,33 @@
   },
   "sections": [
     {
+      "type": "steps",
+      "eyebrow": "Cara kerja",
+      "title": "Dari survei sampai serah terima",
+      "items": [
+        {
+          "title": "Survei & ukur",
+          "text": "Cek dinding, bentang, dan aliran air di lokasi."
+        },
+        {
+          "title": "Gambar & penawaran",
+          "text": "Gambar kerja, ukuran hollow, jenis kaca, harga rinci."
+        },
+        {
+          "title": "Fabrikasi",
+          "text": "Hollow dipotong, dilas, dan dicat di workshop."
+        },
+        {
+          "title": "Pemasangan",
+          "text": "Rangka dan kaca dipasang di lokasi."
+        },
+        {
+          "title": "Serah terima",
+          "text": "Cek sealant, kemiringan, dan panduan perawatan."
+        }
+      ]
+    },
+    {
       "type": "cta",
       "title": "Hubungi kami",
       "text": "Chat WhatsApp.",

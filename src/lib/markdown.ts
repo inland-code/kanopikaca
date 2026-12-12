@@ -48,6 +48,8 @@ async function sectionToMd(s: Section, locale: Locale): Promise<string> {
         (s.bars.length ? `\n\n${s.bars.map((b) => `- ${b.label}`).join('\n')}` : '') +
         `\n\n${s.cards.map((c) => `### ${c.title}\n\n${c.text}`).join('\n\n')}`
       );
+    case 'steps':
+      return h(s.title) + s.items.map((st, i) => `${i + 1}. **${st.title}** — ${st.text}`).join('\n');
     case 'faq':
       return h(s.title) + s.items.map((f) => `### ${f.q}\n\n${f.a}`).join('\n\n');
     case 'testimonials':
