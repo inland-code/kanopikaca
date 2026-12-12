@@ -10,28 +10,25 @@ export function absoluteUrl(path: string): string {
 
 /** Entitas bisnis: dipakai Google (rich result lokal) & mesin AI (GEO). */
 export function organizationSchema() {
-  const sameAs = Object.values(site.social).filter(Boolean);
   return {
-    '@type': ['GeneralContractor', 'HomeAndConstructionBusiness'],
+    '@type': ['Organization', 'HomeAndConstructionBusiness'],
     '@id': ORG_ID,
     name: site.name,
-    url: site.url,
+    url: `${site.url}/`,
     logo: absoluteUrl('/logo-kanopikaca.png'),
     image: absoluteUrl('/logo-kanopikaca.png'),
     email: site.email,
     telephone: site.phoneE164,
-    slogan: 'Architect, Build And Maintenance',
+    slogan: site.tagline.id,
     description:
-      'Inland adalah perusahaan jasa arsitek, kontraktor bangun & renovasi rumah, serta perawatan gedung (pembersihan kaca, sealant, rope access) di Jabodetabek.',
+      'Kanopikaca adalah brand fabrikasi dan pemasangan kanopi kaca rangka besi hollow untuk rumah, carport, ruko, dan gedung di Jabodetabek, dikerjakan di workshop sendiri.',
     knowsAbout: [
-      'Jasa arsitek',
-      'Desain interior',
-      'Pembangunan rumah',
-      'Renovasi rumah',
-      'Pembersihan kaca gedung',
-      'Sealant kaca gedung',
-      'Rope access',
-      'Perawatan gedung',
+      'Kanopi kaca',
+      'Kanopi kaca rangka besi hollow',
+      'Kanopi carport',
+      'Kanopi kaca ruko dan gedung',
+      'Kaca tempered dan laminated',
+      'Fabrikasi rangka besi',
     ],
     contactPoint: {
       '@type': 'ContactPoint',
@@ -41,12 +38,11 @@ export function organizationSchema() {
       areaServed: 'ID',
       availableLanguage: ['id', 'en'],
     },
-    // Brand pelatihan & jasa rope access dalam grup Inland.
-    subOrganization: {
-      '@type': 'EducationalOrganization',
-      name: 'Rope Access Center',
-      alternateName: 'RAC',
-      url: 'https://ropeaccesscenter.id',
+    // Kanopikaca adalah brand spesialis di bawah grup Inland.
+    parentOrganization: {
+      '@type': 'Organization',
+      name: 'Inland',
+      url: 'https://inland.co.id/',
     },
     address: {
       '@type': 'PostalAddress',
@@ -63,7 +59,7 @@ export function organizationSchema() {
       opens: h.opens,
       closes: h.closes,
     })),
-    ...(sameAs.length ? { sameAs } : {}),
+    // sameAs sengaja tidak diisi: akun media sosial saat ini milik Inland, bukan entitas Kanopikaca.
   };
 }
 
