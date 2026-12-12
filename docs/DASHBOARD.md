@@ -51,12 +51,12 @@ GitHub → Settings → Developer settings → **OAuth Apps** → **New OAuth Ap
 - Authorization callback URL: `https://kanopikaca.id/api/auth/callback`
 - Simpan **Client ID**, lalu **Generate a new client secret** dan simpan.
 
-Sebelum domain terpasang, boleh sementara memakai alamat `https://kanopikaca-id.<subdomain>.workers.dev` (dan
+Sebelum domain terpasang, boleh sementara memakai alamat `https://kanopikaca.inlandgrup.workers.dev` (dan
 `/api/auth/callback`), lalu ganti ke `kanopikaca.id` setelah custom domain aktif.
 
 ### 4. Secret di Cloudflare
 
-Workers & Pages → `kanopikaca-id` → Settings → Variables and Secrets → **Add** (pilih tipe **Secret** untuk semuanya):
+Workers & Pages → `kanopikaca` → Settings → Variables and Secrets → **Add** (pilih tipe **Secret** untuk semuanya):
 
 | Nama                         | Isi                                                                                                 |
 | ---------------------------- | --------------------------------------------------------------------------------------------------- |
@@ -70,10 +70,10 @@ Akun yang diizinkan diatur di `wrangler.jsonc` → `ADMIN_GITHUB_USERS` (dipisah
 
 ### 5. Deploy
 
-Hubungkan Cloudflare Workers Builds ke repo `inland-code/kanopikaca`: setiap push ke `main` otomatis di-build & di-deploy.
+✅ Workers Builds sudah terhubung (Worker `kanopikaca`, branch `main`, tanpa build preview): setiap push ke `main` otomatis di-build & di-deploy.
 Setelah custom domain `kanopikaca.id` terpasang, build `main` di Workers Builds otomatis mode produksi (boleh diindeks).
 Build preview untuk branch selain `main` **dimatikan** (Settings → Builds → tab Previews Base → Disable builds),
-jadi PR tidak lagi menampilkan cek ❌ "Workers Builds: kanopikaca-id". Pemeriksaan kode tetap lewat cek GitHub `check`.
+jadi PR tidak lagi menampilkan cek ❌ "Workers Builds: kanopikaca". Pemeriksaan kode tetap lewat cek GitHub `check`.
 Setelah merge ke `main`, tunggu 2–5 menit sampai deploy selesai; cek dengan `https://kanopikaca.id/?cek=1` agar tidak memakai cache browser.
 
 ## Pengembangan lokal
