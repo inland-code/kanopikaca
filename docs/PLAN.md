@@ -43,7 +43,7 @@ Halaman publik tanpa berkas JavaScript (hanya skrip tema & data terstruktur inli
 ## Langkah peluncuran (dipandu satu per satu)
 
 1. ✅ Database D1 `kanopikaca-db` dibuat (APAC), tabel terpasang, `database_id` di `wrangler.jsonc`.
-2. Cloudflare Workers Builds: hubungkan repo `inland-code/kanopikaca`, branch `main`; matikan build preview.
+2. ✅ Cloudflare Workers Builds terhubung: Worker `kanopikaca`, repo `inland-code/kanopikaca`, hanya branch `main` (tanpa build preview).
 3. Secret & OAuth App sesuai [`docs/DASHBOARD.md`](DASHBOARD.md).
-4. DNS `kanopikaca.id`: hapus A record lama `2.57.91.91`, pasang custom domain Worker `kanopikaca-id`.
+4. DNS `kanopikaca.id`: hapus A record lama `2.57.91.91`, pasang custom domain Worker `kanopikaca`.
 5. Google Search Console: tambah properti, kirim `https://kanopikaca.id/sitemap_index.xml`.

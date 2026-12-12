@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "kanopikaca-id",
+  "name": "kanopikaca",
   "compatibility_date": "2026-11-01",
   "main": "./worker/index.ts",
   // Situs statis dilayani dari edge Cloudflare; Worker hanya berjalan untuk /api/*.
