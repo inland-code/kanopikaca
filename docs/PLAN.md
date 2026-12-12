@@ -44,6 +44,6 @@ Halaman publik tanpa berkas JavaScript (hanya skrip tema & data terstruktur inli
 
 1. ✅ Database D1 `kanopikaca-db` dibuat (APAC), tabel terpasang, `database_id` di `wrangler.jsonc`.
 2. ✅ Cloudflare Workers Builds terhubung: Worker `kanopikaca`, repo `inland-code/kanopikaca`, hanya branch `main` (tanpa build preview).
-3. Secret & OAuth App sesuai [`docs/DASHBOARD.md`](DASHBOARD.md).
-4. DNS `kanopikaca.id`: hapus A record lama `2.57.91.91`, pasang custom domain Worker `kanopikaca`.
-5. Google Search Console: tambah properti, kirim `https://kanopikaca.id/sitemap_index.xml`.
+3. ✅ Token GitHub, OAuth App "Kanopikaca Dashboard", dan 4 secret Worker terpasang; login `/admin` berhasil.
+4. ✅ DNS: A record lama `2.57.91.91` dan CNAME `www` dihapus; custom domain `kanopikaca.id` & `www.kanopikaca.id` → Worker `kanopikaca`. Situs tayang 12 Des 2026.
+5. ✅ Google Search Console: properti domain diverifikasi (lewat Cloudflare), `sitemap_index.xml` dikirim.
