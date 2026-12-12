@@ -9,7 +9,7 @@ type PostRoute = Extract<Route, { kind: 'post' }>;
 
 const linkCache = new WeakMap<object, Set<string>>();
 
-/** Path internal yang ditautkan isi artikel, mis. "/jasa-arsitek/". */
+/** Path internal yang ditautkan isi artikel, mis. "/kanopi-kaca-rumah/". */
 export function linksOf(post: PostRoute): Set<string> {
   let set = linkCache.get(post.entry);
   if (!set) {

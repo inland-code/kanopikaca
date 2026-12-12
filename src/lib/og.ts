@@ -41,7 +41,19 @@ const h = (type: string, style: Record<string, unknown>, children?: unknown, ext
 
 export async function renderOg(opts: { title: string; eyebrow?: string; photoPath: string; locale: 'id' | 'en' }): Promise<Buffer> {
   const { fonts, logo } = await assets();
-  const photo = `data:image/jpeg;base64,${(await sharp(opts.photoPath).resize(560, H, { fit: 'cover', position: 'attention' }).jpeg({ quality: 82 }).toBuffer()).toString('base64')}`;
+  const photo = `data:image/jpeg;base64,${(
+    await (
+      opts.photoPath.endsWith('.png')
+        ? // Ilustrasi berlatar transparan: tampil utuh di panel terang, bukan dipotong di atas hitam.
+          sharp(opts.photoPath)
+            .resize(500, H - 80, { fit: 'contain', background: '#F4F8FB' })
+            .extend({ top: 40, bottom: 40, left: 30, right: 30, background: '#F4F8FB' })
+            .flatten({ background: '#F4F8FB' })
+        : sharp(opts.photoPath).resize(560, H, { fit: 'cover', position: 'attention' })
+    )
+      .jpeg({ quality: 82 })
+      .toBuffer()
+  ).toString('base64')}`;
   const title = opts.title.length > 90 ? `${opts.title.slice(0, 87).trim()}…` : opts.title;
   const size = title.length > 60 ? 50 : title.length > 36 ? 58 : 68;
 

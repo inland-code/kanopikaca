@@ -307,8 +307,8 @@ export function PostsList() {
         description: `${title}. Baca selengkapnya di blog Kanopikaca seputar kanopi kaca rangka hollow.`.slice(0, 160),
       },
       excerpt: 'Ringkasan artikel…',
-      category: 'arsitektur',
-      image: 'articles/arsitektur-sejarah.jpg',
+      category: 'panduan',
+      image: 'ilustrasi/rumah-terang.png',
       imageAlt: title,
       publishedAt: today(),
       draft: true,
@@ -450,7 +450,7 @@ export function PostEditor({ path }: { path: string }) {
             />
           )}
           <p class="mt-2 text-xs text-muted">
-            Gunakan ## untuk subjudul (otomatis masuk Daftar Isi), **tebal**, *miring*, [tautan](/jasa-arsitek/).
+            Gunakan ## untuk subjudul (otomatis masuk Daftar Isi), **tebal**, *miring*, [tautan](/kanopi-kaca-rumah/).
           </p>
         </div>
         <div class={`${card} xl:col-span-2`}>

@@ -16,10 +16,10 @@ export const getStaticPaths = (async () => {
 }) satisfies GetStaticPaths;
 
 const eyebrows: Record<string, { id: string; en: string }> = {
-  layanan: { id: 'Layanan', en: 'Services' },
-  arsitektur: { id: 'Arsitektur', en: 'Architecture' },
-  konstruksi: { id: 'Konstruksi', en: 'Construction' },
-  maintenance: { id: 'Maintenance', en: 'Maintenance' },
+  panduan: { id: 'Panduan', en: 'Guides' },
+  material: { id: 'Material', en: 'Materials' },
+  perawatan: { id: 'Perawatan', en: 'Maintenance' },
+  harga: { id: 'Harga', en: 'Prices' },
 };
 
 export const GET: APIRoute = async ({ props }) => {

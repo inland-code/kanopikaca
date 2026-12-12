@@ -304,7 +304,7 @@ export const pageSchema = z.object({
   updatedAt: z.string().meta({ title: 'Terakhir diperbarui', widget: 'date' }).optional(),
 });
 
-export const postCategories = ['layanan', 'arsitektur', 'konstruksi', 'maintenance'] as const;
+export const postCategories = ['panduan', 'material', 'perawatan', 'harga'] as const;
 
 export const postSchema = z.object({
   translationKey: s('Kunci terjemahan'),
