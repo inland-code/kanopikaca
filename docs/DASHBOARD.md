@@ -34,7 +34,7 @@ Worker /api/admin/*  ── verifikasi cookie sesi bertanda tangan + akun GitHub
 
 ### 1. Database D1 — ✅ sudah dibuat (`kanopikaca-db`, APAC), tabel sudah dibuat, dan terhubung di `wrangler.jsonc`.
 
-### 2. Token GitHub untuk menyimpan perubahan
+### 2. Token GitHub untuk menyimpan perubahan — ✅ dibuat (perpanjang sebelum kedaluwarsa, ±1 tahun)
 
 GitHub → Settings → Developer settings → **Fine-grained personal access tokens** → Generate new token
 
@@ -42,7 +42,7 @@ GitHub → Settings → Developer settings → **Fine-grained personal access to
 - Permissions: **Contents: Read and write**, **Actions: Read-only**
 - Expiration: maks. 1 tahun — catat tanggalnya untuk diperpanjang.
 
-### 3. OAuth App GitHub untuk login dashboard (gratis, tanpa kartu kredit)
+### 3. OAuth App GitHub untuk login dashboard (gratis, tanpa kartu kredit) — ✅ dibuat
 
 GitHub → Settings → Developer settings → **OAuth Apps** → **New OAuth App**
 
@@ -54,7 +54,7 @@ GitHub → Settings → Developer settings → **OAuth Apps** → **New OAuth Ap
 Sebelum domain terpasang, boleh sementara memakai alamat `https://kanopikaca.inlandgrup.workers.dev` (dan
 `/api/auth/callback`), lalu ganti ke `kanopikaca.id` setelah custom domain aktif.
 
-### 4. Secret di Cloudflare
+### 4. Secret di Cloudflare — ✅ terpasang
 
 Workers & Pages → `kanopikaca` → Settings → Variables and Secrets → **Add** (pilih tipe **Secret** untuk semuanya):
 
