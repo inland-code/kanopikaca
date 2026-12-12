@@ -17,7 +17,8 @@ rencana kerja: [`docs/superpowers/plans/2026-12-12-situs-kanopikaca.md`](superpo
 7. Tampilan mengikuti mockup Beranda v2; mode terang & gelap; dua bahasa (ID/EN).
 8. Ilustrasi 3D kanopi kaca rangka hollow sebagai gambar sampai foto asli tersedia. **Diperbarui 12 Des 2026:** diganti visual
    realistis buatan pemilik (ChatGPT) dengan bentuk kanopi yang benar, selalu berlabel "Ilustrasi" di halaman, kartu artikel,
-   dan gambar OG; `brand-audit` menolak build bila ada visual tanpa label.
+   dan gambar OG. **Diperbarui 12 Des 2026 (malam):** label "Ilustrasi" di atas gambar dihapus atas permintaan pemilik;
+   alt teks tetap "Ilustrasi …" dan visual tetap tidak disebut sebagai proyek.
 9. Fokus tahap pertama: rangka besi hollow.
 10. Workshop fabrikasi milik sendiri.
 

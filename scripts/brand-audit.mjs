@@ -1,8 +1,6 @@
 /**
  * Audit merek & klaim (dijalankan di akhir `npm run build`).
  * - auditHtml: HTML hasil build tidak boleh memuat sisa merek Inland (logo, cookie, pesan WhatsApp, warna oranye, Roboto).
- * - auditHtml juga: setiap gambar visual realistis (file `visual-*`, buatan AI) wajib diikuti label "Ilustrasi"
- *   (data-label="ilustrasi") agar pengunjung tidak mengira itu foto proyek Kanopikaca.
  * - auditContent: konten tidak boleh memuat klaim yang belum dikonfirmasi pemilik (gratis, garansi, sertifikasi,
  *   lama pengalaman, jumlah proyek/klien). Lihat CLAUDE.md → "Jangan mengarang".
  * CLI: memindai dist/**\/*.html dan src/content/**, exit 1 bila ada pelanggaran.
@@ -30,28 +28,7 @@ const CONTENT_RULES = [
 export function auditHtml(html, path) {
   const lower = html.toLowerCase();
   const brand = HTML_RULES.filter((r) => lower.includes(r.toLowerCase())).map((r) => `${path}: sisa merek Inland "${r}"`);
-  return [...brand, ...auditVisualLabels(html, path)];
-}
-
-/** Label harus muncul paling jauh sejauh ini (karakter) setelah gambarnya; mode terang & gelap boleh berbagi satu label. */
-const LABEL_WINDOW = 8000;
-
-function auditVisualLabels(html, path) {
-  const problems = [];
-  /** @type {number[]} posisi gambar visual yang belum berlabel */
-  let pending = [];
-  for (const m of html.matchAll(/<img\b[^>]*\/visual-[^>]*>|data-label="ilustrasi"/g)) {
-    if (m[0].startsWith('<img')) {
-      pending.push(m.index);
-      continue;
-    }
-    for (const at of pending) {
-      if (m.index - at > LABEL_WINDOW) problems.push(at);
-    }
-    pending = [];
-  }
-  problems.push(...pending);
-  return problems.map((at) => `${path}: gambar visual tanpa label "Ilustrasi" (posisi ${at})`);
+  return brand;
 }
 
 /** @returns {string[]} daftar pelanggaran */
