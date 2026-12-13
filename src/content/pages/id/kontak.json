@@ -10,7 +10,7 @@
   },
   "hero": {
     "title": "Hubungi Kanopikaca untuk Konsultasi Kanopi Kaca",
-    "body": "Punya rencana memasang kanopi kaca di rumah, carport, ruko, atau gedung? Ceritakan kebutuhan Anda kepada tim Kanopikaca. Agar konsultasi awal lebih terarah, siapkan foto lokasi dan perkiraan ukuran area.",
+    "body": "Punya rencana memasang kanopi kaca di rumah, carport, ruko, atau gedung, atau membuat railing kaca, balkon, dan mezzanine? Ceritakan kebutuhan Anda kepada tim Kanopikaca. Agar konsultasi awal lebih terarah, siapkan foto lokasi dan perkiraan ukuran area.",
     "image": "visual/visual-carport.jpg",
     "imageAlt": "Ilustrasi kanopi kaca carport rangka besi hollow dengan dua tiang dan mobil di bawahnya",
     "ctas": [
@@ -44,7 +44,7 @@
         {
           "icon": "home",
           "title": "Lokasi & jenis kebutuhan",
-          "text": "Kota atau lokasi proyek, serta jenisnya: rumah, carport, ruko, atau gedung.",
+          "text": "Kota atau lokasi proyek, serta jenisnya: rumah, carport, ruko, gedung, balkon, atau mezzanine.",
           "links": []
         },
         {
@@ -77,7 +77,7 @@
     {
       "type": "cta",
       "title": "Mulai dari WhatsApp",
-      "text": "Klik tombol WhatsApp dan kirim foto lokasi beserta perkiraan ukuran. Semakin jelas informasi awal, semakin mudah kebutuhan kanopi Anda dibahas.",
+      "text": "Klik tombol WhatsApp dan kirim foto lokasi beserta perkiraan ukuran. Semakin jelas informasi awal, semakin mudah kebutuhan proyek Anda dibahas.",
       "button": {
         "label": "Chat WhatsApp sekarang",
         "href": "#whatsapp"

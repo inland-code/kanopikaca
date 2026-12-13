@@ -19,7 +19,8 @@ Pemilik mengelola tiga situs dengan teknologi dan pola yang **sama**. Ketiganya 
 | `inland-code/ropeaccesscenter.id` | ropeaccesscenter.id | Pelatihan & jasa akses tali (Kemnaker)                  |
 | `inland-code/kanopikaca`          | kanopikaca.id       | Fabrikasi & pemasangan kanopi kaca rangka hollow        |
 
-**Repo ini — Kanopikaca:** Brand spesialis fabrikasi & pemasangan kanopi kaca rangka besi hollow (workshop sendiri).
+**Repo ini — Kanopikaca:** Brand spesialis fabrikasi & pemasangan kanopi kaca rangka besi hollow (workshop sendiri), plus
+sub-layanan railing kaca, kanopi kaca balkon, dan struktur mezzanine/balkon rangka besi (`/balkon-mezzanine/`).
 
 - Ketiga situs **saling menautkan** di footer, CTA, dan JSON-LD.
 - Kontak, alamat, dan WhatsApp memakai data Inland (`src/data/site.json`). Jangan diganti tanpa diminta.
