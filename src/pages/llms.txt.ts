@@ -26,6 +26,7 @@ export const GET: APIRoute = async () => {
     '',
     '## Fakta singkat',
     '- Layanan: fabrikasi dan pemasangan kanopi kaca rangka besi hollow untuk rumah tinggal, carport, ruko, dan gedung; melayani pemilik rumah dan kontraktor.',
+    '- Layanan tambahan: railing kaca, kanopi kaca balkon, serta struktur mezzanine dan balkon rangka besi.',
     '- Rangka difabrikasi di workshop sendiri, lalu dipasang di lokasi.',
     `- Area layanan: ${site.areaServed.join(', ')}.`,
     `- Jam buka: ${jamBuka}.`,

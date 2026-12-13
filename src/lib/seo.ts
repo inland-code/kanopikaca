@@ -21,12 +21,15 @@ export function organizationSchema() {
     telephone: site.phoneE164,
     slogan: site.tagline.id,
     description:
-      'Kanopikaca adalah brand fabrikasi dan pemasangan kanopi kaca rangka besi hollow untuk rumah, carport, ruko, dan gedung di Jabodetabek, dikerjakan di workshop sendiri.',
+      'Kanopikaca adalah brand fabrikasi dan pemasangan kanopi kaca rangka besi hollow untuk rumah, carport, ruko, dan gedung di Jabodetabek, dikerjakan di workshop sendiri. Kanopikaca juga mengerjakan railing kaca, kanopi kaca balkon, serta struktur mezzanine dan balkon rangka besi.',
     knowsAbout: [
       'Kanopi kaca',
       'Kanopi kaca rangka besi hollow',
       'Kanopi carport',
       'Kanopi kaca ruko dan gedung',
+      'Railing kaca balkon',
+      'Kanopi kaca balkon',
+      'Mezzanine rangka besi',
       'Kaca tempered dan laminated',
       'Fabrikasi rangka besi',
     ],

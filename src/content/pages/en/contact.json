@@ -10,7 +10,7 @@
   },
   "hero": {
     "title": "Contact Kanopikaca for a Glass Canopy Consultation",
-    "body": "Planning a glass canopy for a home, carport, shophouse or building? Tell the Kanopikaca team what you need. For a more focused first consultation, have photos of the site and rough measurements ready.",
+    "body": "Planning a glass canopy for a home, carport, shophouse or building, or a glass railing, balcony or mezzanine? Tell the Kanopikaca team what you need. For a more focused first consultation, have photos of the site and rough measurements ready.",
     "image": "visual/visual-carport.jpg",
     "imageAlt": "Illustration of a hollow steel glass carport canopy on two columns with a car underneath",
     "ctas": [
@@ -44,7 +44,7 @@
         {
           "icon": "home",
           "title": "Location & type of project",
-          "text": "City or project location, and the type: home, carport, shophouse or building.",
+          "text": "City or project location, and the type: home, carport, shophouse, building, balcony or mezzanine.",
           "links": []
         },
         {
@@ -77,7 +77,7 @@
     {
       "type": "cta",
       "title": "Start on WhatsApp",
-      "text": "Tap the WhatsApp button and send site photos with rough measurements. The clearer the first details, the easier it is to discuss your canopy.",
+      "text": "Tap the WhatsApp button and send site photos with rough measurements. The clearer the first details, the easier it is to discuss your project.",
       "button": {
         "label": "Chat on WhatsApp now",
         "href": "#whatsapp"

@@ -1,7 +1,8 @@
 # Kanopikaca — kanopikaca.id
 
 Situs brand spesialis **fabrikasi & pemasangan kanopi kaca rangka besi hollow** dari **grup Inland** (rumah tinggal,
-carport, ruko & gedung; pelanggan pemilik rumah dan kontraktor; workshop sendiri). Pemilik non-teknis: jelaskan dalam
+carport, ruko & gedung; pelanggan pemilik rumah dan kontraktor; workshop sendiri), plus sub-layanan **railing kaca,
+kanopi kaca balkon, dan mezzanine/balkon rangka besi** (`/balkon-mezzanine/`). Pemilik non-teknis: jelaskan dalam
 **Bahasa Indonesia sederhana**, pandu langkah dashboard (Cloudflare/GitHub/Search Console) satu per satu dan minta
 screenshot bila perlu.
 
