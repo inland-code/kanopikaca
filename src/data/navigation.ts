@@ -18,7 +18,7 @@ export const mainNav: NavItem[] = [
   { key: 'service-home', icon: 'home', label: { id: 'Kanopi Rumah', en: 'Homes' } },
   { key: 'service-carport', icon: 'car', label: { id: 'Carport', en: 'Carports' } },
   { key: 'service-commercial', icon: 'store', label: { id: 'Ruko & Gedung', en: 'Shophouses' } },
-  { key: 'service-balcony-mezzanine', icon: 'hammer', label: { id: 'Mezzanine', en: 'Mezzanines' } },
+  { key: 'service-balcony-mezzanine', icon: 'hammer', label: { id: 'Balkon & Mezzanine', en: 'Balcony & Mezzanine' } },
   { key: 'articles', icon: 'news', label: 'nav.articles' },
   { key: 'about', icon: 'info', label: { id: 'Tentang', en: 'About' } },
   { key: 'contact', icon: 'phone', label: 'nav.contact' },

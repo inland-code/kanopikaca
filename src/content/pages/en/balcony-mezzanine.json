@@ -6,21 +6,21 @@
   "contentStatus": "draft",
   "seo": {
     "title": "Glass Railings, Balcony Canopies & Steel Mezzanines | Kanopikaca",
-    "description": "Glass railings, glass balcony canopies, and steel-frame mezzanine or balcony structures, fabricated in our own workshop to suit your building."
+    "description": "Glass railings, glass balcony canopies, and steel-frame mezzanines and balconies. Workshop fabrication and installation matched to your building."
   },
   "hero": {
-    "title": "Glass Railings, Balcony Canopies and Mezzanine Structures",
-    "body": "Besides glass canopies, we build glass guard railings for balconies and mezzanines, glass roofs over balconies, and steel-frame mezzanine or balcony floors. Every frame is fabricated in our own workshop and designed around the condition of your building.",
+    "title": "Glass Railings, Balcony Canopies and Steel-Frame Mezzanines",
+    "body": "Kanopikaca builds glass railings for balconies and stairs, glass canopies over balconies, and steel-frame mezzanine or balcony structures. Every job starts with a discussion of your needs and the site conditions, followed by measurement, specification, fabrication and installation.",
     "image": "visual/visual-detail.jpg",
     "imageAlt": "Illustration of hollow steel frame, tension rods and wall plate details of a glass canopy",
     "ctas": [
       {
-        "label": "Ask on WhatsApp",
+        "label": "Consult on WhatsApp",
         "href": "#whatsapp",
         "variant": "whatsapp"
       },
       {
-        "label": "Request a quote",
+        "label": "Request a Quote",
         "href": "contact",
         "variant": "outline"
       }
@@ -31,24 +31,24 @@
       "type": "service-cards",
       "eyebrow": "What we build",
       "title": "Three kinds of balcony and mezzanine work",
-      "intro": "Choose one or combine them, for example a new mezzanine structure complete with its glass railing.",
+      "intro": "Choose the service you need. Each job can be done on its own or combined in one project, depending on the building and the technical review.",
       "items": [
         {
           "icon": "shield",
           "title": "Glass railings",
-          "text": "Glass guard railings on steel posts or frames along balconies, mezzanines, voids and stairs.",
+          "text": "Glass guard railings for balconies, mezzanines, voids or stairs. The frame system, posts, handrail and glass type are chosen based on the design, the supporting structure and safety needs.",
           "links": []
         },
         {
           "icon": "home",
           "title": "Glass balcony canopies",
-          "text": "A glass roof over the balcony so it stays bright but protected from rain.",
+          "text": "A glass roof for the balcony that keeps natural light while sheltering it from rain. The frame, its support on the building, the slope and water flow are planned to suit the site.",
           "links": []
         },
         {
           "icon": "architect",
-          "title": "Mezzanine & balcony structures",
-          "text": "New steel-frame mezzanine or balcony floors, including stairs and railings.",
+          "title": "Steel-frame mezzanine and balcony structures",
+          "text": "Adding a mezzanine floor or balcony with a steel frame, with flooring, stairs and railings to suit the use of the space. The existing structure and load requirements must be checked before the design is fixed.",
           "links": []
         }
       ]
@@ -65,22 +65,23 @@
       "numbered": true,
       "items": [
         {
-          "title": "Height and gaps",
-          "text": "Railing height and gap sizes follow local building rules and occupant safety, especially where children are present."
+          "title": "Railing height and openings",
+          "text": "Railing dimensions and the spacing between elements should follow applicable building rules and consider occupant safety, including children."
         },
         {
-          "title": "Glass type",
-          "text": "Railing glass should be safety glass. Laminated glass holds fragments on its interlayer, so a cracked panel does not fall out at once."
+          "title": "Glass type and make-up",
+          "text": "Use safety glass with a specification suited to the railing. Laminated glass can help keep fragments bonded to the interlayer if it breaks, but the glass make-up must still be based on proper design and calculation."
         },
         {
-          "title": "Posts and handrail",
-          "text": "Post spacing, steel size and handrail are worked out so the railing resists people pushing or leaning on it."
+          "title": "Support system and handrail",
+          "text": "Profiles, posts, base shoe, handrail, connections and support spacing are set by the design, design loads and installation conditions."
         },
         {
-          "title": "Anchor points",
-          "text": "The floor slab or beam is checked, because that is where the posts are bolted or welded."
+          "title": "Anchor point condition",
+          "text": "The slab edge, beam or structural element the railing is fixed to must be checked. Anchor type and capacity cannot be decided from the surface appearance alone."
         }
-      ]
+      ],
+      "intro": "Safety note: a railing is a fall-protection element. Its design, materials, connections and installation should be reviewed by competent technical staff and follow local regulations."
     },
     {
       "type": "accordion-media",
@@ -93,16 +94,16 @@
       "numbered": false,
       "items": [
         {
-          "title": "Support on the upper-floor wall",
-          "text": "The frame is usually bolted to the upper-floor wall or beam, so the strength of that support is checked during the survey."
+          "title": "Support on the wall or structure",
+          "text": "The canopy support can rest on a wall, beam or column depending on the building. Before fabrication, the support locations and fixing method are checked so the design matches the existing structure."
         },
         {
-          "title": "Slope and gutter",
-          "text": "Rainwater is directed so it does not fall onto a neighbour's balcony, windows or the path below."
+          "title": "Slope and drainage",
+          "text": "Roof slope, gutters and water direction are planned so run-off does not affect the balcony, windows, neighbouring areas or the path below."
         },
         {
-          "title": "Light and heat",
-          "text": "Clear, tinted or film-coated glass changes how bright and warm the balcony feels."
+          "title": "Glass choice and comfort",
+          "text": "Clear, tinted or solar-control glass behave differently with light and heat. The final choice should consider balcony orientation, sun exposure, privacy and how the space is used."
         }
       ]
     },
@@ -118,22 +119,23 @@
       "numbered": true,
       "items": [
         {
-          "title": "Use and load",
-          "text": "A workspace, storage area or lounge carries different loads. The intended use sets the size of beams and columns."
+          "title": "Define the use and design load",
+          "text": "A mezzanine for work, storage or activities carries different loads. The use must be known before structural member sizes are chosen."
         },
         {
-          "title": "Existing building",
-          "text": "Existing columns, beams and floors are checked. Large spans or structural changes may need calculations by a structural engineer and a permit."
+          "title": "Check the existing building",
+          "text": "Columns, beams, foundations, floor slabs, spans and connections need assessing. Added structure or changed loads require evaluation or calculation by a competent structural engineer."
         },
         {
-          "title": "Flooring",
-          "text": "Floor decking, such as steel plate, boards or panels, is chosen to suit the use and load."
+          "title": "Choose the floor system",
+          "text": "Floor decking is chosen for use, load, span, vibration, durability and finishing needs."
         },
         {
-          "title": "Stairs and railings",
-          "text": "Stairs and railings are designed together so their sizes, joints and look match."
+          "title": "Plan stairs and railings early",
+          "text": "Stair position, access width, openings, railings and connection details should be integrated into the mezzanine design."
         }
-      ]
+      ],
+      "intro": "Important: fabricating a frame does not replace structural design. Work can only proceed once structural feasibility, connection details and any permit or building approval needs have been reviewed under applicable rules."
     },
     {
       "type": "steps",
@@ -141,57 +143,65 @@
       "title": "Project steps",
       "items": [
         {
-          "title": "Survey",
-          "text": "Site survey and measurements."
+          "title": "Consultation & survey",
+          "text": "Discuss the type of work, use, rough size, site photos and access. The team takes measurements as needed."
         },
         {
           "title": "Design & quote",
-          "text": "Design, frame and glass specification, and a quote."
+          "text": "Concept, material options, initial specification, scope, and a cost and schedule quote."
         },
         {
           "title": "Fabrication",
-          "text": "The frame is fabricated in our workshop."
+          "text": "Frame components and related parts are produced in the workshop from approved shop drawings and specifications."
         },
         {
           "title": "Installation",
-          "text": "Installation of the frame, floor or glass, and finishing."
+          "text": "On-site work follows the planned installation method and sequence."
         },
         {
           "title": "Final check",
-          "text": "We inspect the result together with you."
+          "text": "The result is checked with you, including appearance, function and completion of agreed items."
         }
       ]
     },
     {
       "type": "faq",
-      "title": "Balcony and mezzanine FAQs",
+      "title": "Questions about glass railings, balcony canopies and mezzanines",
       "items": [
         {
-          "q": "Is a glass railing safe for homes with children?",
-          "a": "It can be, with safety glass, an adequate height and gaps a child cannot get through. We go through this when setting the design."
+          "q": "Is a glass railing suitable for homes with children?",
+          "a": "It can be considered, but safety depends on the whole design: safety glass type and make-up, railing height, openings, support system, connections and the strength of the support. The design should follow applicable rules and be technically reviewed."
         },
         {
-          "q": "Can a glass railing go on an existing balcony?",
-          "a": "Yes. We check the edge of the balcony slab or beam first to decide how the posts are fixed."
+          "q": "Can a glass railing be fitted to an existing balcony?",
+          "a": "In many cases, yes. The slab edge or beam, substrate thickness and quality, room for anchors and finishes are checked first to choose the fixing system."
         },
         {
           "q": "Can a steel mezzanine be built in a shophouse or warehouse?",
-          "a": "Yes, as long as the ceiling height is enough and the existing columns or floor can take the load. We check this during the survey."
+          "a": "It can be considered if space, clear height, access and the building structure allow. Columns, beams, floors and foundations must be assessed against the intended use and design load before work is approved."
         },
         {
           "q": "Can the steel frame rust?",
-          "a": "Yes, if the paint is damaged. That is why the frame gets an anti-rust primer before the top coat, and scratches should be touched up promptly."
+          "a": "Yes. Corrosion risk depends on the environment, water exposure, surface preparation, coating system and maintenance. Primer and top coat should suit the conditions, and damaged coating should be repaired."
         },
         {
           "q": "How long does it take?",
-          "a": "It depends on size, type of work, site conditions and the production queue. We give a schedule in the quote after the survey."
+          "a": "Duration depends on size, design complexity, materials, site conditions, technical approvals and the production queue. We give a schedule estimate once the scope and survey results are clear."
+        },
+        {
+          "q": "Can a glass railing be installed without posts?",
+          "a": "Frameless or minimal-post systems can be used in some designs, but they need specially designed clamps and supports. Feasibility cannot be judged from photos alone; the structure and system specification must be checked."
+        },
+        {
+          "q": "What should I send to request a quote?",
+          "a": "Send the project address, photos of the area from several angles, rough measurements, the type of work needed, the mezzanine's intended use if any, and your target timeline. This helps the team prepare the consultation and plan the survey."
         }
       ]
     },
     {
       "type": "cta",
-      "title": "Planning a glass railing, balcony canopy or mezzanine?",
-      "text": "Send photos of the area and rough measurements on WhatsApp. Tell us which work you need so we can prepare the survey.",
+      "title": "Planning a glass railing, balcony canopy or steel-frame mezzanine?",
+      "text": "Send site photos, rough measurements and the type of work you need on WhatsApp. The Kanopikaca team will help review your initial needs and explain the next steps.",
       "button": {
         "label": "Chat on WhatsApp now",
         "href": "#whatsapp"
@@ -201,5 +211,5 @@
   ],
   "updatedAt": "2026-12-13",
   "relatedPosts": ["tempered-vs-laminated-glass-canopy", "hollow-steel-size-glass-canopy"],
-  "breadcrumb": "Balcony & mezzanine"
+  "breadcrumb": "Balcony & Mezzanine"
 }

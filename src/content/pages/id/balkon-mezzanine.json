@@ -6,21 +6,21 @@
   "contentStatus": "draft",
   "seo": {
     "title": "Railing Kaca, Kanopi Balkon & Mezzanine Besi | Kanopikaca",
-    "description": "Railing kaca, kanopi kaca balkon, dan struktur mezzanine atau balkon rangka besi. Difabrikasi di workshop sendiri, disesuaikan dengan kondisi bangunan Anda."
+    "description": "Railing kaca, kanopi kaca balkon, serta mezzanine dan balkon rangka besi. Fabrikasi di workshop dan pemasangan disesuaikan dengan kondisi bangunan."
   },
   "hero": {
-    "title": "Railing Kaca, Kanopi Balkon, dan Struktur Mezzanine",
-    "body": "Selain kanopi kaca, kami mengerjakan pagar pembatas kaca untuk balkon dan mezzanine, atap kaca di atas balkon, serta struktur lantai mezzanine atau balkon dari rangka besi. Semua rangka difabrikasi di workshop sendiri dan dirancang mengikuti kondisi bangunan Anda.",
+    "title": "Railing Kaca, Kanopi Balkon, dan Mezzanine Rangka Besi",
+    "body": "Kanopikaca mengerjakan railing kaca untuk balkon dan tangga, kanopi kaca di atas balkon, serta struktur mezzanine atau balkon dengan rangka besi. Setiap pekerjaan diawali dengan pembahasan kebutuhan dan kondisi lokasi, lalu dilanjutkan ke pengukuran, spesifikasi, fabrikasi, dan pemasangan.",
     "image": "visual/visual-detail.jpg",
     "imageAlt": "Ilustrasi detail rangka hollow, besi tarik, dan pelat dinding kanopi kaca",
     "ctas": [
       {
-        "label": "Tanya lewat WhatsApp",
+        "label": "Konsultasi via WhatsApp",
         "href": "#whatsapp",
         "variant": "whatsapp"
       },
       {
-        "label": "Minta penawaran",
+        "label": "Minta Penawaran",
         "href": "contact",
         "variant": "outline"
       }
@@ -31,24 +31,24 @@
       "type": "service-cards",
       "eyebrow": "Pilihan pekerjaan",
       "title": "Tiga jenis pekerjaan untuk balkon dan mezzanine",
-      "intro": "Pekerjaan bisa dipilih salah satu atau digabung, misalnya struktur mezzanine baru lengkap dengan railing kacanya.",
+      "intro": "Pilih layanan sesuai kebutuhan Anda. Setiap pekerjaan dapat dikerjakan secara terpisah atau digabung dalam satu proyek, bergantung pada kondisi bangunan dan hasil peninjauan teknis.",
       "items": [
         {
           "icon": "shield",
           "title": "Railing kaca",
-          "text": "Pagar pembatas kaca dengan rangka atau tiang besi di tepi balkon, mezzanine, void, dan tangga.",
+          "text": "Pagar pembatas kaca untuk balkon, mezzanine, void, atau tangga. Pilihan sistem rangka, tiang, pegangan, dan jenis kaca ditentukan berdasarkan desain, kondisi tumpuan, serta kebutuhan keselamatan.",
           "links": []
         },
         {
           "icon": "home",
           "title": "Kanopi kaca balkon",
-          "text": "Atap kaca di atas balkon agar tetap terang tetapi terlindung dari hujan.",
+          "text": "Atap kaca untuk area balkon agar tetap mendapat cahaya alami sekaligus terlindung dari hujan. Rangka, tumpuan ke bangunan, kemiringan, dan aliran air perlu direncanakan sesuai kondisi lokasi.",
           "links": []
         },
         {
           "icon": "architect",
-          "title": "Struktur mezzanine & balkon",
-          "text": "Lantai mezzanine atau balkon baru dari rangka besi, termasuk tangga dan pagarnya.",
+          "title": "Struktur mezzanine dan balkon rangka besi",
+          "text": "Penambahan lantai mezzanine atau balkon menggunakan struktur rangka besi, dengan pilihan lantai, tangga, dan railing sesuai fungsi ruang. Kelayakan struktur bangunan eksisting dan kebutuhan beban harus diperiksa sebelum desain ditetapkan.",
           "links": []
         }
       ]
@@ -56,7 +56,7 @@
     {
       "type": "accordion-media",
       "eyebrow": "Railing kaca",
-      "title": "Yang perlu direncanakan pada railing kaca",
+      "title": "Hal yang perlu direncanakan pada railing kaca",
       "tone": "light",
       "imageSide": "right",
       "image": "visual/visual-detail.jpg",
@@ -65,22 +65,23 @@
       "numbered": true,
       "items": [
         {
-          "title": "Tinggi dan celah pagar",
-          "text": "Tinggi pagar dan jarak celah disesuaikan dengan aturan bangunan setempat dan keselamatan penghuni, terutama bila ada anak-anak."
+          "title": "Tinggi pagar dan bukaan",
+          "text": "Dimensi railing serta jarak antar elemen perlu mengikuti ketentuan bangunan yang berlaku dan mempertimbangkan keselamatan penghuni, termasuk anak-anak."
         },
         {
-          "title": "Jenis kaca",
-          "text": "Kaca untuk pagar sebaiknya kaca pengaman. Laminated menahan pecahan pada lapisan film sehingga panel tidak langsung runtuh bila retak."
+          "title": "Jenis dan susunan kaca",
+          "text": "Gunakan kaca pengaman dengan spesifikasi yang sesuai fungsi railing. Kaca laminated dapat membantu menahan pecahan tetap melekat pada lapisan interlayer ketika terjadi kerusakan, tetapi pemilihan susunan kaca tetap harus didasarkan pada desain dan perhitungan yang sesuai."
         },
         {
-          "title": "Tiang dan pegangan",
-          "text": "Jarak tiang, ukuran besi, dan pegangan tangan dihitung agar pagar kuat menahan dorongan dan sandaran."
+          "title": "Sistem penyangga dan pegangan",
+          "text": "Profil, tiang, base shoe, pegangan, sambungan, dan jarak antar penyangga ditentukan berdasarkan desain, beban rencana, dan kondisi pemasangan."
         },
         {
-          "title": "Titik angkur",
-          "text": "Kondisi lantai, balok, atau dak beton diperiksa karena di situlah tiang pagar dibaut atau dilas."
+          "title": "Kondisi titik angkur",
+          "text": "Area tepi pelat, balok, atau elemen struktur tempat railing dipasang perlu diperiksa. Jenis dan kapasitas angkur tidak boleh ditentukan hanya dari tampilan permukaan."
         }
-      ]
+      ],
+      "intro": "Catatan keselamatan: railing adalah elemen pengaman jatuh. Desain, material, sambungan, dan pemasangannya perlu ditinjau oleh tenaga teknis yang kompeten dan disesuaikan dengan ketentuan setempat."
     },
     {
       "type": "accordion-media",
@@ -93,16 +94,16 @@
       "numbered": false,
       "items": [
         {
-          "title": "Tumpuan di dinding lantai atas",
-          "text": "Rangka biasanya dibaut ke dinding atau balok lantai atas, sehingga kekuatan tumpuannya perlu dicek saat survei."
+          "title": "Tumpuan ke dinding atau struktur bangunan",
+          "text": "Sistem penyangga kanopi dapat bertumpu pada dinding, balok, atau kolom sesuai kondisi bangunan. Sebelum fabrikasi, lokasi tumpuan dan cara pengikatannya perlu diperiksa agar desain sesuai dengan struktur yang tersedia."
         },
         {
-          "title": "Kemiringan dan talang",
-          "text": "Air hujan diarahkan agar tidak jatuh ke balkon tetangga, jendela, atau jalur di bawahnya."
+          "title": "Kemiringan dan pembuangan air",
+          "text": "Kemiringan atap, talang, dan arah aliran air direncanakan agar limpasan tidak mengganggu balkon, jendela, area tetangga, maupun jalur di bawah kanopi."
         },
         {
-          "title": "Cahaya dan panas",
-          "text": "Pilihan kaca bening, gelap, atau berlapis film memengaruhi terang dan panas di balkon."
+          "title": "Pilihan kaca dan kenyamanan ruang",
+          "text": "Kaca bening, berwarna, atau dengan lapisan kontrol panas memiliki karakteristik berbeda terhadap cahaya dan panas. Pilihan akhir sebaiknya mempertimbangkan orientasi balkon, paparan matahari, privasi, dan kebutuhan pengguna."
         }
       ]
     },
@@ -118,22 +119,23 @@
       "numbered": true,
       "items": [
         {
-          "title": "Fungsi dan beban",
-          "text": "Ruang kerja, gudang, atau ruang santai punya beban berbeda. Fungsi mezzanine menentukan ukuran balok dan tiangnya."
+          "title": "Tentukan fungsi dan beban rencana",
+          "text": "Mezzanine untuk ruang kerja, penyimpanan, atau area aktivitas memiliki kebutuhan beban yang berbeda. Fungsi ruang harus diketahui sebelum ukuran elemen struktur dipilih."
         },
         {
-          "title": "Kondisi bangunan",
-          "text": "Kolom, balok, dan lantai yang ada diperiksa. Untuk bentang besar atau perubahan struktur, perhitungan oleh ahli struktur dan perizinan mungkin diperlukan."
+          "title": "Periksa bangunan eksisting",
+          "text": "Kondisi kolom, balok, fondasi, pelat lantai, bentang, dan sambungan perlu dinilai. Untuk penambahan struktur atau perubahan beban, diperlukan evaluasi/perhitungan oleh tenaga ahli struktur yang kompeten."
         },
         {
-          "title": "Lantai",
-          "text": "Pilihan penutup lantai, misalnya pelat besi, papan, atau panel, disesuaikan dengan fungsi dan beban."
+          "title": "Pilih sistem lantai",
+          "text": "Material penutup lantai dipilih berdasarkan fungsi, beban, bentang, getaran, ketahanan, dan kebutuhan finishing."
         },
         {
-          "title": "Tangga dan pagar",
-          "text": "Tangga dan railing dirancang sekaligus agar ukuran, sambungan, dan tampilannya menyatu."
+          "title": "Rencanakan tangga dan railing sejak awal",
+          "text": "Posisi tangga, lebar akses, bukaan, pagar, dan detail sambungan perlu terintegrasi dengan desain mezzanine."
         }
-      ]
+      ],
+      "intro": "Penting: fabrikasi rangka tidak menggantikan perencanaan struktur. Pekerjaan hanya dapat dilanjutkan setelah kelayakan struktur, detail sambungan, dan kebutuhan perizinan atau persetujuan bangunan ditinjau sesuai ketentuan yang berlaku."
     },
     {
       "type": "steps",
@@ -141,57 +143,65 @@
       "title": "Tahapan pengerjaan",
       "items": [
         {
-          "title": "Survei",
-          "text": "Survei dan pengukuran lokasi."
+          "title": "Konsultasi dan survei",
+          "text": "Bahas jenis pekerjaan, fungsi, ukuran awal, foto lokasi, dan kondisi akses. Tim melakukan pengukuran sesuai kebutuhan."
         },
         {
-          "title": "Desain & penawaran",
-          "text": "Desain, spesifikasi rangka dan kaca, serta penawaran."
+          "title": "Desain dan penawaran",
+          "text": "Susun konsep, pilihan material, spesifikasi awal, ruang lingkup, serta penawaran biaya dan jadwal."
         },
         {
-          "title": "Produksi",
-          "text": "Rangka diproduksi di workshop."
+          "title": "Fabrikasi",
+          "text": "Komponen rangka dan elemen terkait diproduksi di workshop berdasarkan gambar kerja dan spesifikasi yang disetujui."
         },
         {
           "title": "Pemasangan",
-          "text": "Pemasangan rangka, lantai atau kaca, dan finishing."
+          "text": "Pekerjaan dilakukan di lokasi sesuai metode dan urutan pemasangan yang telah direncanakan."
         },
         {
           "title": "Pemeriksaan akhir",
-          "text": "Hasil diperiksa bersama pelanggan."
+          "text": "Hasil pekerjaan diperiksa bersama pelanggan, termasuk tampilan, fungsi, dan penyelesaian item sesuai kesepakatan."
         }
       ]
     },
     {
       "type": "faq",
-      "title": "Pertanyaan seputar balkon dan mezzanine",
+      "title": "Pertanyaan seputar railing kaca, kanopi balkon, dan mezzanine",
       "items": [
         {
-          "q": "Apakah railing kaca aman untuk rumah dengan anak-anak?",
-          "a": "Bisa, bila memakai kaca pengaman, tinggi pagar memadai, dan celahnya tidak bisa dilewati anak. Hal ini kami bahas saat menentukan desain."
+          "q": "Apakah railing kaca cocok untuk rumah dengan anak-anak?",
+          "a": "Railing kaca dapat dipertimbangkan, tetapi keselamatannya bergantung pada desain keseluruhan: jenis dan susunan kaca pengaman, tinggi pagar, bukaan, sistem penyangga, sambungan, dan kekuatan tumpuan. Desain perlu mengikuti ketentuan yang berlaku dan ditinjau secara teknis."
         },
         {
-          "q": "Bisakah railing kaca dipasang di balkon yang sudah ada?",
-          "a": "Bisa. Kondisi tepi lantai atau balok balkon diperiksa dulu untuk menentukan cara pemasangan tiang."
+          "q": "Bisakah railing kaca dipasang pada balkon yang sudah ada?",
+          "a": "Dalam banyak kasus dapat dipertimbangkan. Kondisi tepi pelat atau balok, ketebalan dan mutu substrat, ruang untuk angkur, serta kondisi finishing perlu diperiksa terlebih dahulu untuk menentukan sistem pemasangan."
         },
         {
           "q": "Apakah mezzanine besi bisa dibuat di ruko atau gudang?",
-          "a": "Bisa, selama tinggi plafon cukup dan kolom atau lantai yang ada mampu menahan beban. Kebutuhan tersebut dicek saat survei."
+          "a": "Bisa dipertimbangkan jika ruang, tinggi bebas, akses, dan struktur bangunan mendukung. Kelayakan kolom, balok, lantai, serta fondasi harus dinilai berdasarkan fungsi dan beban rencana sebelum pekerjaan disetujui."
         },
         {
-          "q": "Apakah rangka besinya bisa berkarat?",
-          "a": "Bisa, bila lapisan catnya rusak. Karena itu rangka diberi cat dasar anti-karat sebelum cat akhir, dan goresan cat sebaiknya segera diperbaiki."
+          "q": "Apakah rangka besi bisa berkarat?",
+          "a": "Bisa. Risiko korosi dipengaruhi lingkungan, paparan air, kualitas persiapan permukaan, sistem pelapisan, dan perawatan. Jenis primer dan cat akhir perlu dipilih sesuai kondisi penggunaan; lapisan yang rusak perlu diperbaiki."
         },
         {
           "q": "Berapa lama pengerjaannya?",
-          "a": "Bergantung pada ukuran, jenis pekerjaan, kondisi lokasi, dan antrean produksi. Jadwalnya kami sampaikan dalam penawaran setelah survei."
+          "a": "Durasi bergantung pada ukuran, kompleksitas desain, jenis material, kondisi lokasi, kebutuhan persetujuan teknis, dan antrean produksi. Estimasi jadwal diberikan setelah ruang lingkup dan hasil survei cukup jelas."
+        },
+        {
+          "q": "Apakah railing kaca bisa dipasang tanpa tiang?",
+          "a": "Sistem frameless atau minim tiang dapat digunakan pada desain tertentu, tetapi membutuhkan sistem penjepit dan tumpuan yang dirancang khusus. Kelayakan tidak dapat ditentukan hanya dari foto; kondisi struktur dan spesifikasi sistem harus diperiksa."
+        },
+        {
+          "q": "Informasi apa yang perlu dikirim untuk meminta penawaran?",
+          "a": "Kirim alamat proyek, foto area dari beberapa sudut, perkiraan ukuran, jenis pekerjaan yang dibutuhkan, fungsi mezzanine jika ada, serta target waktu. Data awal ini membantu tim menyiapkan konsultasi dan menentukan kebutuhan survei."
         }
       ]
     },
     {
       "type": "cta",
-      "title": "Ingin railing kaca, kanopi balkon, atau mezzanine?",
-      "text": "Kirim foto lokasi dan perkiraan ukuran melalui WhatsApp. Sebutkan jenis pekerjaan yang Anda butuhkan agar kami bisa menyiapkan survei.",
+      "title": "Sedang merencanakan railing kaca, kanopi balkon, atau mezzanine rangka besi?",
+      "text": "Kirim foto lokasi, perkiraan ukuran, dan jenis pekerjaan yang dibutuhkan melalui WhatsApp. Tim Kanopikaca akan membantu meninjau kebutuhan awal dan menginformasikan langkah berikutnya.",
       "button": {
         "label": "Chat WhatsApp sekarang",
         "href": "#whatsapp"
@@ -201,5 +211,5 @@
   ],
   "updatedAt": "2026-12-13",
   "relatedPosts": ["kaca-tempered-atau-laminated-untuk-kanopi", "ukuran-besi-hollow-kanopi-kaca"],
-  "breadcrumb": "Balkon & mezzanine"
+  "breadcrumb": "Balkon & Mezzanine"
 }

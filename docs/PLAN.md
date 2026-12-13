@@ -62,5 +62,8 @@ Halaman publik tanpa berkas JavaScript (hanya skrip tema & data terstruktur inli
 
 Permintaan pemilik: satu halaman layanan terpisah untuk railing kaca, kanopi kaca balkon, dan struktur mezzanine/balkon
 rangka besi — `/balkon-mezzanine/` dan `/en/balcony-mezzanine/` (`translationKey: service-balcony-mezzanine`). Masuk menu
-("Mezzanine", label pendek agar header muat di 1280 px), footer, kartu layanan Beranda & Tentang. Gambar sementara memakai
+("Balkon & Mezzanine"; jarak menu header dirapatkan agar muat di 1280 px), footer, kartu layanan Beranda & Tentang. Gambar sementara memakai
 visual yang ada; perlu visual balkon/mezzanine bila tersedia.
+
+Revisi copywriting & SEO dari tim (13 Des 2026) diterapkan ke ID & EN: meta description, H1, hero, kartu, bagian railing/kanopi/
+mezzanine (dengan catatan keselamatan), tahapan, 7 FAQ, CTA, kartu Beranda/Tentang, label menu/footer/breadcrumb.
