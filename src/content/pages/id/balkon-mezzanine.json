@@ -1,0 +1,205 @@
+{
+  "translationKey": "service-balcony-mezzanine",
+  "slug": "balkon-mezzanine",
+  "template": "service",
+  "slugVerified": true,
+  "contentStatus": "draft",
+  "seo": {
+    "title": "Railing Kaca, Kanopi Balkon & Mezzanine Besi | Kanopikaca",
+    "description": "Railing kaca, kanopi kaca balkon, dan struktur mezzanine atau balkon rangka besi. Difabrikasi di workshop sendiri, disesuaikan dengan kondisi bangunan Anda."
+  },
+  "hero": {
+    "title": "Railing Kaca, Kanopi Balkon, dan Struktur Mezzanine",
+    "body": "Selain kanopi kaca, kami mengerjakan pagar pembatas kaca untuk balkon dan mezzanine, atap kaca di atas balkon, serta struktur lantai mezzanine atau balkon dari rangka besi. Semua rangka difabrikasi di workshop sendiri dan dirancang mengikuti kondisi bangunan Anda.",
+    "image": "visual/visual-detail.jpg",
+    "imageAlt": "Ilustrasi detail rangka hollow, besi tarik, dan pelat dinding kanopi kaca",
+    "ctas": [
+      {
+        "label": "Tanya lewat WhatsApp",
+        "href": "#whatsapp",
+        "variant": "whatsapp"
+      },
+      {
+        "label": "Minta penawaran",
+        "href": "contact",
+        "variant": "outline"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "service-cards",
+      "eyebrow": "Pilihan pekerjaan",
+      "title": "Tiga jenis pekerjaan untuk balkon dan mezzanine",
+      "intro": "Pekerjaan bisa dipilih salah satu atau digabung, misalnya struktur mezzanine baru lengkap dengan railing kacanya.",
+      "items": [
+        {
+          "icon": "shield",
+          "title": "Railing kaca",
+          "text": "Pagar pembatas kaca dengan rangka atau tiang besi di tepi balkon, mezzanine, void, dan tangga.",
+          "links": []
+        },
+        {
+          "icon": "home",
+          "title": "Kanopi kaca balkon",
+          "text": "Atap kaca di atas balkon agar tetap terang tetapi terlindung dari hujan.",
+          "links": []
+        },
+        {
+          "icon": "architect",
+          "title": "Struktur mezzanine & balkon",
+          "text": "Lantai mezzanine atau balkon baru dari rangka besi, termasuk tangga dan pagarnya.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "type": "accordion-media",
+      "eyebrow": "Railing kaca",
+      "title": "Yang perlu direncanakan pada railing kaca",
+      "tone": "light",
+      "imageSide": "right",
+      "image": "visual/visual-detail.jpg",
+      "imageDark": "visual/visual-detail-malam.jpg",
+      "imageAlt": "Ilustrasi detail rangka hollow, besi tarik, dan pelat dinding kanopi kaca",
+      "numbered": true,
+      "items": [
+        {
+          "title": "Tinggi dan celah pagar",
+          "text": "Tinggi pagar dan jarak celah disesuaikan dengan aturan bangunan setempat dan keselamatan penghuni, terutama bila ada anak-anak."
+        },
+        {
+          "title": "Jenis kaca",
+          "text": "Kaca untuk pagar sebaiknya kaca pengaman. Laminated menahan pecahan pada lapisan film sehingga panel tidak langsung runtuh bila retak."
+        },
+        {
+          "title": "Tiang dan pegangan",
+          "text": "Jarak tiang, ukuran besi, dan pegangan tangan dihitung agar pagar kuat menahan dorongan dan sandaran."
+        },
+        {
+          "title": "Titik angkur",
+          "text": "Kondisi lantai, balok, atau dak beton diperiksa karena di situlah tiang pagar dibaut atau dilas."
+        }
+      ]
+    },
+    {
+      "type": "accordion-media",
+      "eyebrow": "Kanopi kaca balkon",
+      "title": "Kanopi kaca di atas balkon",
+      "tone": "light",
+      "imageSide": "left",
+      "image": "visual/visual-rumah.jpg",
+      "imageAlt": "Ilustrasi kanopi kaca rangka besi hollow dengan besi tarik di teras rumah",
+      "numbered": false,
+      "items": [
+        {
+          "title": "Tumpuan di dinding lantai atas",
+          "text": "Rangka biasanya dibaut ke dinding atau balok lantai atas, sehingga kekuatan tumpuannya perlu dicek saat survei."
+        },
+        {
+          "title": "Kemiringan dan talang",
+          "text": "Air hujan diarahkan agar tidak jatuh ke balkon tetangga, jendela, atau jalur di bawahnya."
+        },
+        {
+          "title": "Cahaya dan panas",
+          "text": "Pilihan kaca bening, gelap, atau berlapis film memengaruhi terang dan panas di balkon."
+        }
+      ]
+    },
+    {
+      "type": "accordion-media",
+      "eyebrow": "Struktur",
+      "title": "Membuat mezzanine atau balkon dari rangka besi",
+      "tone": "light",
+      "imageSide": "right",
+      "image": "visual/visual-detail.jpg",
+      "imageDark": "visual/visual-detail-malam.jpg",
+      "imageAlt": "Ilustrasi detail rangka hollow, besi tarik, dan pelat dinding kanopi kaca",
+      "numbered": true,
+      "items": [
+        {
+          "title": "Fungsi dan beban",
+          "text": "Ruang kerja, gudang, atau ruang santai punya beban berbeda. Fungsi mezzanine menentukan ukuran balok dan tiangnya."
+        },
+        {
+          "title": "Kondisi bangunan",
+          "text": "Kolom, balok, dan lantai yang ada diperiksa. Untuk bentang besar atau perubahan struktur, perhitungan oleh ahli struktur dan perizinan mungkin diperlukan."
+        },
+        {
+          "title": "Lantai",
+          "text": "Pilihan penutup lantai, misalnya pelat besi, papan, atau panel, disesuaikan dengan fungsi dan beban."
+        },
+        {
+          "title": "Tangga dan pagar",
+          "text": "Tangga dan railing dirancang sekaligus agar ukuran, sambungan, dan tampilannya menyatu."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "eyebrow": "Cara kerja",
+      "title": "Tahapan pengerjaan",
+      "items": [
+        {
+          "title": "Survei",
+          "text": "Survei dan pengukuran lokasi."
+        },
+        {
+          "title": "Desain & penawaran",
+          "text": "Desain, spesifikasi rangka dan kaca, serta penawaran."
+        },
+        {
+          "title": "Produksi",
+          "text": "Rangka diproduksi di workshop."
+        },
+        {
+          "title": "Pemasangan",
+          "text": "Pemasangan rangka, lantai atau kaca, dan finishing."
+        },
+        {
+          "title": "Pemeriksaan akhir",
+          "text": "Hasil diperiksa bersama pelanggan."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Pertanyaan seputar balkon dan mezzanine",
+      "items": [
+        {
+          "q": "Apakah railing kaca aman untuk rumah dengan anak-anak?",
+          "a": "Bisa, bila memakai kaca pengaman, tinggi pagar memadai, dan celahnya tidak bisa dilewati anak. Hal ini kami bahas saat menentukan desain."
+        },
+        {
+          "q": "Bisakah railing kaca dipasang di balkon yang sudah ada?",
+          "a": "Bisa. Kondisi tepi lantai atau balok balkon diperiksa dulu untuk menentukan cara pemasangan tiang."
+        },
+        {
+          "q": "Apakah mezzanine besi bisa dibuat di ruko atau gudang?",
+          "a": "Bisa, selama tinggi plafon cukup dan kolom atau lantai yang ada mampu menahan beban. Kebutuhan tersebut dicek saat survei."
+        },
+        {
+          "q": "Apakah rangka besinya bisa berkarat?",
+          "a": "Bisa, bila lapisan catnya rusak. Karena itu rangka diberi cat dasar anti-karat sebelum cat akhir, dan goresan cat sebaiknya segera diperbaiki."
+        },
+        {
+          "q": "Berapa lama pengerjaannya?",
+          "a": "Bergantung pada ukuran, jenis pekerjaan, kondisi lokasi, dan antrean produksi. Jadwalnya kami sampaikan dalam penawaran setelah survei."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Ingin railing kaca, kanopi balkon, atau mezzanine?",
+      "text": "Kirim foto lokasi dan perkiraan ukuran melalui WhatsApp. Sebutkan jenis pekerjaan yang Anda butuhkan agar kami bisa menyiapkan survei.",
+      "button": {
+        "label": "Chat WhatsApp sekarang",
+        "href": "#whatsapp"
+      },
+      "tone": "brand"
+    }
+  ],
+  "updatedAt": "2026-12-13",
+  "relatedPosts": ["kaca-tempered-atau-laminated-untuk-kanopi", "ukuran-besi-hollow-kanopi-kaca"],
+  "breadcrumb": "Balkon & mezzanine"
+}

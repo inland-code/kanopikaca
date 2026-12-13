@@ -79,6 +79,13 @@
           "text": "For entrances, facades, offices, schools, clinics and contractor projects.",
           "href": "service-commercial",
           "links": []
+        },
+        {
+          "icon": "architect",
+          "title": "Glass railings, balconies & mezzanines",
+          "text": "Glass railings, balcony glass canopies, and steel-frame mezzanine or balcony structures.",
+          "href": "service-balcony-mezzanine",
+          "links": []
         }
       ]
     },

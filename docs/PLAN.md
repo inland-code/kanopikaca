@@ -57,3 +57,10 @@ Halaman publik tanpa berkas JavaScript (hanya skrip tema & data terstruktur inli
 3. ✅ Token GitHub, OAuth App "Kanopikaca Dashboard", dan 4 secret Worker terpasang; login `/admin` berhasil.
 4. ✅ DNS: A record lama `2.57.91.91` dan CNAME `www` dihapus; custom domain `kanopikaca.id` & `www.kanopikaca.id` → Worker `kanopikaca`. Situs tayang 12 Des 2026.
 5. ✅ Google Search Console: properti domain diverifikasi (lewat Cloudflare), `sitemap_index.xml` dikirim.
+
+## Sub-layanan Balkon & Mezzanine (2026-12-13)
+
+Permintaan pemilik: satu halaman layanan terpisah untuk railing kaca, kanopi kaca balkon, dan struktur mezzanine/balkon
+rangka besi — `/balkon-mezzanine/` dan `/en/balcony-mezzanine/` (`translationKey: service-balcony-mezzanine`). Masuk menu
+("Mezzanine", label pendek agar header muat di 1280 px), footer, kartu layanan Beranda & Tentang. Gambar sementara memakai
+visual yang ada; perlu visual balkon/mezzanine bila tersedia.
