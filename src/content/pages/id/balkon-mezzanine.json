@@ -11,8 +11,8 @@
   "hero": {
     "title": "Railing Kaca, Kanopi Balkon, dan Mezzanine Rangka Besi",
     "body": "Kanopikaca mengerjakan railing kaca untuk balkon dan tangga, kanopi kaca di atas balkon, serta struktur mezzanine atau balkon dengan rangka besi. Setiap pekerjaan diawali dengan pembahasan kebutuhan dan kondisi lokasi, lalu dilanjutkan ke pengukuran, spesifikasi, fabrikasi, dan pemasangan.",
-    "image": "visual/visual-detail.jpg",
-    "imageAlt": "Ilustrasi detail rangka hollow, besi tarik, dan pelat dinding kanopi kaca",
+    "image": "visual/visual-balkon.jpg",
+    "imageAlt": "Ilustrasi balkon rumah dengan railing kaca bertiang besi dan kanopi kaca rangka besi di atasnya",
     "ctas": [
       {
         "label": "Konsultasi via WhatsApp",
@@ -24,7 +24,8 @@
         "href": "contact",
         "variant": "outline"
       }
-    ]
+    ],
+    "imageDark": "visual/visual-balkon-malam.jpg"
   },
   "sections": [
     {
@@ -59,9 +60,8 @@
       "title": "Hal yang perlu direncanakan pada railing kaca",
       "tone": "light",
       "imageSide": "right",
-      "image": "visual/visual-detail.jpg",
-      "imageDark": "visual/visual-detail-malam.jpg",
-      "imageAlt": "Ilustrasi detail rangka hollow, besi tarik, dan pelat dinding kanopi kaca",
+      "image": "visual/visual-railing.jpg",
+      "imageAlt": "Ilustrasi railing kaca balkon dengan tiang besi, penjepit kaca, pegangan, dan pelat dasar yang dibaut ke tepi pelat balkon",
       "numbered": true,
       "items": [
         {
@@ -89,8 +89,8 @@
       "title": "Kanopi kaca di atas balkon",
       "tone": "light",
       "imageSide": "left",
-      "image": "visual/visual-rumah.jpg",
-      "imageAlt": "Ilustrasi kanopi kaca rangka besi hollow dengan besi tarik di teras rumah",
+      "image": "visual/visual-kanopi-balkon.jpg",
+      "imageAlt": "Ilustrasi kanopi kaca rangka besi di atas balkon saat hujan, lengkap dengan talang dan pipa pembuangan air",
       "numbered": false,
       "items": [
         {
@@ -113,9 +113,8 @@
       "title": "Membuat mezzanine atau balkon dari rangka besi",
       "tone": "light",
       "imageSide": "right",
-      "image": "visual/visual-detail.jpg",
-      "imageDark": "visual/visual-detail-malam.jpg",
-      "imageAlt": "Ilustrasi detail rangka hollow, besi tarik, dan pelat dinding kanopi kaca",
+      "image": "visual/visual-mezzanine.jpg",
+      "imageAlt": "Ilustrasi struktur mezzanine rangka besi dengan lantai, tangga, dan railing kaca di dalam ruko",
       "numbered": true,
       "items": [
         {

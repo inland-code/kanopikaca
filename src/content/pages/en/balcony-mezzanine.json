@@ -11,8 +11,8 @@
   "hero": {
     "title": "Glass Railings, Balcony Canopies and Steel-Frame Mezzanines",
     "body": "Kanopikaca builds glass railings for balconies and stairs, glass canopies over balconies, and steel-frame mezzanine or balcony structures. Every job starts with a discussion of your needs and the site conditions, followed by measurement, specification, fabrication and installation.",
-    "image": "visual/visual-detail.jpg",
-    "imageAlt": "Illustration of hollow steel frame, tension rods and wall plate details of a glass canopy",
+    "image": "visual/visual-balkon.jpg",
+    "imageAlt": "Illustration of a house balcony with a steel-post glass railing and a steel-frame glass canopy above",
     "ctas": [
       {
         "label": "Consult on WhatsApp",
@@ -24,7 +24,8 @@
         "href": "contact",
         "variant": "outline"
       }
-    ]
+    ],
+    "imageDark": "visual/visual-balkon-malam.jpg"
   },
   "sections": [
     {
@@ -59,9 +60,8 @@
       "title": "What to plan for a glass railing",
       "tone": "light",
       "imageSide": "right",
-      "image": "visual/visual-detail.jpg",
-      "imageDark": "visual/visual-detail-malam.jpg",
-      "imageAlt": "Illustration of hollow steel frame, tension rods and wall plate details of a glass canopy",
+      "image": "visual/visual-railing.jpg",
+      "imageAlt": "Illustration of a glass balcony railing with steel posts, glass clamps, handrail and base plates bolted to the slab edge",
       "numbered": true,
       "items": [
         {
@@ -89,8 +89,8 @@
       "title": "Glass canopies over balconies",
       "tone": "light",
       "imageSide": "left",
-      "image": "visual/visual-rumah.jpg",
-      "imageAlt": "Illustration of a hollow steel glass canopy with tension rods over a house terrace",
+      "image": "visual/visual-kanopi-balkon.jpg",
+      "imageAlt": "Illustration of a steel-frame glass canopy over a balcony in the rain, with gutter and downpipe",
       "numbered": false,
       "items": [
         {
@@ -113,9 +113,8 @@
       "title": "Building a steel-frame mezzanine or balcony",
       "tone": "light",
       "imageSide": "right",
-      "image": "visual/visual-detail.jpg",
-      "imageDark": "visual/visual-detail-malam.jpg",
-      "imageAlt": "Illustration of hollow steel frame, tension rods and wall plate details of a glass canopy",
+      "image": "visual/visual-mezzanine.jpg",
+      "imageAlt": "Illustration of a steel-frame mezzanine with floor, stairs and glass railing inside a shophouse",
       "numbered": true,
       "items": [
         {
