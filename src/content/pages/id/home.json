@@ -79,6 +79,13 @@
           "text": "Untuk pintu masuk, fasad, kantor, sekolah, klinik, serta proyek kontraktor.",
           "href": "service-commercial",
           "links": []
+        },
+        {
+          "icon": "architect",
+          "title": "Railing kaca, balkon & mezzanine",
+          "text": "Pembuatan railing kaca, kanopi kaca balkon, serta struktur mezzanine dan balkon rangka besi sesuai kondisi bangunan.",
+          "href": "service-balcony-mezzanine",
+          "links": []
         }
       ]
     },

@@ -49,6 +49,7 @@ build & audit, resep umum, masalah umum).
   ID di root, EN di `/en/`. Menu di `src/data/navigation.ts`. Data bisnis di `src/data/site.json`.
 - Section khusus Kanopikaca: `steps` (langkah kerja) dan `imageDark` (gambar versi gelap) di hero & `accordion-media`.
 - Batas SEO di `src/content/schema.ts`: judul SEO ≤ 70 (ideal ≤ 60), meta description 50–170 (ideal 120–160).
-- Gambar: `src/assets/images/visual/visual-{rumah,carport,ruko,detail,detail-malam}.jpg` (dibuat pemilik di ChatGPT,
-  versi malam dipakai sebagai `imageDark`). Skrip ilustrasi 3D lama (`scripts/illustrations/`, `npm run illustrations`) masih ada.
+- Gambar: `src/assets/images/visual/visual-{rumah,carport,ruko,detail,detail-malam}.jpg` dan, untuk halaman Balkon &
+  Mezzanine, `visual-{balkon,balkon-malam,railing,kanopi-balkon,mezzanine}.jpg` (dibuat pemilik di ChatGPT, versi malam dipakai
+  sebagai `imageDark`). Skrip ilustrasi 3D lama (`scripts/illustrations/`, `npm run illustrations`) masih ada.
 - Dokumentasi: `docs/PLAN.md` (riwayat keputusan), `docs/DASHBOARD.md`, `docs/brand/`.
